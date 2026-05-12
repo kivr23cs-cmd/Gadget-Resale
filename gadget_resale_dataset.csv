@@ -1,0 +1,2001 @@
+brand,gadget_type,age_years,usage_months,condition,ram_gb,storage_gb,processor,battery_health,original_price,resale_price
+Samsung,mobile,4.6,3.7,Good,32,64,Intel i5,77,125604,22693.93
+Apple,mobile,1.0,3.6,Excellent,16,128,Apple M1,54,132757,72098.31
+Sony,laptop,5.0,1.1,Good,32,512,Snapdragon 888,57,55758,34449.95
+HP,laptop,1.1,5.2,Fair,8,1024,AMD Ryzen 7,91,26390,28860.14
+Asus,tablet,1.2,11.1,Excellent,16,256,Snapdragon 888,76,65407,38785.68
+Samsung,mobile,4.1,9.5,Excellent,6,64,Apple M1,57,133858,22143.2
+OnePlus,mobile,2.5,3.3,Fair,32,64,Intel i7,74,79175,21920.48
+Dell,laptop,2.6,11.9,Good,32,256,Intel i3,54,23414,20152.27
+OnePlus,laptop,2.0,3.3,Fair,6,512,Apple M1,96,183519,77648.11
+Asus,mobile,2.0,3.7,Fair,32,1024,Apple M1,97,167969,64981.13
+Xiaomi,laptop,1.7,12.0,Poor,4,64,Intel i5,49,179481,8741.31
+Dell,tablet,2.8,1.7,Poor,16,512,AMD Ryzen 7,75,18009,4533.78
+Samsung,tablet,5.4,9.3,Fair,4,256,Apple M1,50,133940,10338.12
+Apple,tablet,5.3,3.9,Good,16,64,AMD Ryzen 7,93,182496,28695.38
+Acer,tablet,1.6,5.1,Good,16,1024,Intel i3,78,99975,34681.21
+Asus,mobile,1.1,5.0,Fair,6,64,AMD Ryzen 5,96,163729,17621.28
+Samsung,mobile,4.5,10.0,Good,6,512,Intel i7,56,153326,21694.89
+Sony,laptop,5.8,11.2,Good,32,256,Apple M1,82,185361,60833.16
+OnePlus,laptop,5.4,6.0,Good,6,64,Snapdragon 888,41,169221,16294.24
+Acer,mobile,3.7,1.1,Excellent,6,64,Intel i3,95,101619,12448.82
+Samsung,tablet,1.8,8.4,Good,16,128,MediaTek Helio,55,138987,28986.62
+Xiaomi,mobile,1.0,8.2,Fair,12,512,MediaTek Helio,95,29200,7717.64
+Samsung,mobile,2.7,4.7,Excellent,6,128,AMD Ryzen 5,74,132601,30868.56
+Dell,laptop,1.5,6.1,Excellent,12,1024,Intel i5,43,185955,115334.29
+Acer,mobile,5.8,11.2,Good,6,512,MediaTek Helio,70,71032,4249.72
+Xiaomi,mobile,1.4,1.0,Poor,8,512,AMD Ryzen 7,67,197607,15129.58
+Acer,tablet,4.5,2.7,Fair,6,64,Intel i3,87,97209,4718.64
+Apple,mobile,3.7,6.5,Good,4,1024,Intel i5,94,63712,21731.9
+Samsung,tablet,0.9,10.5,Poor,4,1024,AMD Ryzen 5,77,170849,16823.93
+Apple,tablet,1.0,8.2,Fair,8,128,Snapdragon 888,55,84629,19981.29
+Xiaomi,mobile,4.2,4.3,Fair,4,64,MediaTek Helio,79,162585,4836.23
+Samsung,mobile,3.5,6.6,Good,8,64,AMD Ryzen 5,63,89707,16217.92
+Dell,laptop,5.1,8.7,Excellent,32,1024,AMD Ryzen 7,99,188903,129600.53
+Samsung,mobile,2.0,10.8,Good,8,256,AMD Ryzen 5,85,104884,26725.25
+HP,tablet,4.0,3.9,Poor,8,64,Intel i5,80,126037,6785.92
+Lenovo,mobile,0.5,9.5,Fair,6,512,Apple M1,75,17534,7519.99
+Samsung,mobile,5.7,8.6,Good,16,64,Snapdragon 888,77,159841,15255.16
+Dell,laptop,1.2,4.4,Excellent,8,128,AMD Ryzen 5,82,41946,38277.97
+OnePlus,tablet,5.4,5.5,Good,6,128,Intel i7,96,123080,15356.04
+Apple,mobile,4.6,4.7,Poor,32,128,AMD Ryzen 7,50,198835,12312.13
+Samsung,laptop,5.3,10.4,Good,6,512,Snapdragon 888,59,74662,22236.07
+HP,mobile,4.1,5.4,Fair,4,256,Snapdragon 888,81,148537,12058.44
+Xiaomi,tablet,5.9,6.9,Excellent,4,256,Intel i7,77,84590,11077.02
+Apple,mobile,3.8,4.8,Fair,12,1024,Intel i5,64,166149,28214.78
+HP,laptop,0.7,5.8,Good,8,512,Intel i5,100,189125,104369.34
+OnePlus,tablet,2.2,10.3,Fair,16,256,Apple M1,60,120486,28383.22
+Lenovo,tablet,1.2,5.6,Poor,32,128,AMD Ryzen 7,65,158638,19124.01
+Apple,laptop,2.1,5.7,Fair,12,512,MediaTek Helio,83,71020,36452.73
+Acer,laptop,4.9,11.6,Good,32,64,AMD Ryzen 7,72,189025,42812.15
+Sony,laptop,1.0,11.5,Good,32,256,AMD Ryzen 5,91,67200,72204.62
+Dell,mobile,0.8,11.8,Excellent,12,512,AMD Ryzen 5,85,197545,77680.19
+Xiaomi,laptop,2.7,2.6,Excellent,4,512,AMD Ryzen 5,51,197429,57514.68
+Acer,laptop,0.8,3.7,Excellent,12,128,MediaTek Helio,82,154233,69042.34
+Acer,tablet,2.2,9.3,Poor,16,1024,Apple M1,93,158621,25841.92
+Asus,mobile,4.6,6.2,Fair,6,256,MediaTek Helio,80,77716,6982.68
+Lenovo,laptop,0.9,4.1,Fair,8,256,Intel i5,48,54539,22552.72
+HP,laptop,4.3,8.8,Excellent,12,512,Snapdragon 888,74,137139,61835.44
+Xiaomi,mobile,1.6,5.6,Excellent,16,512,MediaTek Helio,40,107211,23021.01
+Lenovo,laptop,5.2,11.5,Poor,16,1024,AMD Ryzen 5,71,72520,10142.45
+Lenovo,laptop,3.2,5.3,Poor,32,128,MediaTek Helio,98,48456,10964.91
+Sony,tablet,0.6,5.3,Excellent,4,512,Intel i7,95,136031,78132.0
+Dell,mobile,1.9,4.6,Poor,8,256,Apple M1,57,125510,11150.12
+Lenovo,mobile,3.1,9.2,Excellent,8,128,Intel i5,89,185853,33225.38
+Apple,mobile,5.7,3.2,Excellent,16,128,AMD Ryzen 5,48,139141,17168.34
+Samsung,tablet,5.7,6.1,Fair,8,128,Intel i5,89,57930,7231.82
+Lenovo,mobile,3.7,11.2,Poor,12,128,Intel i5,77,196040,10224.71
+HP,mobile,4.3,4.3,Excellent,16,64,Snapdragon 888,74,127296,22660.4
+OnePlus,mobile,3.3,4.8,Poor,12,64,Apple M1,63,181614,11526.79
+Asus,tablet,1.3,2.9,Fair,16,1024,MediaTek Helio,69,129183,28136.81
+Sony,laptop,2.3,3.7,Excellent,8,512,AMD Ryzen 5,88,136820,101042.03
+Sony,tablet,4.2,4.7,Poor,8,128,MediaTek Helio,53,108015,4402.69
+Lenovo,laptop,2.0,7.6,Fair,16,64,AMD Ryzen 5,45,78270,21794.15
+Xiaomi,laptop,3.6,3.6,Poor,32,512,MediaTek Helio,90,19520,5548.27
+Samsung,laptop,1.7,8.6,Fair,32,1024,Snapdragon 888,70,160089,105009.1
+Acer,laptop,2.8,9.2,Fair,8,512,AMD Ryzen 7,59,80903,21465.3
+HP,mobile,4.5,4.5,Good,6,128,MediaTek Helio,57,169556,11235.92
+Acer,tablet,2.1,2.1,Good,8,128,Snapdragon 888,51,94237,19481.5
+Apple,tablet,3.4,4.0,Excellent,16,256,Intel i7,80,143680,77226.5
+Samsung,mobile,3.7,6.2,Poor,8,128,Intel i3,56,140233,5226.58
+Samsung,mobile,2.7,1.8,Excellent,6,128,AMD Ryzen 7,45,80061,18327.95
+Samsung,tablet,4.7,7.7,Good,16,512,MediaTek Helio,98,131056,25194.72
+Lenovo,tablet,5.9,4.4,Excellent,16,64,AMD Ryzen 5,80,70318,11835.46
+Lenovo,tablet,0.9,3.6,Excellent,6,64,Apple M1,68,195714,61136.8
+Sony,laptop,2.1,3.5,Fair,32,512,Intel i5,83,76190,53929.27
+Lenovo,tablet,3.7,9.8,Good,12,64,AMD Ryzen 5,81,54056,10789.29
+Lenovo,mobile,0.9,2.8,Fair,16,1024,AMD Ryzen 7,68,47598,21535.7
+Asus,tablet,2.2,5.4,Fair,16,1024,MediaTek Helio,68,36087,12201.01
+Sony,mobile,5.4,9.1,Fair,4,64,AMD Ryzen 5,83,165784,7327.99
+Sony,mobile,6.0,8.4,Fair,16,64,Intel i7,70,151043,8220.02
+Asus,laptop,1.5,7.4,Poor,4,512,Snapdragon 888,66,102374,16234.96
+OnePlus,tablet,1.1,2.8,Poor,32,512,AMD Ryzen 7,82,119976,27310.73
+Acer,mobile,3.0,4.5,Fair,4,512,Intel i3,82,157237,14570.26
+Asus,laptop,0.8,6.7,Poor,32,512,Intel i3,53,85007,18711.4
+Acer,mobile,5.6,5.8,Poor,4,64,AMD Ryzen 5,85,56517,1000.0
+Lenovo,tablet,0.6,5.5,Good,4,512,Intel i5,81,55362,22620.79
+Asus,tablet,2.1,8.8,Poor,12,512,AMD Ryzen 5,69,159510,11682.69
+Dell,laptop,1.5,7.6,Good,4,256,Apple M1,61,148100,65909.19
+Lenovo,mobile,2.1,4.3,Poor,6,512,MediaTek Helio,62,102147,6184.16
+Acer,tablet,2.6,11.3,Good,32,128,Apple M1,54,122682,36271.33
+Apple,laptop,4.6,8.8,Poor,12,128,MediaTek Helio,42,48094,3956.8
+Acer,tablet,2.3,2.1,Poor,4,1024,MediaTek Helio,40,52789,1205.56
+Xiaomi,tablet,5.8,1.8,Fair,8,1024,Apple M1,81,36054,5950.48
+OnePlus,tablet,5.2,5.2,Fair,32,512,Intel i3,79,32936,6895.21
+HP,tablet,4.3,4.2,Good,32,64,Apple M1,46,181133,28237.61
+Samsung,laptop,1.4,4.3,Excellent,4,256,Intel i3,58,108969,50487.95
+OnePlus,laptop,1.3,6.8,Good,6,128,Intel i5,79,115281,49678.17
+Sony,tablet,1.8,11.0,Good,6,512,AMD Ryzen 7,69,81932,33945.84
+Apple,laptop,5.5,8.5,Good,4,512,Snapdragon 888,77,93421,27470.22
+Xiaomi,tablet,1.9,10.3,Good,12,512,Intel i5,55,114972,28288.76
+Sony,laptop,3.7,11.9,Fair,4,512,AMD Ryzen 7,40,163354,25351.47
+Apple,tablet,4.6,10.2,Fair,6,1024,Snapdragon 888,54,181885,19292.49
+HP,tablet,1.9,9.3,Good,32,64,Intel i3,59,130559,25817.29
+Apple,tablet,2.5,2.4,Fair,8,512,Intel i7,52,49644,18653.09
+Acer,laptop,3.4,11.0,Good,8,512,AMD Ryzen 7,87,103792,50635.51
+Samsung,laptop,5.8,2.5,Good,32,512,Snapdragon 888,45,118435,36257.71
+Apple,laptop,3.5,6.0,Fair,16,512,Snapdragon 888,46,191904,57811.39
+HP,laptop,0.6,10.7,Fair,16,128,Intel i5,80,136704,46821.49
+Lenovo,tablet,2.7,2.5,Excellent,8,512,Intel i5,46,76551,24456.23
+Acer,mobile,2.6,5.1,Poor,16,128,Apple M1,81,40957,7423.91
+Asus,tablet,2.7,11.5,Excellent,32,256,AMD Ryzen 5,68,131574,51434.27
+HP,laptop,1.0,8.5,Fair,4,512,AMD Ryzen 7,52,47023,20844.9
+Asus,mobile,4.1,8.1,Excellent,4,256,AMD Ryzen 5,48,163000,15863.14
+HP,mobile,5.1,7.1,Good,6,256,Intel i7,90,171233,21966.17
+Apple,laptop,5.2,2.6,Good,16,256,Intel i7,47,188292,55912.84
+Apple,mobile,0.6,9.7,Good,16,256,Intel i3,51,84564,29394.47
+Apple,mobile,4.6,6.8,Excellent,12,512,Snapdragon 888,72,170625,50266.55
+Samsung,laptop,3.3,11.4,Excellent,32,1024,AMD Ryzen 7,69,183647,173855.93
+Apple,mobile,6.0,10.3,Poor,32,64,MediaTek Helio,85,131277,3171.42
+Samsung,mobile,2.3,2.6,Good,8,1024,Snapdragon 888,64,171602,49232.27
+Acer,laptop,3.0,7.7,Excellent,32,64,AMD Ryzen 5,67,133372,60596.86
+HP,laptop,2.4,6.0,Poor,32,64,Snapdragon 888,67,96926,14036.87
+Lenovo,laptop,5.7,8.6,Poor,4,64,Intel i5,45,128213,3657.92
+Samsung,tablet,4.6,9.9,Excellent,16,1024,Snapdragon 888,82,47042,26423.7
+Xiaomi,laptop,5.3,11.4,Poor,32,64,AMD Ryzen 7,78,96906,8954.99
+OnePlus,mobile,3.7,3.3,Poor,6,64,Snapdragon 888,94,160821,5643.23
+OnePlus,mobile,4.7,7.3,Poor,16,1024,Intel i3,78,187446,11800.87
+Lenovo,mobile,1.5,8.7,Fair,8,256,Intel i3,51,52552,6602.14
+Sony,tablet,2.7,2.6,Excellent,4,1024,AMD Ryzen 5,64,125056,41882.93
+Asus,laptop,1.4,4.4,Fair,16,1024,Intel i5,96,28791,30556.46
+Dell,mobile,4.6,1.5,Excellent,8,512,Apple M1,71,174141,40893.57
+Asus,laptop,2.0,9.3,Excellent,8,512,Intel i5,58,192790,87805.99
+Sony,laptop,3.4,4.4,Good,12,1024,Intel i3,40,68588,31870.79
+Lenovo,mobile,4.7,9.4,Fair,8,64,Intel i3,71,127893,3845.25
+Dell,mobile,2.6,8.7,Fair,4,512,Intel i3,67,19912,4360.67
+Asus,mobile,5.2,7.3,Poor,32,512,AMD Ryzen 7,47,121176,7050.05
+Apple,laptop,1.4,11.4,Poor,32,256,Intel i5,67,42751,19978.46
+HP,laptop,3.7,6.8,Poor,8,256,AMD Ryzen 5,61,59074,5361.88
+Samsung,tablet,4.0,6.8,Good,8,256,Intel i7,55,41949,11720.07
+Dell,laptop,1.6,7.6,Excellent,6,512,MediaTek Helio,88,162779,80564.7
+Sony,laptop,4.2,10.7,Fair,32,256,Intel i7,68,32900,20423.05
+Asus,laptop,4.0,9.8,Excellent,8,1024,Intel i5,59,136043,56312.25
+Asus,mobile,0.8,10.1,Excellent,32,64,Apple M1,69,167129,69343.73
+Acer,tablet,5.4,5.9,Good,8,1024,MediaTek Helio,72,54547,6840.96
+Apple,laptop,1.1,10.9,Fair,32,64,Intel i7,42,79944,43435.69
+Asus,laptop,3.4,7.7,Fair,8,256,Apple M1,66,103700,30027.44
+Sony,mobile,4.8,8.1,Excellent,8,64,Apple M1,58,81059,13798.52
+Sony,mobile,2.3,7.4,Good,8,256,Apple M1,48,170986,38844.58
+Samsung,laptop,3.6,8.1,Fair,6,1024,Intel i5,81,190756,49882.61
+Xiaomi,tablet,2.5,5.0,Good,6,256,MediaTek Helio,52,74386,8853.49
+Dell,mobile,0.9,10.3,Excellent,16,1024,Intel i3,82,103280,54789.27
+Sony,mobile,3.8,2.7,Good,32,1024,Intel i7,86,129733,59058.42
+Apple,laptop,2.5,8.9,Poor,16,256,MediaTek Helio,54,154987,20450.13
+HP,laptop,5.8,9.6,Good,8,1024,MediaTek Helio,69,88864,17179.0
+Xiaomi,tablet,3.4,11.6,Good,16,128,AMD Ryzen 7,43,183081,22526.78
+Asus,laptop,3.5,2.1,Excellent,8,64,Intel i7,57,132786,48540.55
+Acer,mobile,5.1,2.0,Good,12,256,Intel i3,66,28960,5435.89
+Xiaomi,tablet,2.6,5.2,Excellent,8,128,Intel i3,60,40974,12253.33
+OnePlus,mobile,1.3,4.2,Poor,32,128,MediaTek Helio,68,176309,15317.44
+Apple,mobile,0.6,3.4,Good,16,1024,Apple M1,47,90524,64032.98
+HP,laptop,1.2,3.6,Poor,4,64,MediaTek Helio,78,155523,9594.39
+Apple,tablet,3.3,3.7,Good,8,512,Intel i3,79,107488,29630.32
+HP,tablet,2.8,8.3,Excellent,16,256,Intel i5,73,157627,46798.78
+Acer,tablet,3.5,5.3,Poor,4,512,Snapdragon 888,56,19257,1979.94
+OnePlus,mobile,2.4,9.1,Excellent,16,256,Intel i7,42,107353,36751.08
+Acer,laptop,5.0,2.9,Poor,32,512,Intel i7,91,50350,12826.96
+Samsung,tablet,4.8,6.0,Fair,6,64,AMD Ryzen 5,96,25985,5381.53
+OnePlus,laptop,3.3,11.9,Poor,8,64,AMD Ryzen 5,58,108578,8699.8
+Apple,tablet,2.3,2.4,Fair,12,512,MediaTek Helio,97,116356,31801.23
+OnePlus,mobile,3.2,6.5,Fair,4,512,Intel i5,67,172929,16039.99
+Dell,tablet,2.1,2.1,Fair,32,256,AMD Ryzen 7,68,172973,50640.12
+Xiaomi,mobile,4.3,4.9,Excellent,32,256,Apple M1,57,182633,45311.81
+Apple,mobile,4.2,5.5,Good,4,128,MediaTek Helio,42,48090,4046.61
+Samsung,mobile,4.8,5.0,Poor,16,64,Intel i7,83,132944,5843.89
+OnePlus,laptop,2.9,1.8,Good,16,256,Apple M1,60,185278,95843.84
+Lenovo,mobile,5.8,1.3,Good,12,1024,Apple M1,98,162239,30055.27
+Samsung,laptop,4.8,8.7,Good,16,256,MediaTek Helio,52,47148,15524.43
+Dell,mobile,3.0,10.9,Poor,4,256,Snapdragon 888,85,32023,3852.11
+Acer,tablet,2.1,4.3,Good,32,128,Snapdragon 888,72,73783,29305.91
+Samsung,mobile,4.9,3.6,Poor,4,256,Snapdragon 888,69,159610,4369.05
+Dell,tablet,5.4,1.7,Poor,32,512,Apple M1,89,122330,11148.11
+Sony,mobile,1.2,4.5,Excellent,12,512,Snapdragon 888,48,159520,58580.71
+Sony,mobile,4.7,2.4,Excellent,4,1024,Intel i7,59,58163,19078.57
+Dell,laptop,5.6,3.5,Fair,4,256,AMD Ryzen 5,80,159399,16686.78
+Lenovo,mobile,3.9,7.8,Excellent,16,128,Intel i7,50,187682,32948.7
+Sony,tablet,5.5,4.7,Excellent,4,64,Intel i3,100,183153,15942.24
+Sony,laptop,4.1,9.4,Poor,16,64,MediaTek Helio,96,179407,13180.83
+Acer,laptop,4.0,4.3,Good,32,512,AMD Ryzen 7,69,34129,29379.37
+Apple,mobile,2.9,6.3,Good,8,1024,Intel i7,60,98706,40003.92
+OnePlus,laptop,1.2,5.1,Excellent,8,128,MediaTek Helio,47,85116,35608.32
+Asus,mobile,1.3,1.6,Poor,16,512,AMD Ryzen 5,95,56864,8261.82
+OnePlus,tablet,4.5,3.1,Good,12,1024,MediaTek Helio,71,95882,19805.99
+Asus,mobile,1.0,5.3,Poor,6,128,Snapdragon 888,43,28248,3548.78
+Lenovo,laptop,3.8,10.3,Poor,8,1024,Intel i3,94,43179,9695.45
+Xiaomi,mobile,5.4,9.0,Poor,8,64,Apple M1,43,164495,4729.4
+Acer,mobile,2.5,4.2,Poor,16,512,AMD Ryzen 7,92,178379,15379.7
+Sony,mobile,1.2,2.1,Fair,8,1024,Snapdragon 888,88,52818,20141.94
+HP,tablet,3.3,6.5,Excellent,4,128,Snapdragon 888,91,139189,29489.47
+Acer,laptop,1.3,10.8,Good,8,1024,Snapdragon 888,50,118010,59350.0
+Sony,tablet,5.1,7.5,Poor,32,1024,AMD Ryzen 7,70,19361,5064.5
+OnePlus,laptop,4.2,11.8,Fair,32,64,MediaTek Helio,56,186859,27860.38
+Sony,tablet,1.8,1.6,Poor,6,1024,Apple M1,49,193448,22099.21
+HP,mobile,3.6,8.7,Good,4,512,Snapdragon 888,66,54696,12580.03
+Xiaomi,tablet,1.6,6.5,Poor,32,64,Intel i7,73,69353,10984.9
+Acer,laptop,6.0,6.3,Poor,8,128,MediaTek Helio,98,154756,6096.97
+OnePlus,tablet,2.4,9.5,Fair,16,512,AMD Ryzen 5,55,88139,19189.97
+Acer,laptop,1.7,11.7,Fair,8,128,MediaTek Helio,60,140777,21418.04
+OnePlus,tablet,5.6,9.7,Fair,8,64,Apple M1,97,118424,9079.8
+OnePlus,mobile,2.1,4.2,Excellent,8,512,AMD Ryzen 7,87,140587,58767.04
+HP,mobile,5.1,4.0,Fair,6,64,AMD Ryzen 5,55,28307,1474.42
+Acer,mobile,4.0,1.6,Poor,8,512,Intel i5,83,51036,4277.56
+Apple,tablet,5.9,2.7,Poor,12,128,AMD Ryzen 7,60,89819,8199.0
+Apple,mobile,4.1,3.6,Excellent,6,512,Intel i7,99,24526,16109.84
+Xiaomi,laptop,1.5,9.2,Fair,4,64,AMD Ryzen 7,76,173015,29541.99
+Samsung,laptop,2.1,11.9,Poor,6,1024,MediaTek Helio,57,65544,7867.94
+Samsung,laptop,1.4,6.0,Fair,32,128,Intel i3,87,103371,47317.81
+Lenovo,tablet,4.2,3.1,Poor,12,1024,Snapdragon 888,45,120076,10334.54
+Samsung,mobile,5.9,6.3,Good,4,256,Apple M1,55,132109,11529.08
+Lenovo,laptop,2.2,9.0,Excellent,8,256,AMD Ryzen 5,43,190056,64698.64
+Samsung,laptop,2.2,5.5,Fair,32,64,AMD Ryzen 7,63,176120,59910.34
+HP,mobile,5.8,6.3,Poor,32,1024,Snapdragon 888,66,199009,10284.55
+Acer,laptop,4.7,9.8,Good,6,1024,Intel i5,73,132112,32406.92
+Acer,tablet,2.5,11.1,Excellent,4,1024,AMD Ryzen 5,76,155682,41433.49
+Dell,mobile,2.3,6.7,Excellent,32,128,MediaTek Helio,45,148791,30691.53
+Asus,mobile,3.0,6.6,Poor,16,64,MediaTek Helio,83,95784,3563.6
+Apple,laptop,1.9,1.0,Good,16,64,Intel i3,67,105316,54754.6
+Samsung,tablet,6.0,11.3,Excellent,12,64,AMD Ryzen 7,66,62181,11324.97
+Dell,tablet,5.9,8.1,Poor,8,512,MediaTek Helio,95,113958,1000.0
+Xiaomi,mobile,4.3,8.3,Good,32,256,Intel i5,51,155839,20978.19
+Xiaomi,tablet,1.2,11.8,Excellent,4,256,MediaTek Helio,83,157723,27293.33
+Xiaomi,tablet,2.6,3.5,Poor,8,128,AMD Ryzen 7,52,44581,5123.59
+Apple,tablet,2.8,9.4,Excellent,6,128,Intel i5,46,170698,34687.81
+Apple,laptop,3.8,8.7,Excellent,6,64,Apple M1,68,76430,44076.27
+Acer,mobile,4.6,9.5,Good,16,256,AMD Ryzen 5,92,166023,23374.07
+OnePlus,tablet,3.8,8.4,Fair,6,256,Intel i7,82,151642,22145.59
+HP,laptop,2.2,1.7,Good,32,512,MediaTek Helio,43,105286,45078.33
+Xiaomi,tablet,2.3,5.6,Good,8,512,Intel i7,88,156014,45803.3
+Asus,mobile,5.2,4.3,Good,12,64,Apple M1,66,161089,15578.23
+Acer,mobile,2.6,3.8,Fair,32,64,MediaTek Helio,94,112275,12787.98
+Samsung,tablet,4.5,3.1,Fair,12,1024,Intel i3,95,34079,12331.04
+HP,tablet,4.5,7.1,Poor,6,256,AMD Ryzen 7,98,19019,2993.43
+HP,mobile,5.8,2.3,Poor,6,1024,AMD Ryzen 5,65,77739,1155.8
+Acer,laptop,4.8,5.2,Fair,8,256,Snapdragon 888,72,145358,22865.05
+Asus,mobile,4.9,8.9,Fair,6,256,Snapdragon 888,66,26984,6560.1
+Sony,mobile,4.6,1.2,Poor,8,128,AMD Ryzen 5,61,75298,5118.25
+Xiaomi,tablet,5.1,6.5,Fair,8,512,MediaTek Helio,69,59101,2583.48
+OnePlus,mobile,1.3,7.0,Good,16,64,Intel i3,93,34485,11811.6
+Apple,mobile,2.8,10.3,Good,4,128,Intel i3,53,147574,18473.67
+Asus,laptop,0.8,8.0,Poor,32,512,Intel i3,40,154516,23170.81
+Acer,laptop,0.6,6.8,Fair,16,256,Intel i3,72,197939,53365.91
+Xiaomi,mobile,1.1,2.1,Good,6,128,AMD Ryzen 7,92,107914,27405.21
+Lenovo,laptop,0.9,11.6,Poor,16,128,AMD Ryzen 5,59,194317,23442.29
+Samsung,tablet,6.0,8.1,Excellent,4,512,Apple M1,64,159887,23150.22
+Asus,mobile,4.0,8.7,Excellent,12,512,Snapdragon 888,76,39998,11555.75
+Acer,mobile,1.8,10.9,Poor,8,64,Intel i5,83,88498,3670.04
+Acer,tablet,4.1,3.0,Fair,4,128,Intel i7,88,119410,11939.38
+Samsung,laptop,1.4,3.6,Poor,32,1024,Snapdragon 888,64,51687,25586.66
+Samsung,tablet,4.6,4.8,Excellent,12,128,Intel i5,61,173641,33675.77
+Sony,tablet,2.7,9.5,Excellent,32,256,MediaTek Helio,71,74805,30163.41
+OnePlus,tablet,5.7,5.8,Poor,4,1024,AMD Ryzen 7,91,79605,4199.12
+Samsung,mobile,2.0,5.2,Good,32,512,Snapdragon 888,63,42931,28784.86
+Samsung,mobile,5.7,5.9,Fair,4,128,Intel i5,51,127978,7271.56
+Asus,tablet,3.6,5.5,Excellent,4,256,Intel i5,78,171773,28244.55
+OnePlus,laptop,0.6,5.6,Excellent,32,1024,AMD Ryzen 5,76,151604,212713.23
+Dell,tablet,2.6,2.5,Fair,8,512,Intel i7,44,58832,14600.97
+Xiaomi,laptop,2.8,6.3,Excellent,8,256,AMD Ryzen 5,86,178848,70527.59
+Asus,tablet,3.9,6.0,Good,8,64,Apple M1,61,177579,24532.04
+Xiaomi,laptop,2.9,5.7,Good,8,256,AMD Ryzen 5,70,97361,33724.62
+Dell,laptop,5.8,4.2,Poor,16,128,Snapdragon 888,64,88479,5861.64
+Xiaomi,laptop,1.1,7.2,Good,32,1024,Intel i3,100,136011,106716.78
+HP,laptop,4.9,10.1,Excellent,12,512,Intel i7,80,94385,50182.87
+HP,laptop,4.1,8.9,Poor,4,512,MediaTek Helio,77,120068,7926.03
+Acer,tablet,5.6,10.6,Poor,16,64,Snapdragon 888,84,155746,5795.86
+Sony,tablet,5.5,2.2,Good,32,256,Intel i7,81,175609,41502.19
+Apple,tablet,5.9,8.5,Poor,8,512,Intel i5,40,40849,1000.0
+Lenovo,mobile,3.3,6.7,Good,12,256,Apple M1,69,193141,43498.73
+Sony,tablet,3.3,4.8,Excellent,12,64,AMD Ryzen 7,66,37506,14067.01
+Samsung,tablet,1.3,4.4,Poor,6,1024,MediaTek Helio,62,139823,11845.31
+Samsung,laptop,4.5,6.0,Excellent,8,64,Intel i5,41,104935,26236.15
+Samsung,tablet,4.9,11.2,Good,16,128,Intel i7,61,161761,26658.44
+Xiaomi,laptop,1.8,5.5,Good,6,512,Apple M1,41,175984,60843.74
+HP,laptop,3.8,5.3,Good,6,256,Intel i5,76,41673,17564.62
+Acer,mobile,2.5,3.2,Excellent,8,512,Snapdragon 888,78,116879,37258.96
+Sony,laptop,3.7,4.8,Poor,16,128,AMD Ryzen 7,98,176083,24991.21
+Sony,mobile,4.2,4.4,Good,8,64,Intel i7,63,196780,23851.46
+Dell,tablet,2.6,7.6,Poor,12,128,MediaTek Helio,80,155870,9122.43
+Dell,tablet,1.4,4.2,Good,8,512,Intel i3,95,109119,35852.29
+Apple,laptop,1.3,10.0,Poor,12,512,Apple M1,85,131353,50196.67
+Asus,mobile,1.0,1.3,Good,8,64,AMD Ryzen 7,54,155930,27485.74
+Lenovo,mobile,4.8,7.2,Poor,16,1024,Intel i5,76,44938,5646.72
+Lenovo,tablet,5.0,5.0,Excellent,32,512,AMD Ryzen 5,67,41847,20183.84
+HP,laptop,5.3,1.4,Fair,8,64,MediaTek Helio,95,45772,4841.51
+HP,mobile,5.0,7.5,Fair,32,1024,Apple M1,50,176520,23154.33
+Dell,mobile,5.0,9.9,Fair,16,256,Intel i7,60,199563,18615.45
+Lenovo,laptop,3.7,11.5,Excellent,6,512,Intel i3,57,186939,49685.2
+Dell,tablet,5.3,3.7,Fair,6,512,MediaTek Helio,49,166368,8228.54
+Lenovo,tablet,2.8,6.0,Excellent,12,1024,AMD Ryzen 7,84,111749,63872.52
+Asus,laptop,2.3,1.0,Excellent,32,512,Snapdragon 888,94,31601,66153.61
+Acer,laptop,1.7,5.7,Good,12,256,Snapdragon 888,93,89342,56804.66
+OnePlus,tablet,3.7,7.2,Poor,8,64,Intel i3,46,179149,5741.36
+Asus,mobile,1.2,10.4,Poor,12,64,Apple M1,52,195510,11236.31
+Dell,tablet,2.2,10.6,Fair,4,256,AMD Ryzen 7,45,112476,13760.41
+Dell,mobile,2.7,4.4,Good,12,64,Intel i5,40,70947,13137.0
+Asus,mobile,1.2,3.5,Poor,4,64,Snapdragon 888,92,46612,5324.95
+Xiaomi,tablet,1.2,1.8,Poor,4,64,Intel i5,60,111354,6709.41
+Lenovo,mobile,2.6,9.9,Good,32,128,Intel i5,73,162663,38001.33
+Apple,tablet,4.1,5.8,Good,32,128,Apple M1,79,194979,66961.29
+Asus,mobile,1.0,2.1,Excellent,16,512,Snapdragon 888,67,97445,53052.15
+Dell,mobile,2.0,1.9,Fair,32,64,AMD Ryzen 7,53,150724,24564.39
+Sony,tablet,1.5,5.3,Excellent,6,512,Apple M1,47,78198,42835.88
+Asus,tablet,3.8,6.8,Excellent,8,256,Intel i7,64,163997,38733.93
+Xiaomi,laptop,3.5,2.9,Poor,4,64,Intel i5,40,83730,4483.69
+HP,mobile,5.6,11.4,Poor,16,256,Apple M1,67,198975,8107.52
+Xiaomi,mobile,4.0,6.9,Good,8,64,AMD Ryzen 7,45,149035,10817.0
+HP,mobile,3.5,5.3,Excellent,8,512,AMD Ryzen 5,43,79088,20717.67
+Samsung,laptop,1.1,7.7,Excellent,8,128,Intel i5,40,50969,33049.25
+Apple,mobile,3.2,4.8,Fair,6,256,Intel i7,87,85454,17720.08
+Samsung,mobile,2.3,5.7,Excellent,8,1024,Intel i5,71,134327,54921.34
+Acer,laptop,0.8,10.5,Good,8,128,AMD Ryzen 7,89,41975,33283.3
+Sony,tablet,4.5,3.5,Excellent,4,64,AMD Ryzen 5,42,138670,15075.7
+OnePlus,laptop,5.6,3.0,Excellent,16,512,AMD Ryzen 5,60,80080,33766.03
+Xiaomi,tablet,2.3,10.1,Fair,4,1024,Intel i3,51,73506,8844.41
+Acer,mobile,5.7,1.8,Poor,8,256,Snapdragon 888,45,159989,2127.05
+Asus,mobile,2.5,4.2,Fair,32,1024,AMD Ryzen 5,69,111540,29204.68
+Sony,laptop,6.0,9.5,Good,6,64,Apple M1,41,76078,9753.87
+Acer,laptop,4.0,8.6,Excellent,8,64,Apple M1,94,95612,43585.07
+Samsung,mobile,3.4,3.6,Poor,4,128,AMD Ryzen 7,45,26508,1868.69
+HP,tablet,2.8,10.9,Poor,32,64,Intel i5,72,49999,4189.17
+Xiaomi,mobile,3.8,1.7,Good,6,256,AMD Ryzen 7,94,97577,17569.1
+Xiaomi,tablet,5.1,4.6,Poor,8,128,Intel i5,100,68139,3906.04
+Dell,tablet,1.1,2.2,Poor,12,256,Apple M1,47,155489,17076.34
+OnePlus,mobile,3.0,6.1,Excellent,4,128,AMD Ryzen 7,92,199734,37514.46
+Sony,mobile,1.7,10.4,Good,4,128,Snapdragon 888,65,149600,24027.71
+Apple,tablet,2.1,10.0,Good,4,512,MediaTek Helio,75,159210,32679.39
+HP,mobile,3.0,9.8,Good,4,64,Intel i3,93,73271,7932.35
+Dell,mobile,5.0,5.1,Excellent,16,1024,AMD Ryzen 7,98,34657,19583.63
+Apple,mobile,1.6,8.1,Good,4,256,Intel i5,42,135847,24473.42
+Apple,mobile,5.6,5.8,Poor,12,64,Apple M1,83,126847,4170.45
+Dell,laptop,1.7,3.1,Fair,12,128,Intel i3,79,177313,40501.53
+Sony,mobile,4.1,6.5,Poor,4,64,AMD Ryzen 7,64,50975,1483.6
+Xiaomi,mobile,4.0,9.8,Good,32,1024,Intel i3,64,109139,21439.49
+Asus,tablet,4.8,4.8,Fair,12,256,Intel i7,41,98591,10788.34
+Sony,mobile,0.7,9.9,Fair,4,512,Snapdragon 888,89,168089,32438.82
+HP,mobile,1.1,8.2,Fair,16,64,AMD Ryzen 5,76,116822,18687.03
+OnePlus,mobile,1.5,7.5,Fair,16,64,Snapdragon 888,100,163806,27492.46
+Sony,mobile,3.6,3.1,Poor,16,256,Intel i7,71,24951,4334.85
+Samsung,mobile,1.8,3.4,Poor,4,256,AMD Ryzen 5,91,49207,4122.91
+OnePlus,tablet,1.5,9.8,Fair,4,64,Intel i7,77,199731,23710.18
+Dell,mobile,5.2,10.5,Excellent,8,512,Intel i5,61,94105,15229.25
+OnePlus,mobile,5.9,9.1,Poor,32,512,Snapdragon 888,51,162318,6915.14
+Sony,laptop,1.7,7.5,Good,12,256,AMD Ryzen 7,48,61585,41156.18
+Apple,tablet,5.7,5.3,Excellent,6,1024,Snapdragon 888,98,175269,44235.27
+HP,tablet,3.6,11.3,Good,8,64,AMD Ryzen 5,62,98759,15070.01
+Dell,tablet,5.4,2.0,Fair,12,64,AMD Ryzen 7,53,80415,6742.31
+Samsung,laptop,1.9,2.2,Excellent,4,512,MediaTek Helio,86,125009,66360.99
+Dell,laptop,3.2,5.2,Poor,4,512,AMD Ryzen 5,50,133302,13350.59
+Samsung,mobile,2.1,4.5,Excellent,4,256,Intel i7,96,113424,44382.12
+Dell,tablet,0.9,11.4,Excellent,8,1024,MediaTek Helio,85,23124,19136.68
+Xiaomi,tablet,1.4,10.8,Good,4,64,Snapdragon 888,53,64803,10716.49
+Xiaomi,tablet,3.5,11.2,Fair,32,256,AMD Ryzen 7,55,40143,10177.05
+Apple,laptop,3.6,10.2,Good,4,256,Intel i3,67,37971,15076.3
+Lenovo,tablet,3.9,6.3,Excellent,4,128,Intel i7,80,91496,22422.96
+Samsung,laptop,5.1,4.4,Poor,12,512,AMD Ryzen 7,45,183261,16642.75
+Acer,laptop,1.5,10.7,Fair,6,512,Intel i3,56,130275,28379.92
+Asus,laptop,1.7,4.0,Excellent,6,64,Intel i5,82,105122,49929.28
+Acer,laptop,5.8,7.5,Excellent,12,1024,Apple M1,74,195110,69932.31
+Asus,tablet,5.3,6.2,Excellent,12,64,Intel i7,47,132713,15783.98
+Dell,mobile,5.8,9.9,Good,4,512,Intel i5,83,129135,12261.31
+HP,tablet,1.3,7.5,Fair,32,64,Intel i5,64,160847,27499.3
+Xiaomi,tablet,2.3,4.0,Poor,4,1024,Apple M1,47,123643,13214.57
+Dell,mobile,3.6,7.4,Excellent,4,1024,Intel i5,90,89997,25797.57
+Acer,laptop,5.3,3.9,Poor,16,1024,MediaTek Helio,42,60141,3470.18
+Lenovo,laptop,1.3,7.7,Poor,4,512,Snapdragon 888,84,77279,14977.27
+Apple,tablet,3.1,4.0,Fair,4,256,AMD Ryzen 7,59,88491,13103.02
+Asus,tablet,4.3,11.7,Good,6,256,MediaTek Helio,89,99113,11019.44
+Lenovo,tablet,2.8,8.1,Good,12,128,Apple M1,87,141998,40240.47
+Acer,laptop,5.0,6.7,Good,4,256,Apple M1,48,152438,25360.34
+Sony,mobile,1.5,10.6,Good,4,128,Intel i3,69,28253,7603.34
+OnePlus,tablet,1.6,5.1,Poor,16,512,Intel i5,83,23011,9234.98
+HP,laptop,3.2,5.9,Poor,16,1024,Snapdragon 888,62,57864,15573.02
+Lenovo,tablet,5.1,2.0,Excellent,12,64,Intel i7,94,165014,31050.57
+HP,mobile,4.1,8.5,Fair,32,512,Intel i3,95,193834,22565.1
+Apple,laptop,5.5,8.1,Excellent,6,256,AMD Ryzen 7,85,183490,61510.26
+Lenovo,laptop,5.4,10.4,Poor,8,128,MediaTek Helio,59,192522,4036.81
+Acer,tablet,2.7,2.1,Fair,16,1024,AMD Ryzen 7,59,194414,41661.72
+Samsung,laptop,0.9,11.9,Fair,8,256,AMD Ryzen 7,52,54303,28670.66
+Acer,mobile,5.4,9.9,Poor,32,256,Intel i7,86,21672,1882.42
+Asus,laptop,1.9,5.6,Poor,32,64,AMD Ryzen 5,61,73291,10700.34
+Acer,tablet,4.8,11.0,Fair,16,256,Intel i7,93,187389,24157.42
+Acer,mobile,2.1,6.2,Fair,32,1024,Intel i7,100,193182,60324.63
+OnePlus,tablet,1.0,4.9,Fair,12,256,Snapdragon 888,56,168503,34744.35
+Lenovo,laptop,5.2,6.2,Excellent,12,128,Intel i5,95,193440,49182.58
+Xiaomi,tablet,2.1,1.6,Good,6,128,Snapdragon 888,66,164265,25937.85
+Asus,mobile,2.2,8.9,Excellent,12,256,Intel i7,60,181330,51258.91
+Apple,mobile,3.0,3.3,Good,16,128,MediaTek Helio,90,38079,13650.61
+Dell,tablet,2.9,5.7,Poor,12,512,Intel i3,42,154927,8115.2
+HP,tablet,2.6,1.2,Fair,16,128,Intel i3,83,16081,6205.63
+HP,mobile,4.3,4.8,Good,4,512,AMD Ryzen 7,50,32114,4979.7
+Apple,laptop,5.7,6.0,Fair,12,128,Snapdragon 888,97,143497,26285.45
+OnePlus,mobile,1.4,11.0,Poor,4,128,AMD Ryzen 5,86,49394,4458.01
+HP,tablet,0.6,6.6,Excellent,8,64,Apple M1,96,182856,71108.24
+Lenovo,tablet,3.9,7.5,Excellent,32,64,Intel i3,43,195813,28766.49
+Samsung,laptop,2.9,2.4,Fair,12,128,AMD Ryzen 5,84,194762,48518.85
+Apple,laptop,2.8,2.1,Fair,16,1024,Intel i7,66,42502,41646.83
+Acer,tablet,3.9,4.1,Excellent,12,128,AMD Ryzen 5,89,83942,25011.43
+Acer,mobile,2.5,5.5,Good,4,1024,MediaTek Helio,98,69445,15238.16
+Asus,laptop,1.8,1.1,Excellent,4,1024,MediaTek Helio,49,38614,22990.94
+Acer,mobile,4.5,2.1,Fair,32,128,MediaTek Helio,58,84238,9441.12
+Asus,mobile,1.0,2.9,Excellent,8,256,Snapdragon 888,67,45382,23243.29
+Samsung,mobile,0.6,2.5,Good,8,256,MediaTek Helio,79,85335,25910.1
+Samsung,laptop,5.0,3.0,Poor,12,512,AMD Ryzen 7,93,116113,18279.23
+Asus,laptop,4.1,9.8,Excellent,6,64,Intel i7,46,124059,33157.72
+Sony,laptop,4.9,8.5,Good,16,512,Snapdragon 888,79,22554,20356.29
+Dell,laptop,5.6,2.2,Poor,12,64,Intel i5,56,186697,7665.13
+OnePlus,mobile,4.4,8.5,Good,32,256,Intel i5,67,188464,33081.68
+HP,laptop,2.4,8.4,Poor,6,1024,Intel i3,40,183663,15621.83
+Dell,tablet,5.2,10.4,Good,4,512,Snapdragon 888,55,101742,14065.88
+Lenovo,mobile,3.3,7.1,Poor,12,128,Intel i5,69,131441,5484.93
+Sony,laptop,1.0,6.5,Fair,4,512,Intel i3,46,120759,28359.75
+Xiaomi,mobile,3.6,1.0,Excellent,16,1024,AMD Ryzen 7,96,148257,59804.7
+Acer,mobile,4.1,6.0,Fair,8,64,AMD Ryzen 5,94,134133,7084.22
+OnePlus,tablet,4.7,7.6,Fair,32,512,Intel i5,46,187729,20012.31
+HP,mobile,2.4,10.1,Fair,16,1024,Snapdragon 888,84,42871,12130.61
+Apple,mobile,3.2,10.0,Poor,4,256,AMD Ryzen 5,52,46652,3114.07
+Xiaomi,mobile,3.0,9.6,Fair,4,512,Intel i3,99,181000,15140.45
+Sony,mobile,4.7,6.0,Good,12,64,Intel i3,75,128458,14664.53
+Sony,laptop,5.6,9.6,Good,32,1024,Intel i7,86,48654,37755.81
+Samsung,laptop,4.1,7.7,Fair,16,512,Apple M1,78,196538,71185.75
+HP,laptop,2.7,4.8,Fair,12,128,Intel i7,66,172948,41586.26
+Acer,laptop,5.1,7.0,Fair,32,1024,AMD Ryzen 5,52,69974,16963.3
+Sony,tablet,2.1,4.8,Good,32,128,Snapdragon 888,85,45252,28619.36
+OnePlus,tablet,3.1,7.3,Poor,32,1024,AMD Ryzen 7,96,125726,24536.72
+Apple,tablet,1.1,5.2,Excellent,32,64,AMD Ryzen 5,57,57188,40720.99
+Lenovo,tablet,1.9,10.2,Fair,6,1024,Intel i3,62,133644,16529.1
+Samsung,tablet,5.3,9.1,Good,32,1024,Apple M1,55,148935,42545.34
+Lenovo,tablet,4.2,11.2,Poor,12,256,Intel i3,40,80887,1500.98
+HP,tablet,5.3,10.5,Poor,6,256,AMD Ryzen 5,89,65724,4131.1
+Lenovo,laptop,1.5,8.5,Good,6,1024,Intel i5,64,25652,25291.07
+Xiaomi,laptop,3.6,2.4,Fair,4,256,MediaTek Helio,85,55581,8225.58
+Apple,mobile,5.6,7.6,Fair,12,1024,Snapdragon 888,44,98324,10228.86
+Acer,mobile,5.8,6.7,Good,12,1024,Apple M1,45,106593,12100.23
+HP,mobile,4.1,4.6,Fair,6,1024,MediaTek Helio,75,185210,13392.96
+Apple,mobile,4.2,5.9,Good,4,256,Apple M1,98,44720,17289.54
+Xiaomi,laptop,3.5,4.1,Fair,16,1024,MediaTek Helio,71,26495,9850.91
+Lenovo,tablet,1.6,6.7,Excellent,6,1024,Intel i3,80,32163,21388.43
+HP,tablet,4.0,3.3,Poor,4,128,Apple M1,81,33905,2385.53
+Dell,mobile,3.0,4.6,Excellent,4,64,Intel i7,90,81036,19948.01
+Acer,mobile,3.7,3.5,Fair,12,512,MediaTek Helio,80,121023,12003.21
+Xiaomi,laptop,0.6,8.4,Excellent,32,1024,Intel i5,88,168513,190481.56
+Apple,tablet,5.2,4.9,Excellent,8,256,Intel i5,58,129734,24602.74
+Xiaomi,laptop,5.0,1.3,Good,16,128,Intel i7,87,117496,34087.87
+Acer,laptop,5.8,2.6,Fair,4,1024,Intel i7,47,25950,8571.95
+Apple,tablet,3.8,6.9,Excellent,8,128,Snapdragon 888,53,123174,31533.32
+Acer,mobile,1.4,3.4,Fair,6,64,Intel i7,82,163712,18700.88
+Apple,tablet,3.0,7.0,Fair,32,64,AMD Ryzen 7,46,66751,17277.07
+Sony,laptop,5.7,4.9,Good,4,256,Intel i5,97,65724,15599.62
+OnePlus,laptop,3.0,7.8,Fair,32,1024,Intel i7,76,163599,92635.91
+OnePlus,laptop,5.8,2.9,Fair,6,128,Apple M1,57,109237,14383.19
+Dell,tablet,4.5,10.7,Poor,12,256,AMD Ryzen 7,71,159617,10610.65
+Samsung,mobile,4.1,1.9,Fair,6,1024,AMD Ryzen 5,56,179264,18006.76
+Samsung,tablet,0.9,1.2,Excellent,16,1024,Apple M1,89,169674,168486.39
+HP,mobile,3.5,7.0,Poor,32,128,Snapdragon 888,65,73538,5908.64
+Sony,tablet,5.2,2.5,Excellent,12,256,Intel i3,82,77621,14158.34
+Sony,tablet,1.4,6.7,Poor,6,128,Intel i7,87,141747,12345.34
+OnePlus,mobile,1.7,6.4,Excellent,8,256,AMD Ryzen 5,42,190265,40265.27
+HP,tablet,5.5,5.0,Poor,12,64,Intel i3,81,99953,5424.48
+Samsung,tablet,5.8,8.0,Fair,32,256,Intel i7,64,186357,20712.56
+Xiaomi,laptop,3.7,10.9,Excellent,16,256,Apple M1,98,73431,59752.62
+Acer,laptop,2.4,10.5,Poor,12,1024,Intel i3,72,51429,10934.73
+Asus,mobile,1.8,6.7,Fair,6,128,Intel i7,50,109954,17984.69
+Sony,tablet,5.0,8.3,Poor,8,64,MediaTek Helio,83,140518,5501.03
+Asus,mobile,3.7,8.1,Poor,4,128,Intel i3,48,165336,3257.07
+Sony,mobile,1.2,6.6,Good,4,128,AMD Ryzen 7,99,62195,19387.33
+Acer,laptop,3.8,7.2,Excellent,32,256,Intel i5,53,132755,58952.22
+Sony,laptop,5.3,2.9,Poor,16,128,Intel i7,79,187922,17587.97
+Acer,laptop,1.4,8.5,Poor,16,1024,Intel i5,54,114145,21723.66
+Xiaomi,mobile,1.1,3.2,Poor,6,1024,Intel i5,51,139746,7636.93
+Sony,tablet,0.7,9.6,Excellent,4,512,Intel i7,97,173197,85813.69
+Acer,mobile,5.4,9.5,Poor,16,512,Snapdragon 888,95,26387,1000.0
+Acer,laptop,1.8,9.8,Poor,8,1024,Intel i5,67,50096,14251.56
+Lenovo,laptop,4.7,11.0,Excellent,8,1024,Apple M1,56,64550,41676.78
+Apple,tablet,4.6,1.1,Excellent,16,64,Apple M1,81,68849,31667.5
+OnePlus,laptop,2.5,2.7,Fair,8,1024,Apple M1,76,110851,62008.27
+Sony,laptop,6.0,5.4,Good,12,1024,MediaTek Helio,51,112049,19213.73
+Acer,tablet,3.2,11.9,Fair,32,512,Intel i7,94,187827,44014.68
+Samsung,tablet,1.8,9.6,Good,4,128,Apple M1,90,103719,35561.79
+Acer,tablet,4.3,8.8,Good,12,64,Intel i5,92,53096,10885.34
+Asus,tablet,2.9,1.7,Good,8,64,Intel i3,86,115748,15982.33
+Xiaomi,tablet,4.1,4.2,Excellent,6,512,MediaTek Helio,40,67876,9615.41
+Acer,laptop,1.6,9.6,Good,16,128,Intel i3,63,77719,29711.78
+Apple,mobile,1.0,4.0,Poor,8,512,Apple M1,77,67510,13280.62
+Acer,mobile,4.6,1.8,Excellent,16,256,Snapdragon 888,62,87484,21202.21
+HP,tablet,5.8,6.0,Poor,16,64,AMD Ryzen 7,51,121727,6429.96
+Acer,mobile,3.6,6.5,Fair,4,1024,AMD Ryzen 7,96,156008,17641.77
+Sony,laptop,4.3,11.6,Poor,6,256,MediaTek Helio,83,135775,9905.7
+Sony,mobile,3.2,3.8,Poor,32,128,AMD Ryzen 5,91,97766,9371.9
+Xiaomi,laptop,3.3,1.1,Fair,6,256,Intel i5,65,191605,27997.4
+OnePlus,mobile,3.6,3.0,Fair,8,128,AMD Ryzen 7,51,194072,15114.29
+HP,laptop,4.6,3.6,Good,8,128,AMD Ryzen 5,52,80456,16161.78
+Sony,laptop,1.4,2.2,Excellent,32,512,Intel i3,88,156944,163352.67
+Apple,laptop,2.5,4.5,Fair,12,128,AMD Ryzen 7,65,73220,33864.63
+Sony,mobile,0.8,9.8,Poor,16,64,Snapdragon 888,65,194919,14351.79
+Dell,laptop,5.9,8.7,Poor,8,64,Intel i3,83,70247,3263.14
+Xiaomi,tablet,1.1,5.0,Fair,6,1024,AMD Ryzen 7,55,85623,19845.1
+Asus,tablet,2.4,3.0,Poor,6,512,Snapdragon 888,63,120012,8598.25
+Lenovo,laptop,1.5,2.4,Good,4,256,AMD Ryzen 5,75,128303,49498.78
+Xiaomi,mobile,1.3,11.6,Good,12,64,Intel i7,66,145966,27996.34
+Dell,tablet,3.3,8.9,Poor,8,256,Intel i3,65,40945,4146.4
+Dell,mobile,1.7,3.8,Excellent,12,256,AMD Ryzen 7,63,109452,44018.99
+Acer,tablet,5.6,3.8,Excellent,12,64,Snapdragon 888,95,193149,23094.94
+Sony,mobile,3.7,8.1,Good,8,256,Snapdragon 888,83,148809,28131.81
+Asus,tablet,3.0,1.9,Fair,12,128,Intel i7,80,103444,17590.39
+Xiaomi,tablet,3.9,5.5,Excellent,4,128,Snapdragon 888,54,97177,15101.56
+OnePlus,tablet,2.1,3.9,Poor,8,512,Snapdragon 888,87,168857,16935.04
+Acer,laptop,2.8,3.0,Excellent,6,128,AMD Ryzen 7,100,198683,85045.95
+Samsung,mobile,1.4,2.1,Excellent,12,1024,Intel i3,41,119074,41067.43
+Acer,mobile,1.1,7.8,Excellent,32,512,AMD Ryzen 7,54,79853,45791.19
+Lenovo,laptop,3.9,2.4,Good,4,64,Snapdragon 888,95,100249,23596.51
+Asus,laptop,5.9,6.9,Fair,16,512,Intel i7,100,197877,35472.39
+Acer,mobile,3.7,6.0,Poor,16,1024,AMD Ryzen 7,98,106008,12186.32
+Asus,tablet,1.7,2.0,Fair,8,512,AMD Ryzen 7,49,94579,18836.27
+Apple,mobile,3.4,9.3,Good,8,256,MediaTek Helio,74,17180,7141.2
+Asus,laptop,2.1,9.4,Fair,16,128,Intel i3,75,112948,25089.42
+HP,laptop,5.4,5.8,Good,6,512,Apple M1,54,83938,22512.5
+Samsung,laptop,3.9,6.7,Fair,8,1024,AMD Ryzen 7,66,64283,26133.02
+Samsung,mobile,1.3,2.2,Poor,16,512,AMD Ryzen 7,84,178251,24930.31
+Asus,mobile,2.3,2.7,Excellent,6,64,AMD Ryzen 7,57,47778,13616.46
+Asus,tablet,0.5,2.0,Excellent,12,128,Snapdragon 888,66,96677,43281.35
+Asus,laptop,3.1,9.7,Fair,4,128,Intel i3,57,117871,13042.14
+Samsung,tablet,3.1,3.1,Fair,12,64,Intel i5,89,80263,16253.35
+Xiaomi,laptop,1.9,11.9,Good,12,64,AMD Ryzen 5,70,117006,34471.53
+Lenovo,laptop,1.4,9.0,Excellent,8,512,AMD Ryzen 7,52,109483,80605.6
+Apple,tablet,1.7,2.2,Poor,8,64,Intel i7,90,87377,11191.97
+Sony,mobile,2.7,3.7,Excellent,16,512,Intel i7,63,38456,29751.89
+HP,mobile,3.2,8.5,Fair,32,64,Intel i3,62,183971,17140.35
+Dell,tablet,3.4,2.2,Poor,6,256,Snapdragon 888,91,130007,6374.22
+HP,mobile,4.3,4.9,Good,8,64,MediaTek Helio,85,129688,9146.49
+Acer,laptop,3.5,6.4,Good,16,256,Snapdragon 888,86,137786,57590.52
+Lenovo,tablet,5.5,7.1,Excellent,16,128,MediaTek Helio,58,84035,10132.94
+Acer,laptop,3.0,9.5,Poor,32,128,Intel i3,79,110440,14515.71
+Sony,mobile,2.3,1.7,Poor,6,1024,MediaTek Helio,89,159563,10438.58
+Dell,tablet,2.1,5.5,Fair,4,64,Intel i5,42,49019,5899.9
+Dell,mobile,1.6,6.3,Excellent,4,1024,Apple M1,82,143426,65212.13
+Acer,tablet,4.4,3.8,Fair,6,1024,Intel i5,40,69719,9339.9
+Asus,mobile,3.1,8.0,Fair,16,512,Snapdragon 888,90,30283,10410.38
+Sony,laptop,3.4,9.1,Fair,4,128,Intel i5,46,75559,12776.02
+Acer,laptop,1.5,6.8,Good,16,128,Apple M1,87,42659,41967.92
+Sony,laptop,4.2,8.7,Poor,4,128,Intel i7,75,120265,10158.93
+Acer,laptop,4.1,6.9,Poor,8,256,Snapdragon 888,94,112444,11733.61
+Xiaomi,tablet,2.9,9.0,Good,16,1024,AMD Ryzen 5,64,159241,39855.74
+Lenovo,laptop,5.8,5.9,Poor,4,64,AMD Ryzen 7,78,19273,1103.43
+Acer,mobile,6.0,4.3,Fair,6,128,Snapdragon 888,41,195805,5595.69
+Lenovo,tablet,3.3,7.3,Good,4,64,MediaTek Helio,62,55922,9566.84
+Dell,laptop,2.5,7.4,Good,8,256,Intel i5,76,119804,52133.67
+Sony,mobile,4.5,9.0,Poor,6,512,Intel i5,78,183363,7392.44
+Lenovo,mobile,4.5,7.3,Excellent,4,256,Snapdragon 888,96,128850,23784.37
+Xiaomi,mobile,5.3,3.5,Excellent,32,512,Intel i3,59,152463,21582.64
+Apple,laptop,3.5,2.6,Good,6,64,Apple M1,68,171010,58139.86
+Sony,tablet,1.0,5.8,Poor,6,128,Snapdragon 888,45,139742,8135.19
+Sony,tablet,0.8,5.4,Excellent,12,1024,Apple M1,89,197942,155650.96
+Dell,mobile,3.1,3.2,Poor,32,1024,AMD Ryzen 5,75,176479,19386.61
+Acer,mobile,1.8,3.9,Poor,8,1024,Intel i5,47,191094,11704.43
+Xiaomi,laptop,2.5,3.1,Fair,16,64,AMD Ryzen 7,50,106676,26406.24
+Sony,laptop,3.9,5.8,Good,6,256,Intel i7,88,37495,25737.82
+Samsung,tablet,0.8,11.4,Good,8,64,Snapdragon 888,84,44170,18628.34
+Lenovo,laptop,3.1,4.7,Good,6,1024,AMD Ryzen 7,75,141622,70719.51
+Sony,tablet,6.0,8.6,Excellent,12,1024,Intel i3,56,59648,8129.73
+Apple,laptop,1.6,8.7,Fair,4,512,Intel i3,44,116880,28962.78
+Lenovo,tablet,5.2,8.3,Excellent,4,256,Apple M1,54,114798,19016.74
+Acer,tablet,1.0,4.5,Excellent,6,128,MediaTek Helio,75,20633,6948.75
+Apple,mobile,5.6,4.4,Poor,12,128,Intel i3,62,194388,6875.62
+OnePlus,laptop,3.9,3.6,Fair,4,256,Apple M1,96,22724,12542.83
+Acer,laptop,1.7,4.8,Poor,32,128,Intel i5,86,115193,22828.66
+Acer,tablet,3.9,7.9,Good,12,128,Intel i7,67,96889,20612.1
+Sony,laptop,3.0,2.4,Good,16,1024,AMD Ryzen 5,95,51204,59252.52
+Lenovo,tablet,4.4,6.8,Good,12,128,Intel i7,60,32777,9909.22
+Acer,tablet,5.7,2.3,Fair,6,64,Snapdragon 888,96,123538,7382.33
+Xiaomi,laptop,2.9,11.3,Fair,6,128,Intel i5,48,63430,10029.49
+Apple,tablet,3.9,7.7,Good,16,128,AMD Ryzen 5,83,21837,10254.96
+OnePlus,mobile,4.3,6.2,Poor,32,256,Intel i7,94,116570,13543.57
+Asus,laptop,1.3,3.1,Excellent,12,64,AMD Ryzen 7,100,123277,89289.0
+HP,tablet,4.2,3.2,Good,4,128,MediaTek Helio,95,176758,15056.36
+Asus,tablet,2.3,6.0,Good,12,512,Intel i3,78,114712,29479.62
+OnePlus,laptop,3.9,9.2,Excellent,16,64,MediaTek Helio,69,26119,14220.18
+HP,tablet,3.5,11.8,Excellent,16,512,Intel i3,52,91330,23994.58
+Asus,laptop,5.4,9.5,Fair,12,128,Apple M1,58,175729,23372.71
+Apple,tablet,3.3,2.6,Poor,4,1024,Intel i5,51,168471,11532.73
+Acer,mobile,2.7,4.6,Excellent,6,512,AMD Ryzen 5,96,134192,36503.69
+Samsung,laptop,2.3,8.1,Good,32,64,Intel i5,47,132807,53224.11
+OnePlus,mobile,3.4,5.2,Good,12,1024,Apple M1,42,59796,20752.69
+OnePlus,tablet,5.3,10.5,Good,6,128,Intel i3,66,95756,8644.62
+Lenovo,tablet,4.7,5.9,Good,4,128,AMD Ryzen 5,40,178200,12796.73
+Lenovo,mobile,3.0,10.4,Excellent,16,512,AMD Ryzen 5,53,169366,40211.42
+Asus,laptop,2.8,1.9,Excellent,6,1024,AMD Ryzen 7,79,179793,115023.46
+Acer,mobile,0.8,2.6,Fair,4,128,Intel i3,82,166543,16857.25
+Sony,laptop,2.3,2.0,Excellent,12,128,Intel i7,83,89548,84259.03
+Sony,tablet,4.3,7.5,Good,12,1024,Snapdragon 888,99,24395,17996.33
+Samsung,laptop,2.3,10.9,Excellent,12,1024,Intel i5,58,138421,103290.61
+Dell,mobile,4.3,4.0,Poor,16,128,AMD Ryzen 5,79,30252,1038.58
+Samsung,tablet,4.5,7.9,Excellent,12,1024,AMD Ryzen 7,67,174604,55010.34
+OnePlus,laptop,3.4,11.9,Fair,6,1024,MediaTek Helio,73,180637,33278.17
+Asus,laptop,4.9,10.7,Good,32,256,AMD Ryzen 5,40,45987,17217.61
+Apple,laptop,3.9,2.3,Good,16,512,Apple M1,42,102501,66131.03
+OnePlus,tablet,4.9,3.3,Good,32,256,AMD Ryzen 7,90,32782,16533.96
+Lenovo,laptop,3.3,4.6,Excellent,4,256,Snapdragon 888,65,164139,54838.41
+Sony,mobile,5.1,3.1,Fair,32,512,MediaTek Helio,91,24321,9307.99
+Dell,laptop,1.4,6.1,Fair,12,512,Intel i3,93,151596,56440.86
+Lenovo,tablet,4.5,4.5,Excellent,6,1024,Snapdragon 888,91,107692,34585.79
+Samsung,mobile,2.0,1.3,Poor,32,1024,Intel i7,76,173777,34508.61
+Xiaomi,mobile,3.8,10.5,Fair,32,256,Intel i3,57,123493,12320.12
+Samsung,laptop,5.3,5.1,Fair,6,1024,AMD Ryzen 7,51,44420,12901.04
+OnePlus,mobile,4.8,11.0,Poor,16,64,MediaTek Helio,97,146086,3205.76
+Dell,mobile,2.4,6.3,Fair,8,128,Intel i5,92,150304,19843.78
+Dell,mobile,4.5,6.1,Excellent,4,256,Intel i3,83,170788,22581.4
+Samsung,laptop,3.1,1.5,Fair,4,1024,AMD Ryzen 7,80,70009,34803.19
+OnePlus,mobile,1.6,4.0,Fair,12,64,AMD Ryzen 7,49,56286,12721.14
+Lenovo,mobile,0.6,7.9,Excellent,6,1024,Snapdragon 888,75,98488,48625.76
+Lenovo,mobile,5.7,9.8,Good,6,64,AMD Ryzen 7,79,103798,6609.09
+Acer,laptop,0.8,1.3,Excellent,4,512,Intel i3,45,126795,49680.73
+Xiaomi,mobile,4.4,10.8,Poor,16,256,AMD Ryzen 7,61,66943,4169.08
+Acer,mobile,5.9,9.3,Poor,16,128,Intel i5,92,198133,6408.19
+Asus,mobile,3.0,8.5,Poor,12,128,AMD Ryzen 5,49,176727,4396.42
+Lenovo,laptop,2.7,8.7,Fair,8,512,MediaTek Helio,41,32135,11142.72
+Asus,mobile,2.4,6.1,Good,8,256,Intel i7,72,41983,15216.92
+Xiaomi,tablet,4.9,4.6,Excellent,8,1024,MediaTek Helio,65,169805,21487.92
+Xiaomi,mobile,3.9,7.0,Poor,12,64,Snapdragon 888,53,196943,4001.46
+Sony,laptop,4.8,5.8,Fair,16,128,Intel i7,82,190532,37643.82
+Samsung,tablet,5.6,7.3,Poor,4,1024,MediaTek Helio,60,160512,5539.8
+Samsung,laptop,1.5,11.5,Excellent,16,64,Apple M1,60,144576,102521.59
+Apple,mobile,1.7,2.5,Excellent,6,128,MediaTek Helio,74,91415,24010.28
+Xiaomi,tablet,3.7,3.2,Fair,8,1024,AMD Ryzen 7,98,128961,22591.37
+OnePlus,mobile,3.7,7.7,Poor,6,256,Intel i3,63,158886,5025.74
+Apple,mobile,4.4,10.0,Fair,4,256,Intel i3,55,128171,10976.96
+Sony,laptop,3.9,8.8,Poor,12,512,AMD Ryzen 5,82,60458,11462.8
+Asus,mobile,1.5,5.2,Fair,12,128,AMD Ryzen 7,95,190653,29047.86
+Dell,mobile,0.6,8.1,Good,32,512,Apple M1,48,37194,30208.48
+Dell,tablet,4.9,10.5,Poor,16,128,MediaTek Helio,72,126181,4128.64
+Acer,laptop,2.6,3.5,Poor,16,64,MediaTek Helio,94,77062,4905.17
+Acer,laptop,2.8,7.0,Fair,4,64,MediaTek Helio,85,111620,12964.68
+Samsung,tablet,3.1,8.6,Good,32,1024,AMD Ryzen 7,69,150515,72676.0
+Samsung,tablet,5.4,2.0,Poor,32,64,AMD Ryzen 7,79,28834,4379.79
+OnePlus,tablet,4.8,6.2,Poor,16,256,Apple M1,62,92232,10458.23
+Lenovo,mobile,0.7,11.2,Fair,32,1024,AMD Ryzen 7,43,179967,47157.89
+Asus,tablet,1.4,1.6,Fair,32,1024,Intel i3,58,142076,36200.13
+Samsung,mobile,3.3,10.4,Fair,8,128,AMD Ryzen 7,57,82359,9179.8
+Apple,tablet,1.1,2.9,Good,32,512,Snapdragon 888,91,60979,71390.82
+Lenovo,tablet,1.8,3.0,Excellent,8,64,Intel i7,78,55409,26839.16
+Asus,laptop,4.7,3.6,Poor,32,128,AMD Ryzen 5,76,105459,12228.04
+Apple,tablet,2.0,10.0,Excellent,6,512,Apple M1,70,94001,61855.78
+Asus,tablet,5.7,11.1,Good,12,512,MediaTek Helio,56,53050,6281.36
+Acer,laptop,0.6,11.2,Poor,12,256,Intel i3,46,154275,15634.9
+OnePlus,laptop,3.9,8.2,Fair,8,256,AMD Ryzen 7,91,40762,16207.38
+Lenovo,tablet,3.7,6.1,Good,32,1024,AMD Ryzen 5,73,103449,40094.16
+Dell,laptop,3.5,8.4,Excellent,4,512,Intel i5,73,42238,27123.92
+Asus,laptop,1.7,4.1,Good,4,64,Intel i5,43,170749,30349.55
+HP,tablet,4.0,8.8,Excellent,4,1024,Intel i7,64,187069,41164.6
+Sony,mobile,5.4,8.7,Fair,8,512,Intel i5,80,133867,11222.01
+Lenovo,laptop,4.3,8.3,Fair,8,128,Intel i5,57,31354,7087.57
+Xiaomi,laptop,2.3,1.7,Fair,6,512,Intel i5,71,67604,24248.93
+Sony,laptop,1.5,6.4,Good,16,512,AMD Ryzen 5,79,183647,113245.62
+Samsung,laptop,4.4,2.1,Excellent,4,1024,AMD Ryzen 7,89,131885,77182.95
+Apple,laptop,1.3,8.0,Excellent,32,512,AMD Ryzen 7,49,198515,230031.95
+OnePlus,laptop,3.7,6.7,Poor,12,512,Apple M1,94,33376,9005.03
+Acer,mobile,0.5,11.5,Poor,4,1024,Snapdragon 888,61,193739,12517.84
+Lenovo,laptop,0.8,12.0,Excellent,8,1024,Snapdragon 888,45,135491,93460.36
+Lenovo,tablet,1.6,7.1,Poor,32,128,AMD Ryzen 7,84,117263,15343.33
+Samsung,tablet,4.3,6.4,Poor,32,128,Intel i7,42,65618,5271.43
+Apple,tablet,6.0,3.6,Poor,4,1024,AMD Ryzen 7,71,154969,5721.47
+Asus,mobile,0.7,1.6,Excellent,12,64,AMD Ryzen 5,91,186402,54929.25
+Acer,laptop,5.7,10.6,Good,32,1024,AMD Ryzen 5,99,33883,21872.11
+Apple,tablet,1.3,8.2,Poor,16,64,AMD Ryzen 5,84,185075,21052.4
+Dell,mobile,1.4,1.5,Fair,4,512,Intel i7,93,169938,35167.0
+Samsung,mobile,1.1,7.5,Good,4,128,Apple M1,61,192837,36900.32
+Xiaomi,laptop,1.2,8.5,Good,8,128,Intel i3,77,60468,23558.45
+OnePlus,mobile,1.2,2.6,Poor,6,256,Intel i7,68,78869,9930.16
+Sony,mobile,1.2,9.7,Poor,6,64,MediaTek Helio,45,16664,1000.0
+Apple,mobile,5.6,8.8,Fair,12,512,Intel i7,53,52509,9284.36
+Lenovo,tablet,3.0,3.6,Good,16,64,Intel i7,85,146042,37056.54
+Sony,mobile,3.9,9.6,Fair,12,64,AMD Ryzen 5,52,45803,4663.09
+Acer,mobile,3.9,10.5,Good,12,128,AMD Ryzen 7,43,65782,10773.73
+Samsung,mobile,4.3,11.7,Poor,12,128,Intel i7,82,26302,3798.03
+Apple,tablet,2.5,3.3,Fair,8,1024,MediaTek Helio,42,42373,9817.9
+Apple,tablet,1.5,9.6,Poor,16,64,Intel i5,97,76682,13340.33
+Asus,tablet,3.7,5.6,Fair,6,64,Snapdragon 888,54,40706,3211.62
+HP,tablet,2.8,3.2,Good,4,512,MediaTek Helio,43,129259,15648.12
+Dell,mobile,5.6,6.0,Poor,8,128,MediaTek Helio,86,65896,2844.74
+OnePlus,laptop,1.6,2.4,Excellent,8,128,Intel i5,94,137037,86063.6
+Asus,laptop,1.4,4.8,Fair,16,128,Intel i7,76,159901,60454.85
+HP,mobile,2.8,6.7,Good,16,512,MediaTek Helio,57,18802,4799.98
+Xiaomi,tablet,5.3,3.7,Poor,16,128,Intel i7,98,165392,9458.46
+Apple,laptop,5.9,1.4,Poor,32,1024,Intel i3,67,154230,17163.07
+Xiaomi,laptop,5.0,8.7,Excellent,12,512,AMD Ryzen 5,45,161404,36506.85
+Apple,tablet,4.5,11.4,Good,8,256,AMD Ryzen 5,81,38784,14023.63
+Apple,laptop,4.2,2.8,Poor,16,1024,Intel i3,69,136572,21322.4
+Dell,tablet,2.7,9.7,Fair,32,512,Intel i3,95,179444,36365.76
+Samsung,laptop,5.4,4.7,Excellent,8,512,AMD Ryzen 7,84,175563,65462.1
+Acer,tablet,4.9,9.7,Excellent,16,256,Intel i3,72,191856,26865.53
+OnePlus,mobile,1.1,5.0,Excellent,8,256,Intel i7,81,161483,64618.37
+Samsung,tablet,4.4,3.3,Fair,6,1024,Intel i5,81,140434,23502.77
+Sony,tablet,1.7,9.2,Good,8,256,AMD Ryzen 7,72,193317,49175.89
+Xiaomi,laptop,0.8,5.1,Poor,12,1024,Intel i5,70,154435,33100.56
+Acer,laptop,3.0,5.0,Excellent,6,512,Intel i5,45,117415,44294.35
+Dell,laptop,5.8,1.8,Good,8,64,Intel i7,71,54452,13209.08
+HP,tablet,5.7,1.2,Poor,32,1024,Intel i7,70,105885,8823.85
+Xiaomi,laptop,4.6,1.2,Good,4,64,AMD Ryzen 5,93,151215,22834.77
+OnePlus,laptop,3.7,8.2,Fair,12,1024,MediaTek Helio,69,94713,24620.58
+Sony,mobile,5.4,4.4,Fair,6,512,Snapdragon 888,58,27404,5439.11
+Dell,laptop,2.1,11.5,Good,32,1024,AMD Ryzen 7,51,60969,66327.13
+Dell,mobile,1.8,1.5,Fair,16,128,MediaTek Helio,56,111907,13594.47
+Dell,mobile,3.6,1.4,Fair,8,128,Snapdragon 888,68,156522,14785.05
+Dell,tablet,2.2,11.1,Poor,12,128,MediaTek Helio,99,98943,7399.76
+Dell,mobile,5.8,7.0,Fair,32,256,MediaTek Helio,97,90976,8507.19
+Sony,tablet,1.3,7.2,Poor,8,64,MediaTek Helio,97,25506,1000.0
+Dell,tablet,3.5,4.4,Poor,16,128,MediaTek Helio,62,39243,1119.64
+OnePlus,mobile,3.8,3.1,Good,8,128,Intel i3,45,156141,14639.28
+Asus,tablet,4.2,2.0,Poor,6,512,Snapdragon 888,78,173617,9990.39
+Acer,mobile,5.5,5.0,Good,32,512,Snapdragon 888,64,112735,17976.03
+Apple,laptop,2.4,4.4,Poor,16,64,AMD Ryzen 5,86,131449,23787.75
+Xiaomi,laptop,2.1,9.9,Poor,32,512,Intel i7,93,168925,43163.86
+Sony,mobile,1.3,4.3,Fair,4,1024,Apple M1,45,16735,6640.38
+Xiaomi,tablet,5.5,5.6,Poor,32,1024,Intel i7,52,63760,4503.58
+Xiaomi,laptop,3.5,1.5,Fair,16,256,MediaTek Helio,75,136491,24530.93
+HP,mobile,4.9,2.7,Fair,32,512,Intel i5,81,189565,21080.71
+Lenovo,laptop,1.5,11.0,Good,4,64,AMD Ryzen 7,71,32491,17942.79
+Sony,tablet,2.5,6.3,Poor,8,512,Intel i5,63,149355,9926.92
+Sony,mobile,5.1,2.8,Excellent,6,256,MediaTek Helio,96,196739,23005.09
+Dell,laptop,1.4,4.0,Poor,32,256,Intel i3,58,91457,20299.59
+Acer,tablet,5.6,6.7,Good,4,1024,Intel i7,74,99569,14686.23
+OnePlus,tablet,4.9,4.0,Fair,4,1024,Snapdragon 888,92,52674,10884.4
+Apple,mobile,3.3,5.1,Poor,12,256,Intel i7,46,72114,10219.88
+Dell,tablet,1.7,3.1,Excellent,12,512,Intel i5,47,49401,29725.63
+Apple,laptop,2.4,8.6,Good,12,1024,Snapdragon 888,51,94871,71904.86
+Apple,tablet,5.0,3.4,Good,32,128,AMD Ryzen 7,48,70008,18017.32
+Dell,mobile,2.8,9.4,Excellent,4,64,MediaTek Helio,88,128048,15322.23
+Apple,mobile,1.1,9.7,Excellent,12,64,AMD Ryzen 7,42,32366,17690.88
+Lenovo,tablet,0.6,2.1,Excellent,16,128,AMD Ryzen 5,51,190793,62167.4
+OnePlus,mobile,1.0,10.3,Fair,16,256,Snapdragon 888,50,146238,24067.4
+Sony,mobile,3.3,1.8,Excellent,16,128,AMD Ryzen 5,58,60029,20329.1
+Acer,mobile,5.9,2.1,Good,16,512,Snapdragon 888,84,169502,18066.16
+Dell,laptop,4.2,2.2,Fair,12,512,AMD Ryzen 5,72,74651,23189.88
+Xiaomi,mobile,4.7,4.5,Poor,4,1024,Intel i7,71,109699,3358.25
+Lenovo,tablet,4.5,1.9,Poor,4,512,AMD Ryzen 7,69,172388,7089.13
+Lenovo,tablet,5.9,5.9,Poor,8,512,AMD Ryzen 5,94,33247,1000.0
+Asus,tablet,2.5,1.1,Poor,32,64,Apple M1,68,152012,14573.03
+Samsung,mobile,1.3,5.4,Excellent,32,128,Intel i5,63,67189,40242.77
+OnePlus,mobile,3.8,11.9,Excellent,6,512,MediaTek Helio,57,167546,19545.14
+Sony,laptop,4.7,9.8,Poor,8,512,Apple M1,71,149064,22085.77
+Lenovo,mobile,4.7,2.2,Fair,12,512,AMD Ryzen 5,80,50286,9150.89
+Apple,mobile,4.6,10.1,Poor,32,64,Intel i7,64,173488,11299.88
+OnePlus,mobile,2.2,7.9,Excellent,32,1024,MediaTek Helio,90,137164,61445.81
+HP,laptop,4.1,6.4,Fair,16,256,Intel i3,100,23283,11002.28
+Xiaomi,mobile,2.6,4.5,Poor,12,512,Intel i3,42,61365,2915.88
+Acer,tablet,5.2,4.3,Good,12,512,Intel i7,59,116995,20205.27
+Asus,mobile,3.6,6.4,Poor,12,1024,Intel i7,72,29611,8790.79
+Xiaomi,laptop,3.2,11.7,Fair,8,256,Intel i3,41,169786,17408.75
+Apple,mobile,5.1,4.8,Excellent,32,256,Apple M1,46,127236,41783.83
+OnePlus,laptop,2.8,1.6,Good,6,128,AMD Ryzen 7,77,37266,22787.7
+Samsung,laptop,1.1,2.9,Fair,4,512,Apple M1,76,149941,68358.64
+Xiaomi,laptop,0.6,6.2,Excellent,8,512,Apple M1,60,165087,125480.18
+Samsung,laptop,1.1,8.4,Fair,12,1024,Snapdragon 888,50,176173,73886.54
+Lenovo,laptop,5.8,3.2,Excellent,16,128,AMD Ryzen 7,56,27460,15742.66
+Lenovo,tablet,2.7,3.5,Excellent,32,1024,Intel i5,77,103300,71006.74
+Lenovo,mobile,3.6,6.8,Poor,6,256,Intel i5,81,94127,4567.51
+Acer,laptop,2.9,6.9,Good,12,512,AMD Ryzen 7,79,150100,73566.9
+Asus,tablet,4.7,3.0,Excellent,32,1024,Intel i7,76,145863,67426.43
+HP,tablet,5.8,9.2,Poor,8,1024,Apple M1,99,163404,10187.87
+Apple,tablet,1.6,6.1,Good,6,256,Apple M1,66,98533,42416.29
+Samsung,tablet,1.6,5.5,Fair,32,128,AMD Ryzen 7,83,172609,49782.47
+HP,laptop,1.8,2.6,Excellent,6,256,MediaTek Helio,71,161754,57416.85
+Xiaomi,laptop,4.1,1.4,Good,8,128,Intel i3,56,87816,16497.11
+Acer,mobile,4.0,1.5,Poor,4,64,Intel i5,60,172705,4868.8
+Lenovo,mobile,5.5,5.5,Fair,32,64,Apple M1,100,51847,8786.97
+HP,mobile,3.6,6.5,Excellent,16,1024,AMD Ryzen 7,71,38658,21450.73
+HP,tablet,1.2,9.9,Fair,16,512,AMD Ryzen 5,99,125852,36115.07
+HP,mobile,1.1,3.4,Fair,12,512,AMD Ryzen 7,95,169528,42436.65
+Apple,laptop,3.4,8.7,Excellent,8,1024,Apple M1,70,193975,162986.89
+HP,laptop,5.3,11.3,Fair,12,256,AMD Ryzen 7,41,184187,20841.39
+Sony,mobile,5.1,8.3,Excellent,32,128,AMD Ryzen 7,75,115844,30393.21
+Lenovo,tablet,5.8,5.0,Excellent,16,128,MediaTek Helio,64,17062,4540.16
+Xiaomi,laptop,2.2,11.3,Good,8,128,Intel i7,98,130040,54258.6
+OnePlus,tablet,2.7,1.4,Excellent,12,512,Apple M1,99,102221,70469.2
+Xiaomi,mobile,5.0,8.7,Excellent,8,512,Snapdragon 888,69,197245,25623.79
+Apple,mobile,4.0,3.0,Poor,32,128,Intel i3,65,67448,6355.52
+Lenovo,laptop,3.7,2.2,Good,16,128,Apple M1,90,98728,56762.46
+Asus,laptop,5.3,2.5,Good,32,1024,Snapdragon 888,91,88871,48224.13
+HP,mobile,2.8,3.0,Poor,16,128,Intel i3,100,21021,1137.76
+Acer,tablet,3.9,3.5,Excellent,12,128,AMD Ryzen 7,84,59238,22948.97
+Apple,laptop,3.9,7.6,Good,4,256,Intel i7,100,163699,68844.48
+Samsung,mobile,4.5,5.8,Poor,32,512,Intel i5,54,68253,7491.23
+HP,laptop,2.1,6.4,Good,12,128,AMD Ryzen 5,92,89178,45264.54
+HP,laptop,1.5,9.7,Excellent,8,256,AMD Ryzen 5,79,133220,76515.95
+HP,laptop,3.7,8.1,Excellent,4,512,Intel i7,95,99736,58137.33
+Xiaomi,tablet,1.7,5.2,Poor,32,1024,AMD Ryzen 7,44,39976,7876.51
+Acer,mobile,0.8,11.2,Poor,8,1024,Intel i3,40,81494,5879.97
+Acer,tablet,2.6,11.8,Fair,6,1024,Intel i3,77,62021,10236.76
+Lenovo,mobile,3.3,11.2,Poor,6,64,Snapdragon 888,85,154047,5544.96
+Xiaomi,mobile,1.9,4.4,Good,12,256,Snapdragon 888,99,127744,33892.2
+Lenovo,laptop,3.9,9.4,Fair,16,256,Apple M1,97,58249,29269.81
+OnePlus,tablet,6.0,9.4,Good,16,512,Intel i3,52,53960,6291.22
+Apple,mobile,1.5,6.2,Good,32,512,Apple M1,47,144737,80366.91
+Apple,laptop,2.5,8.8,Poor,12,512,Intel i5,94,53811,17613.04
+Samsung,laptop,1.0,10.5,Good,6,1024,AMD Ryzen 7,76,188837,124724.35
+Sony,mobile,3.7,11.7,Good,12,64,AMD Ryzen 5,89,145576,20289.76
+Samsung,laptop,0.6,8.5,Excellent,12,256,Intel i5,93,99813,110606.39
+Dell,mobile,0.9,10.1,Poor,12,256,Intel i3,61,26494,3868.12
+Sony,laptop,2.3,9.0,Good,6,64,AMD Ryzen 7,60,29558,18355.71
+Samsung,tablet,5.7,5.2,Poor,8,128,AMD Ryzen 5,89,119573,2460.27
+Samsung,mobile,5.2,2.8,Poor,8,128,Intel i5,59,143672,4857.45
+Xiaomi,tablet,4.9,4.4,Good,8,64,Snapdragon 888,72,67395,9675.3
+Asus,laptop,5.4,6.2,Poor,4,512,Snapdragon 888,79,63852,5665.91
+Xiaomi,tablet,2.8,1.4,Fair,12,128,Intel i7,99,144845,27273.02
+Acer,tablet,4.1,1.9,Poor,12,64,MediaTek Helio,59,53956,1523.82
+Dell,tablet,5.5,10.3,Poor,8,1024,Intel i3,75,35062,4544.13
+Apple,tablet,1.1,5.7,Excellent,12,1024,AMD Ryzen 7,62,81810,82805.09
+Sony,mobile,4.7,1.2,Poor,6,128,Apple M1,42,36834,1751.46
+Xiaomi,tablet,2.1,7.5,Poor,32,512,AMD Ryzen 7,61,64071,10121.64
+HP,mobile,0.9,11.8,Fair,32,64,Apple M1,74,19696,11743.26
+Apple,laptop,1.1,2.9,Poor,12,512,MediaTek Helio,59,177135,32760.85
+Sony,laptop,4.3,11.6,Poor,8,64,Intel i7,48,18637,2097.89
+HP,mobile,5.0,8.7,Good,4,128,MediaTek Helio,81,53051,3741.0
+HP,laptop,5.1,10.4,Good,4,256,MediaTek Helio,49,139253,12844.42
+Xiaomi,mobile,1.1,10.9,Poor,12,512,Intel i3,95,132837,8617.33
+Sony,mobile,1.6,7.3,Poor,4,256,Intel i3,46,180258,5508.01
+Xiaomi,laptop,5.2,9.1,Fair,4,512,Apple M1,71,149573,18574.67
+Sony,tablet,3.9,8.5,Poor,6,64,Intel i3,67,166100,3982.98
+OnePlus,tablet,0.8,10.8,Poor,12,64,MediaTek Helio,79,184392,10370.19
+OnePlus,laptop,4.3,1.2,Fair,32,128,MediaTek Helio,62,129848,23801.01
+HP,tablet,1.7,11.0,Fair,16,512,Intel i7,96,91911,35608.01
+Xiaomi,laptop,5.1,8.4,Fair,12,128,AMD Ryzen 5,58,196062,16047.45
+Samsung,tablet,3.2,2.9,Good,16,512,Intel i5,90,124047,48378.23
+Asus,laptop,1.8,7.1,Excellent,8,256,Snapdragon 888,83,56577,49643.18
+Dell,tablet,0.7,1.7,Poor,4,1024,AMD Ryzen 5,47,162320,13809.83
+HP,laptop,1.9,4.7,Fair,4,1024,AMD Ryzen 7,97,54630,31845.27
+Acer,tablet,4.2,8.8,Poor,12,64,Intel i5,90,175057,5281.27
+Sony,mobile,5.0,1.5,Excellent,6,64,AMD Ryzen 5,98,109801,16705.64
+Dell,tablet,2.1,5.9,Poor,32,64,Intel i7,81,110351,15392.5
+OnePlus,mobile,1.2,3.2,Poor,4,128,MediaTek Helio,61,90171,5077.23
+Acer,mobile,1.0,5.1,Poor,8,128,Intel i7,88,153844,13257.59
+Xiaomi,mobile,1.3,5.7,Poor,12,1024,Snapdragon 888,100,22802,9507.12
+Asus,mobile,4.7,8.9,Excellent,4,256,Snapdragon 888,65,58076,8991.13
+Xiaomi,mobile,2.7,1.4,Good,16,64,AMD Ryzen 7,66,120382,20955.14
+Acer,laptop,4.5,4.5,Fair,4,256,Intel i7,84,120889,20350.08
+Asus,tablet,1.6,7.0,Poor,32,256,Apple M1,89,66719,15199.03
+Lenovo,mobile,0.7,4.7,Good,16,1024,AMD Ryzen 7,53,39332,25547.47
+Acer,tablet,2.2,4.7,Good,4,64,AMD Ryzen 7,55,94676,16481.76
+Xiaomi,tablet,1.1,1.7,Fair,8,1024,Snapdragon 888,47,27512,12029.51
+Samsung,laptop,2.1,9.1,Poor,8,128,AMD Ryzen 5,62,93433,12275.51
+Lenovo,tablet,4.8,8.9,Good,32,512,AMD Ryzen 5,46,100943,19364.5
+Acer,tablet,1.6,9.6,Poor,4,128,Apple M1,93,123017,10898.81
+Samsung,mobile,0.8,10.8,Poor,6,512,Intel i5,63,192424,13827.7
+Acer,laptop,3.7,6.7,Poor,8,1024,MediaTek Helio,80,125997,13203.91
+Asus,tablet,5.6,6.4,Poor,6,128,Intel i7,71,134986,4714.73
+Dell,tablet,3.3,6.8,Good,12,512,Intel i3,87,56114,16620.21
+Acer,laptop,5.6,2.3,Poor,4,64,Snapdragon 888,76,90914,6409.16
+Apple,tablet,1.3,5.1,Fair,8,256,MediaTek Helio,41,52452,13126.01
+Dell,tablet,2.8,11.3,Fair,8,128,Intel i7,92,143134,23006.07
+Apple,mobile,3.5,1.7,Excellent,12,512,AMD Ryzen 7,76,133587,60705.22
+OnePlus,laptop,3.1,8.9,Good,6,1024,MediaTek Helio,88,132946,47074.52
+Asus,mobile,5.3,4.6,Poor,12,128,Apple M1,61,156818,6196.3
+Apple,tablet,5.4,9.1,Excellent,6,64,AMD Ryzen 7,75,184124,26884.44
+Samsung,tablet,3.6,3.1,Excellent,16,1024,AMD Ryzen 5,88,139737,73219.18
+Acer,mobile,1.2,11.3,Good,4,256,AMD Ryzen 5,55,199973,23891.92
+Sony,laptop,1.0,6.9,Fair,12,1024,Intel i3,71,21098,17759.75
+OnePlus,laptop,1.5,1.3,Fair,12,256,Intel i5,47,41039,17688.42
+Acer,mobile,2.1,3.0,Excellent,6,256,Apple M1,83,59352,26374.07
+Apple,tablet,5.8,3.0,Excellent,8,512,Intel i5,60,52345,14165.04
+Xiaomi,laptop,1.9,11.4,Excellent,4,128,AMD Ryzen 5,88,171501,57902.33
+Sony,mobile,3.2,9.3,Poor,4,256,Intel i3,60,136850,4196.03
+Acer,laptop,0.9,1.3,Good,4,256,Intel i5,55,160413,49417.96
+Dell,laptop,3.6,5.9,Good,6,256,Intel i7,90,79267,40792.15
+Acer,laptop,5.8,7.1,Excellent,4,512,AMD Ryzen 7,81,58878,20494.27
+Apple,mobile,5.6,6.3,Fair,32,512,Snapdragon 888,93,180729,31090.7
+HP,tablet,5.1,4.1,Good,32,1024,Intel i5,59,38518,13005.14
+Xiaomi,tablet,1.2,2.5,Fair,12,128,Snapdragon 888,96,193808,32531.15
+OnePlus,tablet,1.9,9.3,Poor,8,128,Snapdragon 888,61,70213,8112.41
+Asus,tablet,2.3,11.1,Good,32,64,MediaTek Helio,40,17510,6299.13
+Dell,laptop,3.6,8.7,Poor,12,1024,Intel i5,90,185156,31311.57
+Samsung,tablet,0.7,10.2,Poor,32,64,Snapdragon 888,92,113664,19026.34
+Sony,laptop,2.6,10.2,Excellent,4,512,Snapdragon 888,99,65591,53734.54
+Asus,mobile,1.7,1.2,Fair,32,256,AMD Ryzen 5,45,175810,28320.81
+Lenovo,tablet,1.7,11.8,Fair,4,256,MediaTek Helio,97,199561,20765.24
+Sony,mobile,0.5,11.8,Poor,4,256,MediaTek Helio,50,159647,7880.08
+HP,tablet,4.6,8.4,Good,4,1024,Intel i7,87,32052,11849.57
+Dell,laptop,5.6,10.4,Fair,6,64,AMD Ryzen 7,83,161831,17196.09
+Asus,mobile,5.7,8.1,Excellent,8,512,Apple M1,57,46907,12182.86
+Acer,laptop,3.2,6.7,Excellent,32,128,Intel i3,57,125116,52793.75
+Acer,laptop,2.2,5.3,Fair,4,1024,Intel i3,87,74147,23520.68
+Xiaomi,mobile,5.5,3.2,Fair,8,64,Intel i5,41,140820,4066.07
+Xiaomi,mobile,3.8,7.9,Fair,8,128,Intel i5,70,77484,7112.19
+OnePlus,mobile,5.0,6.7,Good,4,1024,MediaTek Helio,88,40079,8370.66
+Asus,tablet,1.2,11.7,Excellent,12,256,Intel i5,90,48432,28684.92
+Apple,laptop,0.8,7.7,Poor,4,64,Intel i3,75,28684,6552.19
+Lenovo,laptop,2.7,7.8,Poor,6,1024,Intel i3,69,115642,14041.59
+Asus,laptop,5.3,7.8,Fair,32,64,MediaTek Helio,73,101034,12200.87
+Sony,mobile,1.1,1.1,Excellent,16,128,Intel i7,80,148404,75242.49
+Lenovo,laptop,2.8,9.0,Poor,6,128,Intel i7,91,26552,6954.44
+Apple,mobile,2.2,5.8,Fair,8,1024,Intel i7,49,138082,33331.08
+Lenovo,tablet,2.4,5.1,Excellent,16,1024,Intel i7,43,77229,44126.78
+Acer,tablet,5.2,5.6,Good,6,128,Intel i5,61,64638,8046.83
+Asus,tablet,4.3,6.1,Fair,16,1024,Snapdragon 888,79,93546,20455.51
+Xiaomi,laptop,1.4,6.0,Excellent,12,128,Intel i3,80,73464,45178.79
+HP,laptop,3.9,3.6,Fair,32,512,AMD Ryzen 5,65,63298,26300.12
+Apple,laptop,0.6,4.9,Excellent,6,256,MediaTek Helio,52,180500,85789.32
+Sony,laptop,0.7,1.3,Good,8,128,AMD Ryzen 5,96,83681,58842.21
+Dell,laptop,5.2,3.7,Good,4,128,AMD Ryzen 7,98,41526,16450.85
+Apple,tablet,1.3,8.2,Excellent,8,128,AMD Ryzen 7,69,77953,44828.49
+OnePlus,laptop,4.1,11.4,Poor,32,64,Intel i5,49,49287,6786.71
+HP,mobile,3.4,8.6,Fair,16,512,AMD Ryzen 5,98,27109,9377.21
+Sony,tablet,1.5,6.9,Good,8,128,Intel i3,80,88419,22924.6
+Dell,tablet,5.8,10.7,Good,32,64,MediaTek Helio,90,188933,14631.03
+Sony,mobile,1.4,5.3,Fair,12,1024,MediaTek Helio,51,99364,17909.92
+OnePlus,tablet,4.3,8.9,Poor,12,256,Apple M1,80,168087,14336.29
+Apple,mobile,1.7,3.2,Good,12,128,AMD Ryzen 7,67,113850,38620.33
+Sony,mobile,5.6,5.1,Excellent,6,64,AMD Ryzen 7,68,151005,15194.65
+OnePlus,mobile,3.7,6.1,Fair,12,512,MediaTek Helio,67,122204,11565.13
+OnePlus,laptop,2.2,5.2,Good,12,128,AMD Ryzen 7,81,34893,32698.05
+OnePlus,mobile,2.1,6.5,Excellent,8,128,Intel i5,47,33703,9409.18
+OnePlus,mobile,3.5,4.7,Fair,8,256,AMD Ryzen 7,52,199979,18121.45
+Sony,mobile,6.0,9.3,Fair,4,256,AMD Ryzen 7,92,105867,7283.71
+Xiaomi,laptop,5.0,9.3,Excellent,12,1024,Intel i7,95,119203,66785.25
+HP,mobile,4.5,3.3,Good,16,1024,MediaTek Helio,86,135953,22069.15
+OnePlus,mobile,2.2,3.1,Poor,6,512,MediaTek Helio,94,161393,8962.7
+Apple,laptop,1.3,10.6,Fair,32,64,MediaTek Helio,91,187713,64780.72
+OnePlus,laptop,1.7,5.7,Poor,32,1024,AMD Ryzen 7,60,168866,47805.76
+Apple,tablet,4.8,11.1,Good,8,1024,Apple M1,64,68531,22040.73
+Xiaomi,mobile,3.4,3.1,Excellent,8,1024,MediaTek Helio,80,94860,22315.5
+Samsung,mobile,1.1,7.1,Excellent,32,1024,MediaTek Helio,41,63940,34006.55
+HP,mobile,5.5,5.2,Good,6,256,Intel i5,69,30061,2848.46
+OnePlus,tablet,0.6,4.6,Poor,12,128,Intel i5,48,155627,13401.55
+Xiaomi,laptop,4.6,5.3,Good,6,128,AMD Ryzen 7,67,189271,31692.83
+Asus,mobile,3.8,11.3,Good,16,512,AMD Ryzen 7,52,16951,6414.54
+Dell,laptop,0.9,5.4,Good,16,256,MediaTek Helio,69,136292,60976.37
+Sony,mobile,4.6,4.2,Poor,8,256,Apple M1,79,60908,6620.59
+Xiaomi,mobile,1.5,7.8,Poor,12,512,Intel i7,84,164059,17617.94
+Samsung,laptop,4.3,1.5,Good,8,1024,AMD Ryzen 7,82,32496,29659.01
+HP,laptop,2.8,9.4,Excellent,8,64,Intel i5,72,100462,40718.35
+Xiaomi,laptop,1.4,3.3,Excellent,12,64,Intel i5,80,197055,79855.34
+Asus,laptop,2.4,5.4,Good,12,64,Intel i3,56,45063,14060.83
+Dell,laptop,4.2,6.1,Poor,4,64,AMD Ryzen 5,85,129746,7275.31
+Dell,laptop,5.0,10.3,Good,4,1024,Intel i5,51,92108,21028.33
+Samsung,tablet,4.6,2.9,Excellent,32,256,Intel i7,68,108870,49338.88
+Dell,mobile,4.4,10.8,Good,12,64,Intel i5,64,195970,17055.88
+Lenovo,laptop,0.8,1.1,Poor,6,128,Snapdragon 888,98,77531,17405.6
+HP,mobile,0.6,1.3,Excellent,8,128,Intel i5,54,40323,14741.48
+Dell,tablet,1.4,5.6,Excellent,8,256,AMD Ryzen 5,79,69295,37328.27
+Acer,laptop,5.7,2.3,Good,4,256,Snapdragon 888,51,18930,4858.01
+Xiaomi,tablet,2.2,5.3,Poor,6,64,AMD Ryzen 7,81,178554,10925.61
+OnePlus,mobile,0.9,3.4,Fair,16,512,Intel i5,85,155556,39911.98
+Sony,mobile,1.9,2.0,Fair,32,512,Intel i7,61,60961,27560.42
+OnePlus,tablet,3.2,4.7,Poor,12,1024,AMD Ryzen 5,72,169001,16813.59
+Apple,mobile,0.6,9.3,Excellent,8,128,Apple M1,88,78844,55088.03
+Sony,mobile,0.8,5.1,Fair,6,128,Apple M1,53,183306,27867.62
+Apple,mobile,5.6,7.6,Poor,32,256,Intel i7,57,98240,9336.57
+Apple,tablet,4.9,5.6,Fair,4,128,Snapdragon 888,61,78504,8333.24
+HP,tablet,0.8,11.1,Good,32,128,Apple M1,73,99315,52552.1
+Dell,laptop,4.0,1.7,Poor,4,128,Intel i3,80,52101,4766.43
+HP,mobile,1.0,7.5,Good,6,1024,Intel i5,67,137440,37964.3
+Lenovo,mobile,4.5,3.7,Good,16,128,AMD Ryzen 7,58,166105,21016.7
+Asus,tablet,1.6,10.5,Poor,4,256,Apple M1,64,58978,9212.7
+Asus,laptop,2.8,7.7,Poor,6,512,Intel i3,88,114986,13365.03
+Xiaomi,mobile,4.7,11.1,Good,16,128,AMD Ryzen 7,64,136543,13285.23
+Lenovo,laptop,2.1,7.2,Poor,4,256,Intel i7,85,138013,20435.54
+HP,mobile,5.5,1.0,Fair,12,512,Apple M1,100,118455,14740.01
+OnePlus,laptop,3.2,8.1,Excellent,12,64,Intel i5,64,163270,57234.13
+Dell,mobile,4.7,11.5,Fair,16,512,Snapdragon 888,84,30126,6116.61
+Xiaomi,laptop,4.5,3.7,Excellent,8,64,Intel i7,56,173711,37839.24
+Asus,tablet,1.3,3.7,Good,4,64,Intel i5,81,115754,18205.01
+Xiaomi,tablet,3.7,10.9,Good,12,128,Apple M1,56,196360,27382.39
+Lenovo,tablet,5.8,8.2,Poor,16,256,Apple M1,88,38297,1000.0
+Samsung,tablet,3.6,9.8,Good,8,128,Apple M1,84,95766,24898.54
+Apple,mobile,5.0,1.0,Excellent,32,512,Apple M1,81,90586,54532.7
+Xiaomi,mobile,1.5,3.1,Good,6,512,Intel i7,72,43898,19069.12
+Asus,tablet,5.0,3.0,Excellent,32,128,AMD Ryzen 5,56,122162,25290.52
+Asus,tablet,5.5,2.2,Good,4,256,Intel i5,64,47684,4479.36
+Lenovo,mobile,2.4,7.4,Poor,12,64,Intel i3,43,84751,3513.42
+Apple,tablet,3.7,11.9,Excellent,6,1024,Intel i3,64,173068,43878.62
+Acer,laptop,5.6,6.2,Fair,16,512,Snapdragon 888,63,193745,24114.67
+OnePlus,laptop,5.0,11.4,Poor,12,1024,Intel i3,62,101574,11665.14
+Samsung,mobile,3.0,8.7,Good,4,1024,Intel i5,95,154101,36146.01
+Lenovo,tablet,4.6,3.7,Poor,16,512,Apple M1,82,64266,8131.89
+Apple,tablet,5.8,9.9,Excellent,32,256,Intel i3,91,100334,26459.02
+Asus,mobile,3.8,5.4,Excellent,8,512,MediaTek Helio,82,198369,29930.88
+Samsung,tablet,2.6,7.7,Good,16,1024,Intel i3,48,145528,35248.05
+Samsung,laptop,5.1,12.0,Poor,6,512,Intel i5,70,188707,12559.98
+Acer,mobile,1.8,2.9,Excellent,4,512,Intel i3,50,100590,18493.63
+Xiaomi,laptop,1.7,3.8,Poor,32,64,Intel i7,99,155127,29834.64
+Asus,mobile,4.9,4.7,Good,16,1024,Intel i5,81,104974,21259.17
+Xiaomi,tablet,4.6,9.0,Poor,6,128,AMD Ryzen 7,47,91277,5861.61
+Samsung,mobile,1.0,9.1,Good,32,64,Snapdragon 888,48,97148,30797.9
+Xiaomi,tablet,4.6,4.4,Good,12,512,Snapdragon 888,89,110688,22389.27
+Dell,tablet,4.2,7.5,Excellent,12,64,MediaTek Helio,60,52932,10634.8
+Lenovo,mobile,3.2,6.0,Fair,6,64,Snapdragon 888,59,146695,12923.92
+Samsung,laptop,6.0,8.8,Poor,32,128,MediaTek Helio,58,199586,9937.25
+Xiaomi,mobile,5.9,4.7,Good,32,128,Intel i3,99,61929,7629.53
+Asus,tablet,2.7,11.8,Good,4,1024,Apple M1,61,125739,31705.21
+Asus,laptop,4.7,5.3,Fair,8,128,Apple M1,46,49314,11449.94
+OnePlus,tablet,5.3,1.6,Fair,12,128,Intel i7,68,197440,17724.46
+Asus,laptop,5.4,3.3,Good,32,64,Snapdragon 888,86,165911,40392.21
+Samsung,tablet,4.8,10.4,Poor,12,128,Intel i3,46,108214,4741.92
+Asus,mobile,5.7,2.3,Fair,16,512,Intel i7,80,120904,14952.53
+HP,mobile,1.2,5.4,Fair,32,1024,Intel i7,81,113401,47247.8
+Samsung,laptop,5.3,8.2,Fair,32,512,Snapdragon 888,40,46457,16746.21
+Samsung,mobile,1.2,8.1,Good,4,1024,MediaTek Helio,57,196856,31848.95
+Samsung,tablet,1.5,6.3,Poor,8,1024,Intel i7,46,100256,17849.6
+Samsung,tablet,5.5,9.7,Good,12,64,Apple M1,75,155618,19284.56
+Acer,laptop,0.9,10.2,Excellent,6,64,Intel i7,95,172051,89916.98
+Dell,mobile,3.6,9.8,Excellent,4,128,AMD Ryzen 5,81,57260,12851.31
+Samsung,tablet,1.9,9.3,Excellent,4,1024,AMD Ryzen 7,63,157718,61570.84
+Dell,laptop,5.9,8.2,Good,8,64,AMD Ryzen 7,82,155011,21805.17
+Asus,mobile,3.7,8.6,Fair,16,1024,AMD Ryzen 5,84,40954,10349.8
+Apple,mobile,0.7,2.6,Good,6,1024,AMD Ryzen 5,77,109126,51920.99
+Lenovo,mobile,4.5,5.6,Fair,8,512,Intel i7,65,134555,16208.84
+Samsung,laptop,4.2,11.3,Good,16,128,Intel i5,80,85621,32968.18
+HP,tablet,2.5,8.2,Good,12,128,Snapdragon 888,90,128672,32289.75
+Xiaomi,mobile,5.8,3.7,Fair,4,1024,Intel i5,83,158751,11515.66
+Xiaomi,mobile,2.3,2.0,Fair,8,128,AMD Ryzen 5,57,17585,6208.79
+Samsung,laptop,5.9,3.4,Excellent,4,128,AMD Ryzen 7,77,143350,30405.29
+Samsung,tablet,2.4,7.3,Fair,16,256,Intel i5,97,27573,12705.96
+Dell,laptop,5.7,5.3,Fair,32,1024,Apple M1,70,170270,49615.91
+Dell,laptop,0.6,6.6,Good,32,128,Intel i7,64,163782,125017.55
+Lenovo,mobile,5.6,8.0,Fair,32,128,Apple M1,85,135006,13514.71
+Dell,laptop,5.9,9.8,Fair,8,512,AMD Ryzen 5,59,181627,17500.79
+Samsung,laptop,2.7,4.4,Excellent,32,64,Intel i5,86,77924,67077.3
+Samsung,mobile,3.7,1.9,Fair,16,512,Intel i3,100,126144,22283.89
+Acer,tablet,1.3,6.5,Excellent,12,64,AMD Ryzen 5,98,16911,13449.4
+Xiaomi,tablet,3.4,4.8,Excellent,16,512,Intel i7,83,152236,59259.05
+HP,mobile,0.9,10.2,Fair,4,512,MediaTek Helio,64,59691,10407.66
+OnePlus,mobile,2.4,8.5,Excellent,8,256,MediaTek Helio,58,84402,16245.27
+HP,mobile,4.6,7.3,Good,8,1024,Intel i3,99,136387,17882.48
+Sony,laptop,0.8,1.1,Poor,8,256,Snapdragon 888,46,16351,6569.89
+OnePlus,tablet,1.5,4.9,Excellent,12,512,AMD Ryzen 5,45,153699,56700.63
+Acer,mobile,2.8,11.0,Excellent,6,256,AMD Ryzen 5,70,118640,25876.57
+OnePlus,laptop,2.5,10.8,Fair,4,512,MediaTek Helio,50,51667,10496.74
+OnePlus,tablet,2.9,5.0,Good,4,128,AMD Ryzen 7,42,50043,11908.75
+Xiaomi,laptop,4.6,10.9,Good,32,128,MediaTek Helio,82,84677,21318.94
+Samsung,laptop,3.2,6.5,Good,8,512,Apple M1,48,43765,32514.2
+Samsung,mobile,1.2,4.8,Excellent,32,128,Intel i3,83,104690,50576.67
+Xiaomi,tablet,4.6,5.8,Fair,8,512,Intel i5,88,127447,14485.05
+HP,tablet,1.3,6.6,Good,8,64,AMD Ryzen 7,84,79842,21520.26
+Xiaomi,mobile,3.1,9.6,Excellent,32,1024,Intel i7,52,169978,64153.16
+Dell,mobile,1.2,5.4,Fair,6,128,Apple M1,41,176603,22962.2
+HP,mobile,5.3,5.2,Fair,32,128,AMD Ryzen 5,61,126693,9085.17
+Asus,mobile,3.3,8.1,Fair,4,256,Snapdragon 888,57,107018,9986.59
+Xiaomi,mobile,2.3,1.5,Excellent,4,64,Snapdragon 888,53,89794,15028.55
+Asus,laptop,5.5,2.1,Good,8,512,Snapdragon 888,61,94785,23375.85
+Samsung,mobile,4.2,8.5,Good,8,256,Snapdragon 888,87,169379,26869.1
+Acer,tablet,2.5,8.2,Good,16,512,Intel i5,96,42883,20774.97
+Dell,tablet,4.6,2.3,Good,6,512,Intel i5,44,158282,18932.86
+Sony,laptop,2.2,6.2,Good,16,128,Intel i3,48,65254,29658.06
+Xiaomi,tablet,4.4,10.8,Fair,8,512,Intel i5,98,129327,15160.73
+Samsung,laptop,2.8,11.2,Excellent,6,1024,AMD Ryzen 7,84,48799,57690.25
+Lenovo,mobile,5.8,1.7,Good,32,512,MediaTek Helio,83,154583,18940.78
+Acer,mobile,1.4,9.3,Poor,16,512,Apple M1,78,86170,9078.4
+HP,mobile,0.5,7.3,Excellent,16,512,AMD Ryzen 7,59,72759,46354.41
+Lenovo,tablet,2.0,2.3,Good,4,1024,AMD Ryzen 5,58,25247,9315.48
+Dell,laptop,5.6,4.0,Excellent,32,128,AMD Ryzen 5,74,45457,23420.81
+Apple,tablet,2.4,7.7,Fair,8,64,AMD Ryzen 7,86,50025,12525.28
+Xiaomi,tablet,2.1,11.8,Excellent,8,128,AMD Ryzen 7,51,82105,19891.25
+Apple,tablet,4.1,10.5,Excellent,32,512,AMD Ryzen 7,95,179162,103777.25
+Sony,tablet,1.6,5.9,Fair,8,128,Apple M1,49,131930,23235.15
+HP,tablet,4.5,5.1,Poor,4,512,Intel i7,69,63503,5114.18
+Dell,mobile,3.6,11.4,Good,32,256,Intel i3,59,57708,14095.78
+Dell,laptop,4.3,3.1,Good,4,512,AMD Ryzen 5,69,184114,43025.12
+Xiaomi,mobile,4.5,2.5,Excellent,16,64,Apple M1,64,20430,7692.34
+Samsung,mobile,4.7,8.1,Excellent,6,128,Intel i5,57,52391,7696.04
+Sony,mobile,4.9,1.1,Excellent,16,256,Intel i5,52,51498,15158.72
+Asus,tablet,5.4,10.0,Fair,8,512,Intel i7,55,29647,3900.24
+Acer,tablet,2.0,7.0,Excellent,4,64,AMD Ryzen 7,46,149097,21382.4
+Xiaomi,mobile,0.5,3.5,Good,12,512,Intel i7,62,186799,54991.11
+Lenovo,mobile,5.6,8.5,Excellent,12,128,Intel i5,54,41669,8836.84
+Lenovo,laptop,0.9,4.7,Fair,4,64,Intel i7,51,127362,29012.16
+Acer,laptop,3.8,8.5,Good,32,256,AMD Ryzen 7,62,42242,28281.1
+Lenovo,laptop,4.1,11.3,Excellent,4,128,Intel i7,60,53739,21306.57
+Xiaomi,laptop,4.5,9.6,Poor,4,64,Apple M1,86,88000,5969.74
+Dell,mobile,2.3,2.4,Poor,8,256,MediaTek Helio,67,141166,10290.91
+Xiaomi,tablet,4.9,4.7,Good,12,512,MediaTek Helio,74,154924,17033.07
+Asus,tablet,3.4,3.5,Excellent,16,512,AMD Ryzen 5,84,37872,24241.86
+HP,laptop,0.5,11.9,Excellent,8,1024,MediaTek Helio,48,43876,35427.94
+Apple,laptop,2.5,10.3,Good,8,512,Intel i7,93,159572,118567.86
+Xiaomi,mobile,1.7,3.5,Good,4,128,Apple M1,86,21906,8527.37
+Xiaomi,laptop,0.8,2.2,Excellent,12,1024,Intel i7,41,53505,63497.95
+OnePlus,mobile,0.9,1.8,Poor,6,128,MediaTek Helio,87,51729,4324.54
+Acer,tablet,5.7,6.2,Fair,12,64,AMD Ryzen 7,47,55864,3822.39
+Apple,tablet,0.7,9.3,Good,4,512,Apple M1,83,134091,68368.22
+Acer,tablet,5.1,11.1,Fair,32,128,Apple M1,99,56104,11648.37
+Lenovo,mobile,3.4,11.8,Good,32,128,Apple M1,79,29679,16272.48
+HP,laptop,1.5,9.2,Excellent,32,512,MediaTek Helio,60,186101,106821.73
+Xiaomi,laptop,1.4,9.8,Poor,6,256,Intel i5,46,35397,5628.96
+OnePlus,tablet,4.8,4.7,Good,8,128,Intel i5,44,70550,5912.95
+Sony,mobile,4.7,4.4,Good,32,64,AMD Ryzen 5,57,37292,9812.27
+Sony,tablet,0.7,11.9,Poor,4,64,Snapdragon 888,45,95898,6295.38
+Apple,laptop,4.6,11.5,Good,8,512,Snapdragon 888,48,199197,54586.77
+Samsung,laptop,2.7,9.2,Excellent,16,128,Intel i3,77,115168,57119.75
+Asus,tablet,5.3,1.4,Good,6,512,Intel i5,96,179089,25628.26
+Samsung,tablet,1.8,3.4,Good,32,128,Snapdragon 888,68,49392,29817.95
+OnePlus,laptop,2.5,10.4,Poor,4,512,AMD Ryzen 5,53,175009,17696.64
+Sony,mobile,5.8,7.2,Poor,4,64,Intel i7,89,96144,1252.74
+Acer,mobile,3.2,6.0,Good,8,128,Intel i5,57,166129,18903.89
+OnePlus,laptop,1.0,3.0,Poor,8,512,AMD Ryzen 7,88,130879,32346.84
+Dell,mobile,5.8,6.4,Fair,8,512,Apple M1,94,177446,15099.47
+Dell,laptop,2.5,10.3,Fair,8,64,Apple M1,72,132988,37240.72
+Lenovo,tablet,0.7,11.8,Excellent,32,128,Intel i3,49,42603,22044.8
+Lenovo,laptop,1.4,5.4,Excellent,6,512,MediaTek Helio,82,39511,33467.4
+OnePlus,laptop,3.1,6.9,Poor,4,64,Intel i7,86,43402,8106.96
+Xiaomi,laptop,1.6,4.6,Fair,8,1024,MediaTek Helio,53,199101,37698.19
+Asus,mobile,2.0,1.4,Good,12,128,AMD Ryzen 5,60,163951,28389.28
+Apple,tablet,4.8,1.7,Fair,12,512,AMD Ryzen 5,43,70441,12024.72
+Apple,tablet,2.8,3.8,Good,4,128,Intel i5,57,121186,26534.11
+Samsung,laptop,5.3,6.0,Poor,16,128,AMD Ryzen 7,51,29088,4187.78
+Samsung,laptop,2.4,9.3,Good,6,256,Apple M1,70,139649,71390.32
+Acer,tablet,4.8,11.6,Poor,8,1024,Apple M1,92,17603,4598.97
+Acer,tablet,1.6,8.9,Good,8,256,Intel i3,49,135234,22582.13
+Dell,laptop,5.3,2.2,Poor,8,1024,Intel i3,68,47956,7367.89
+Asus,tablet,5.8,2.1,Good,32,128,Apple M1,84,158153,27998.48
+Dell,tablet,2.6,4.8,Good,32,1024,Intel i3,63,110366,41562.59
+Apple,laptop,5.4,6.5,Excellent,32,512,MediaTek Helio,66,122580,56479.91
+OnePlus,laptop,5.1,5.7,Fair,4,128,MediaTek Helio,67,112811,7466.82
+Dell,tablet,3.8,7.0,Poor,8,512,AMD Ryzen 7,84,177627,14218.78
+Samsung,mobile,4.9,2.1,Excellent,16,512,Intel i5,71,178532,38812.14
+Acer,mobile,4.0,6.5,Excellent,32,256,Apple M1,53,73426,27519.42
+Asus,tablet,2.6,3.2,Poor,4,256,MediaTek Helio,66,184046,7273.34
+Xiaomi,mobile,5.7,9.6,Fair,8,256,AMD Ryzen 7,93,123715,8519.54
+HP,mobile,5.5,5.6,Excellent,4,128,Snapdragon 888,93,151043,15485.79
+Sony,laptop,2.3,11.6,Poor,6,1024,Apple M1,52,176550,31882.54
+Xiaomi,mobile,4.9,7.4,Good,32,512,Intel i7,65,98394,22567.77
+Acer,mobile,2.9,2.1,Good,16,64,Apple M1,93,179447,37536.09
+Lenovo,tablet,1.4,4.5,Excellent,4,64,Apple M1,40,179860,36592.71
+Sony,mobile,0.7,8.8,Excellent,16,512,Intel i3,87,49222,35543.15
+Asus,tablet,4.0,4.9,Good,32,128,AMD Ryzen 7,52,155356,28761.37
+HP,tablet,4.8,9.6,Fair,32,64,AMD Ryzen 7,45,52688,7589.53
+Apple,tablet,5.9,10.5,Excellent,12,1024,Intel i5,46,52181,15334.72
+Lenovo,laptop,5.4,2.0,Poor,8,128,Apple M1,46,143722,8222.58
+Apple,laptop,0.9,11.6,Excellent,6,512,Apple M1,96,97204,148212.65
+Asus,mobile,1.5,1.1,Good,32,1024,Intel i3,47,104865,34750.03
+OnePlus,laptop,6.0,7.6,Excellent,6,1024,AMD Ryzen 7,99,46875,25015.35
+HP,tablet,0.7,1.3,Good,6,256,Intel i5,97,71874,28413.83
+Apple,laptop,1.3,1.9,Good,8,256,MediaTek Helio,52,39109,26209.51
+OnePlus,tablet,3.5,4.2,Poor,12,1024,Apple M1,99,65608,11741.7
+Lenovo,mobile,1.6,10.3,Fair,12,64,AMD Ryzen 7,50,68957,8353.95
+Asus,laptop,5.4,5.7,Fair,8,1024,Intel i5,78,115413,23011.26
+Xiaomi,mobile,3.6,5.1,Excellent,12,128,Intel i3,72,81339,13302.74
+Sony,laptop,2.1,10.1,Fair,12,64,Intel i5,51,99588,21574.84
+Xiaomi,mobile,2.5,1.8,Fair,8,128,Snapdragon 888,47,17525,1000.0
+OnePlus,tablet,0.6,4.6,Poor,16,256,AMD Ryzen 5,75,32363,6569.16
+Xiaomi,laptop,3.8,6.8,Excellent,16,256,Intel i5,76,184415,67181.36
+Xiaomi,tablet,4.7,4.5,Fair,6,128,Intel i3,91,144481,10927.48
+Asus,mobile,5.9,5.6,Excellent,12,128,Snapdragon 888,77,115363,15243.61
+HP,tablet,0.6,1.2,Excellent,12,256,Intel i7,93,120594,78664.0
+Apple,tablet,5.5,1.4,Excellent,4,512,Intel i5,93,123810,30771.32
+Lenovo,laptop,2.2,4.8,Excellent,16,256,MediaTek Helio,79,27339,28599.49
+Xiaomi,laptop,4.3,6.0,Excellent,8,1024,Intel i5,41,73724,27698.32
+Apple,mobile,1.3,11.9,Poor,6,128,Intel i5,52,111699,4084.14
+Acer,mobile,5.6,10.5,Fair,4,64,Intel i3,100,94767,6824.03
+Samsung,laptop,2.3,7.7,Poor,8,128,Intel i7,77,135768,20412.98
+Samsung,mobile,2.3,2.6,Poor,32,512,Intel i5,73,153304,17422.51
+HP,tablet,3.1,6.4,Fair,8,512,AMD Ryzen 5,45,84156,13186.58
+Lenovo,tablet,1.0,7.1,Good,32,128,Intel i5,44,144657,43787.81
+Apple,mobile,0.6,3.4,Poor,6,512,Intel i5,61,69699,12246.62
+Sony,tablet,3.3,4.4,Fair,32,512,Intel i7,94,147254,51272.43
+Samsung,mobile,1.7,5.0,Poor,16,1024,AMD Ryzen 5,89,119911,19854.87
+HP,mobile,2.0,2.8,Fair,16,64,Intel i7,69,43094,11842.05
+Samsung,mobile,0.6,6.1,Fair,4,512,MediaTek Helio,62,84619,13885.49
+Samsung,tablet,1.0,5.7,Good,12,1024,Apple M1,72,102487,73340.84
+Apple,laptop,2.0,2.1,Poor,32,512,AMD Ryzen 5,58,64663,26160.15
+Xiaomi,mobile,3.8,6.8,Poor,16,512,Intel i5,83,28073,3260.68
+HP,mobile,1.7,1.6,Excellent,16,256,AMD Ryzen 5,44,154495,39485.69
+Samsung,laptop,1.7,7.8,Poor,12,512,Intel i5,54,196320,30355.26
+Lenovo,laptop,1.6,9.6,Fair,32,256,AMD Ryzen 7,86,15814,17803.79
+Samsung,mobile,3.3,8.7,Poor,32,256,AMD Ryzen 5,50,97604,8399.7
+Samsung,mobile,1.5,10.9,Good,4,512,Apple M1,61,20459,10577.94
+Dell,laptop,5.3,2.9,Excellent,16,256,MediaTek Helio,77,15263,8320.57
+Asus,mobile,3.1,1.5,Excellent,16,256,AMD Ryzen 5,73,146896,40355.04
+Dell,mobile,4.8,2.1,Fair,12,512,Snapdragon 888,74,82460,14112.87
+Asus,laptop,2.5,1.1,Fair,8,256,MediaTek Helio,47,85762,17255.38
+Acer,tablet,4.0,2.6,Poor,6,128,Snapdragon 888,71,23101,1000.0
+HP,tablet,4.6,11.7,Fair,6,64,AMD Ryzen 5,98,114032,6919.88
+Samsung,laptop,5.3,8.5,Poor,16,128,AMD Ryzen 7,98,193013,19362.64
+OnePlus,laptop,2.7,5.6,Fair,8,128,Intel i3,77,151335,26551.22
+OnePlus,tablet,1.2,9.7,Fair,8,64,Intel i3,71,194706,18918.17
+Dell,laptop,4.2,6.8,Fair,16,1024,Intel i7,59,142618,48827.55
+Lenovo,mobile,4.9,1.2,Excellent,6,256,Intel i5,43,143022,14134.02
+Lenovo,mobile,2.9,8.3,Excellent,4,256,Intel i7,62,89256,23087.71
+Acer,tablet,5.8,7.2,Excellent,32,256,Intel i7,86,66570,19048.77
+Xiaomi,tablet,5.6,4.2,Excellent,12,256,AMD Ryzen 5,91,192864,24881.29
+Xiaomi,laptop,2.7,10.9,Fair,8,1024,AMD Ryzen 7,51,162824,39532.6
+Xiaomi,tablet,5.3,9.8,Good,32,128,AMD Ryzen 7,48,124133,12966.65
+Acer,mobile,2.2,1.9,Poor,16,128,Apple M1,90,129528,13940.87
+Samsung,mobile,3.4,8.6,Fair,12,256,Apple M1,69,125233,22703.34
+Xiaomi,laptop,0.7,7.1,Poor,4,128,AMD Ryzen 7,90,78608,13516.02
+Sony,tablet,2.6,7.8,Fair,4,512,Intel i7,65,190657,29160.33
+Apple,laptop,4.9,10.6,Poor,4,64,Intel i3,57,185362,9119.02
+Samsung,laptop,3.8,10.0,Poor,32,256,Intel i3,47,168253,17188.57
+Acer,tablet,4.4,8.7,Good,16,512,Intel i7,54,192125,33032.5
+Dell,laptop,4.0,8.9,Excellent,12,1024,AMD Ryzen 5,47,32600,26764.67
+Apple,mobile,3.8,2.3,Excellent,6,128,Intel i5,70,21463,10473.43
+Acer,laptop,2.6,11.2,Fair,12,512,Intel i7,92,76584,37696.59
+Acer,laptop,5.0,8.5,Excellent,12,128,Intel i3,51,52142,13525.2
+HP,mobile,3.3,8.7,Good,12,512,AMD Ryzen 7,58,189990,33216.95
+Samsung,tablet,3.2,8.3,Poor,12,64,MediaTek Helio,66,126367,4808.73
+Dell,mobile,2.1,2.3,Poor,4,1024,AMD Ryzen 7,42,184111,9384.58
+Sony,laptop,0.7,11.0,Good,12,512,AMD Ryzen 7,40,56501,49368.83
+OnePlus,tablet,5.2,6.5,Fair,32,1024,Apple M1,72,31453,10606.69
+Dell,tablet,1.3,8.2,Fair,12,128,AMD Ryzen 7,90,187607,37556.9
+Lenovo,laptop,0.9,10.2,Poor,12,512,Intel i7,76,147901,35696.75
+Acer,laptop,1.2,4.6,Fair,16,1024,Apple M1,44,26777,26071.05
+Apple,tablet,1.4,2.1,Excellent,12,512,Snapdragon 888,88,75695,72146.39
+HP,mobile,5.4,2.9,Poor,12,64,Intel i3,79,80662,4200.58
+Samsung,mobile,5.2,1.8,Fair,16,64,Intel i7,60,43222,4907.67
+Asus,laptop,1.2,8.0,Good,6,256,MediaTek Helio,68,192956,49045.07
+Lenovo,mobile,1.6,2.8,Good,4,1024,Intel i3,80,190284,34297.67
+Samsung,mobile,0.7,2.5,Excellent,8,512,Intel i5,61,63576,39055.41
+Acer,laptop,1.5,3.3,Poor,16,256,Snapdragon 888,79,161459,27330.31
+Dell,mobile,2.9,7.9,Excellent,16,64,Intel i7,90,150593,46165.43
+Lenovo,mobile,1.1,3.5,Fair,4,128,AMD Ryzen 7,99,80898,16497.08
+Xiaomi,tablet,2.5,10.6,Good,8,64,AMD Ryzen 5,94,150727,23275.72
+Sony,tablet,2.2,7.8,Excellent,16,512,AMD Ryzen 7,81,22858,26998.8
+Apple,laptop,2.8,3.2,Excellent,6,128,Snapdragon 888,99,188889,110781.33
+Apple,mobile,3.2,9.9,Excellent,8,64,Apple M1,78,175545,47604.98
+Samsung,tablet,3.1,2.4,Excellent,4,64,MediaTek Helio,72,74046,13509.06
+OnePlus,laptop,3.1,9.6,Good,4,64,Intel i3,89,66425,18792.46
+Acer,tablet,5.2,8.5,Excellent,16,512,Intel i3,64,113888,22326.64
+Dell,laptop,4.4,7.0,Excellent,12,64,Snapdragon 888,62,65763,25981.47
+OnePlus,laptop,5.5,3.6,Excellent,16,64,AMD Ryzen 5,66,155566,32795.73
+Sony,mobile,6.0,1.2,Good,4,64,Intel i3,48,129964,4721.56
+Dell,laptop,0.7,4.8,Good,8,128,Apple M1,70,187381,103489.26
+Samsung,tablet,0.9,3.8,Good,12,256,AMD Ryzen 5,68,94355,38429.75
+OnePlus,tablet,2.1,8.2,Fair,8,1024,Intel i5,43,105868,21754.82
+Xiaomi,tablet,5.7,6.3,Excellent,6,128,AMD Ryzen 5,59,159956,14880.76
+HP,mobile,2.5,10.0,Good,4,128,MediaTek Helio,81,133951,12314.9
+Samsung,mobile,3.2,1.4,Fair,16,512,AMD Ryzen 7,92,37149,16425.48
+Apple,laptop,5.2,5.2,Excellent,12,512,MediaTek Helio,42,73837,28102.18
+HP,laptop,1.5,5.7,Excellent,32,256,Intel i3,74,106174,84629.59
+Apple,tablet,4.6,4.7,Fair,16,128,Intel i3,61,177930,16504.47
+Xiaomi,laptop,4.8,11.2,Excellent,4,1024,Apple M1,100,192725,69348.58
+Lenovo,tablet,3.0,7.3,Fair,6,512,MediaTek Helio,87,77449,9716.98
+Dell,mobile,2.0,8.5,Fair,4,128,AMD Ryzen 7,61,164705,15286.43
+Xiaomi,mobile,3.9,5.0,Fair,32,1024,Intel i3,47,95450,10524.21
+Sony,tablet,2.3,3.9,Good,12,512,Intel i3,68,17325,10714.39
+Asus,mobile,5.8,6.3,Good,12,64,Intel i5,57,174993,8291.12
+Acer,laptop,5.7,5.8,Fair,8,256,MediaTek Helio,48,74616,6379.81
+Dell,mobile,5.3,8.2,Good,4,64,Intel i7,83,147833,9617.06
+Asus,tablet,2.2,7.1,Good,4,256,AMD Ryzen 7,41,192835,26826.55
+OnePlus,tablet,4.5,7.6,Fair,4,64,MediaTek Helio,47,148964,6613.06
+Samsung,mobile,1.6,7.3,Poor,4,512,AMD Ryzen 7,49,21473,1000.0
+OnePlus,tablet,4.8,4.7,Poor,32,256,MediaTek Helio,100,92086,7421.42
+Sony,mobile,1.4,1.5,Good,16,64,Intel i5,78,70438,24928.05
+OnePlus,tablet,4.4,9.2,Fair,6,512,Intel i3,82,54341,5603.35
+Xiaomi,tablet,0.9,1.9,Good,16,1024,Apple M1,74,46782,42321.32
+Acer,mobile,3.8,8.3,Poor,8,256,AMD Ryzen 5,93,165796,8197.37
+Lenovo,mobile,2.3,9.8,Fair,6,512,Snapdragon 888,87,45255,10038.37
+HP,laptop,4.5,10.7,Fair,4,256,Intel i5,98,109973,17020.31
+Asus,tablet,1.8,9.6,Good,16,128,AMD Ryzen 5,89,121854,35368.25
+Sony,tablet,1.3,3.9,Fair,8,256,Intel i5,45,122086,20237.25
+Xiaomi,tablet,5.9,7.3,Good,6,512,Intel i3,50,46664,4905.85
+Xiaomi,laptop,4.7,8.8,Poor,32,64,Intel i7,95,23932,3812.62
+Xiaomi,mobile,4.3,11.9,Good,16,1024,Apple M1,97,125718,34706.55
+OnePlus,mobile,2.7,7.1,Fair,4,256,Snapdragon 888,77,174582,16103.06
+Sony,mobile,6.0,1.5,Fair,12,512,MediaTek Helio,87,129213,8042.57
+Lenovo,laptop,4.4,9.1,Excellent,6,64,Snapdragon 888,83,185237,42414.6
+Asus,laptop,2.3,2.9,Fair,4,128,AMD Ryzen 7,71,104421,23427.03
+Apple,tablet,3.3,6.8,Poor,8,256,Apple M1,60,61770,10550.96
+Dell,mobile,5.0,9.1,Good,12,1024,AMD Ryzen 7,76,176343,32890.38
+OnePlus,mobile,2.4,2.8,Fair,8,512,MediaTek Helio,54,59386,9535.45
+Lenovo,laptop,5.9,9.3,Good,32,256,Intel i7,46,69222,19386.52
+Acer,tablet,4.7,1.3,Excellent,16,1024,AMD Ryzen 5,40,143022,29233.73
+Apple,laptop,1.6,11.4,Poor,32,512,Intel i7,93,133973,63130.98
+Lenovo,mobile,4.4,11.1,Excellent,12,512,MediaTek Helio,56,37770,8960.83
+Dell,laptop,4.5,2.3,Fair,4,128,Intel i5,60,56085,12840.06
+Acer,laptop,2.0,7.9,Excellent,32,256,Intel i3,67,41329,40169.05
+Acer,laptop,1.5,7.1,Excellent,32,64,AMD Ryzen 5,48,168706,77396.15
+Xiaomi,mobile,4.2,3.9,Good,12,128,MediaTek Helio,58,49548,5335.06
+HP,tablet,5.3,11.5,Good,4,512,Intel i5,71,161207,14635.45
+Sony,mobile,4.4,1.4,Fair,16,512,AMD Ryzen 5,80,106410,16956.23
+Asus,tablet,4.1,3.0,Fair,6,256,MediaTek Helio,71,180157,12664.98
+Xiaomi,tablet,2.5,6.3,Excellent,6,64,AMD Ryzen 7,66,132223,27680.14
+OnePlus,mobile,4.1,2.3,Poor,8,64,Snapdragon 888,84,119356,4406.99
+Dell,laptop,5.1,10.5,Poor,32,128,Intel i3,58,85234,5111.06
+Acer,mobile,5.4,9.6,Excellent,16,256,AMD Ryzen 7,83,98261,16391.34
+Xiaomi,laptop,4.9,5.7,Fair,4,256,MediaTek Helio,86,72395,8721.56
+OnePlus,tablet,5.0,4.4,Poor,6,1024,Intel i7,74,69054,4599.25
+Samsung,tablet,3.9,2.4,Excellent,32,64,Apple M1,45,199740,52096.92
+OnePlus,laptop,4.7,7.1,Excellent,16,128,Snapdragon 888,74,67019,34823.07
+Dell,tablet,2.7,8.9,Fair,6,256,Snapdragon 888,66,71522,16501.02
+Acer,tablet,1.9,1.2,Excellent,16,64,Apple M1,90,142113,60245.97
+Apple,mobile,2.1,1.3,Good,4,256,Intel i5,92,114052,33222.13
+Xiaomi,mobile,5.0,10.6,Excellent,4,64,Apple M1,41,18864,3163.92
+Acer,tablet,5.6,2.1,Poor,6,1024,AMD Ryzen 7,90,99863,5676.99
+Xiaomi,tablet,4.6,4.3,Poor,6,64,AMD Ryzen 7,81,166047,6825.71
+Asus,laptop,2.1,2.0,Poor,16,256,MediaTek Helio,58,199255,18629.69
+Acer,tablet,1.8,1.2,Poor,32,512,Snapdragon 888,88,158283,24868.23
+Samsung,laptop,1.7,11.7,Poor,6,512,Snapdragon 888,70,162627,26857.27
+Samsung,tablet,2.2,2.6,Excellent,4,1024,Intel i7,53,143401,58435.13
+Sony,mobile,1.0,5.4,Poor,16,1024,AMD Ryzen 5,43,144346,17030.59
+Lenovo,laptop,2.2,4.7,Good,4,256,Apple M1,95,16460,19057.8
+Lenovo,tablet,1.7,7.2,Poor,16,512,Snapdragon 888,81,76797,11888.3
+OnePlus,laptop,4.4,6.7,Excellent,4,512,Intel i5,64,48366,23680.19
+Apple,mobile,3.4,2.3,Good,12,64,Intel i3,96,126196,22520.21
+Asus,mobile,3.9,6.8,Good,32,1024,Apple M1,65,17427,13749.81
+Lenovo,mobile,2.9,4.2,Fair,16,256,Snapdragon 888,76,185451,27000.99
+Dell,mobile,2.1,8.5,Fair,16,1024,AMD Ryzen 7,70,136341,36792.16
+HP,laptop,5.6,8.9,Good,6,1024,MediaTek Helio,40,98280,13168.55
+Xiaomi,mobile,1.3,1.7,Excellent,8,128,AMD Ryzen 5,84,39601,16677.5
+Acer,laptop,2.3,1.7,Poor,16,128,Intel i5,62,181813,21200.93
+Acer,mobile,2.4,1.2,Good,8,256,Apple M1,77,95150,29924.91
+OnePlus,tablet,4.7,11.3,Good,4,1024,Intel i7,46,71738,14390.61
+Lenovo,mobile,1.9,2.1,Poor,8,1024,AMD Ryzen 7,91,176451,20050.79
+Asus,mobile,1.4,9.6,Good,4,1024,Intel i7,49,58206,16732.89
+Asus,mobile,2.3,10.9,Excellent,6,1024,MediaTek Helio,67,189284,32783.88
+Asus,laptop,2.2,9.4,Good,16,512,Apple M1,89,116064,94706.95
+Asus,laptop,2.2,6.7,Excellent,16,128,Intel i7,100,181138,127620.3
+Lenovo,tablet,1.3,5.8,Poor,12,256,Intel i5,75,129141,13298.85
+OnePlus,mobile,0.6,5.0,Poor,32,256,Apple M1,53,176736,24638.04
+Acer,mobile,2.6,3.0,Excellent,6,512,Snapdragon 888,73,66088,24383.95
+Apple,tablet,2.2,2.0,Fair,8,1024,Intel i3,78,86572,25554.74
+Apple,tablet,2.0,6.3,Excellent,32,256,AMD Ryzen 7,80,30001,44424.68
+Sony,mobile,5.2,11.2,Poor,12,128,MediaTek Helio,87,184750,4763.77
+Acer,mobile,0.7,1.3,Good,32,128,Intel i7,45,124988,36889.57
+Samsung,mobile,2.9,8.8,Fair,4,1024,AMD Ryzen 7,94,65903,15063.6
+Sony,tablet,0.6,10.2,Fair,32,128,Snapdragon 888,73,18714,12001.48
+Xiaomi,laptop,5.1,8.4,Excellent,6,1024,Intel i7,86,84897,37981.19
+Samsung,mobile,2.9,4.0,Good,32,1024,Apple M1,51,181540,75942.91
+Apple,laptop,2.0,4.9,Fair,12,1024,Intel i5,76,136374,79745.7
+Samsung,mobile,5.5,3.0,Excellent,6,256,Intel i3,89,59390,12039.98
+Apple,mobile,4.0,6.1,Good,8,128,Intel i7,59,28981,9649.21
+Xiaomi,tablet,2.1,4.1,Fair,12,128,AMD Ryzen 5,57,67225,13009.88
+Dell,laptop,1.9,5.8,Excellent,12,256,Snapdragon 888,62,183250,108644.24
+Acer,laptop,5.1,8.6,Good,4,1024,Apple M1,49,156020,31783.21
+Sony,mobile,6.0,5.8,Fair,6,256,AMD Ryzen 7,45,149551,5859.96
+HP,laptop,1.7,3.9,Excellent,16,128,MediaTek Helio,48,137485,49991.08
+Sony,laptop,2.5,5.2,Excellent,8,64,Snapdragon 888,95,17070,20099.99
+Dell,laptop,3.1,4.7,Excellent,6,256,AMD Ryzen 7,50,137379,59219.95
+Acer,mobile,4.6,5.8,Poor,16,1024,Apple M1,86,119682,11208.94
+Asus,mobile,1.9,5.1,Fair,12,512,AMD Ryzen 7,42,76421,14959.96
+Acer,mobile,2.8,9.5,Poor,16,64,Intel i7,72,58616,5669.3
+Lenovo,tablet,5.8,11.4,Good,16,128,Intel i7,82,102332,16674.2
+Apple,mobile,2.2,9.4,Fair,12,512,Intel i7,69,15221,11363.49
+Dell,mobile,5.4,4.3,Excellent,6,128,AMD Ryzen 5,67,38636,4468.48
+HP,mobile,4.3,10.3,Fair,4,512,Intel i7,62,41191,1895.81
+Asus,tablet,4.3,8.7,Poor,32,512,MediaTek Helio,85,78633,7971.58
+Samsung,laptop,1.2,9.4,Good,12,256,AMD Ryzen 7,92,191881,125527.0
+Xiaomi,tablet,2.7,1.8,Poor,32,1024,Intel i3,54,174520,14242.67
+Dell,mobile,2.5,4.7,Excellent,16,1024,Apple M1,98,35255,39416.7
+HP,mobile,3.2,1.5,Fair,12,64,Snapdragon 888,64,186453,13292.9
+Dell,laptop,1.3,4.4,Poor,4,256,Apple M1,51,57871,12903.3
+Xiaomi,tablet,3.3,2.2,Excellent,8,64,Apple M1,91,18204,11661.36
+Dell,laptop,1.2,6.6,Poor,4,512,Apple M1,67,29289,9618.36
+Lenovo,laptop,1.9,8.0,Poor,16,256,MediaTek Helio,85,102834,11901.83
+Acer,laptop,1.1,3.0,Poor,16,512,Intel i5,49,16823,5826.5
+OnePlus,tablet,3.7,3.2,Poor,12,64,MediaTek Helio,58,25444,2403.99
+Samsung,laptop,3.0,1.6,Fair,8,512,Snapdragon 888,83,92632,37806.68
+Apple,tablet,2.0,4.2,Poor,4,512,Snapdragon 888,59,181719,16430.93
+Apple,tablet,1.1,9.1,Poor,6,128,Intel i5,74,39791,6204.47
+Dell,tablet,1.3,6.4,Fair,8,512,AMD Ryzen 5,98,152247,37150.65
+Sony,laptop,0.7,4.6,Excellent,6,1024,Intel i5,64,149383,121290.63
+Samsung,laptop,5.6,9.2,Poor,12,64,Intel i7,100,82333,6861.72
+Samsung,laptop,5.8,9.7,Fair,8,1024,AMD Ryzen 5,84,27800,10834.12
+OnePlus,tablet,3.1,9.4,Poor,8,128,AMD Ryzen 7,72,191013,11107.71
+Apple,tablet,2.7,3.0,Fair,8,64,Apple M1,53,19907,7274.53
+Xiaomi,tablet,1.2,3.9,Fair,4,128,AMD Ryzen 5,41,100094,8169.61
+HP,mobile,3.9,9.0,Poor,16,512,Snapdragon 888,74,116984,7906.91
+Asus,tablet,0.6,4.7,Fair,12,128,MediaTek Helio,94,145803,21291.92
+HP,tablet,4.3,8.4,Fair,12,64,Intel i5,80,142543,11718.94
+Acer,laptop,1.0,9.2,Fair,8,256,Snapdragon 888,68,191816,51596.37
+Asus,mobile,1.4,7.4,Fair,16,512,Apple M1,88,21136,11058.86
+Lenovo,tablet,4.6,11.9,Poor,16,128,Apple M1,78,47373,2345.61
+Samsung,laptop,1.7,11.9,Fair,6,128,Apple M1,75,122090,44989.81
+OnePlus,mobile,2.8,7.6,Fair,8,64,Snapdragon 888,72,155411,14666.29
+Acer,laptop,1.7,5.4,Poor,8,512,Intel i7,99,61563,17678.89
+Xiaomi,laptop,0.5,10.1,Poor,32,128,Intel i5,64,167084,28276.06
+Xiaomi,laptop,2.8,8.0,Good,6,1024,Intel i5,78,164575,57234.57
+Xiaomi,mobile,2.3,3.7,Poor,32,64,Snapdragon 888,41,172638,11223.02
+Xiaomi,tablet,3.3,3.1,Good,12,256,AMD Ryzen 5,51,138776,23149.06
+HP,laptop,1.2,1.7,Excellent,6,1024,MediaTek Helio,69,79237,53249.27
+Sony,laptop,5.9,9.8,Poor,16,64,Snapdragon 888,95,56750,8430.77
+HP,laptop,4.5,1.8,Excellent,32,512,MediaTek Helio,95,116008,60573.84
+Samsung,laptop,5.8,10.7,Excellent,32,1024,Intel i3,68,141040,54947.14
+Apple,laptop,5.0,10.1,Excellent,8,512,MediaTek Helio,67,47520,22672.82
+Samsung,mobile,5.2,9.3,Excellent,32,128,Snapdragon 888,66,187107,35804.92
+OnePlus,mobile,5.5,9.8,Good,8,64,Snapdragon 888,81,196853,16070.95
+Samsung,laptop,5.4,6.4,Good,8,256,AMD Ryzen 7,84,131568,36614.17
+OnePlus,laptop,4.3,7.3,Excellent,6,128,AMD Ryzen 7,41,72939,22703.3
+OnePlus,tablet,2.5,4.2,Good,16,256,MediaTek Helio,85,130307,32191.83
+Lenovo,mobile,4.6,8.6,Good,16,256,Apple M1,56,181923,26726.9
+HP,mobile,5.2,7.4,Good,16,64,AMD Ryzen 7,63,148324,17000.26
+Acer,laptop,3.1,10.9,Fair,32,128,Snapdragon 888,73,113136,34400.29
+Xiaomi,laptop,4.1,10.6,Poor,6,512,Apple M1,40,190307,12519.49
+Samsung,laptop,1.7,3.3,Good,8,1024,Intel i5,81,66627,63353.65
+OnePlus,laptop,3.0,11.0,Excellent,32,1024,AMD Ryzen 5,87,68092,88772.17
+OnePlus,tablet,0.7,7.9,Fair,16,64,AMD Ryzen 7,75,155182,31033.02
+Acer,mobile,5.8,1.6,Good,6,256,Intel i7,84,185605,17678.3
+HP,mobile,4.3,6.0,Excellent,16,256,AMD Ryzen 7,45,64811,15543.27
+Samsung,mobile,3.4,1.7,Good,6,1024,MediaTek Helio,69,40760,9703.84
+Acer,mobile,2.3,8.0,Good,12,64,MediaTek Helio,45,139789,13025.5
+HP,mobile,3.5,3.4,Poor,8,1024,Intel i3,77,127657,9432.05
+Samsung,tablet,5.4,9.6,Good,16,1024,MediaTek Helio,40,80994,12175.19
+Xiaomi,tablet,2.0,7.9,Fair,16,512,AMD Ryzen 7,100,184156,44271.79
+Lenovo,laptop,5.3,3.7,Fair,32,1024,AMD Ryzen 7,80,130354,42912.7
+Samsung,mobile,3.2,4.5,Poor,12,128,Intel i7,44,128250,6037.04
+Lenovo,mobile,5.6,5.9,Good,6,64,AMD Ryzen 5,53,95530,8106.02
+Acer,laptop,2.3,6.8,Excellent,32,256,AMD Ryzen 5,76,191131,121736.27
+Dell,laptop,1.4,9.4,Good,6,1024,Intel i7,60,150388,90697.07
+Asus,tablet,3.8,5.6,Fair,6,256,MediaTek Helio,99,94591,11693.07
+OnePlus,mobile,2.2,9.0,Fair,12,256,Apple M1,76,118164,26977.48
+Xiaomi,mobile,4.7,5.4,Poor,8,128,MediaTek Helio,89,86881,3253.5
+Apple,tablet,1.6,8.3,Fair,8,256,Intel i3,60,127066,25304.65
+Xiaomi,laptop,3.6,9.1,Good,16,1024,MediaTek Helio,94,86817,36031.75
+Samsung,mobile,1.8,4.6,Poor,32,1024,MediaTek Helio,100,27058,8905.67
+Xiaomi,tablet,5.8,8.8,Good,8,1024,Apple M1,43,41591,7363.57
+Apple,tablet,2.4,6.9,Poor,8,64,MediaTek Helio,48,34395,3150.93
+OnePlus,tablet,2.8,2.7,Good,16,256,AMD Ryzen 5,75,38070,20459.68
+Asus,mobile,2.3,7.0,Fair,16,1024,AMD Ryzen 7,84,20728,11887.91
+Dell,mobile,5.3,8.7,Fair,8,512,AMD Ryzen 5,51,99218,8106.92
+Asus,mobile,3.0,4.7,Fair,8,1024,Intel i3,48,46245,8762.69
+Xiaomi,laptop,2.7,6.3,Excellent,16,64,Snapdragon 888,41,163298,47893.24
+Xiaomi,mobile,5.8,10.6,Fair,16,512,AMD Ryzen 7,76,102491,7473.22
+Samsung,tablet,0.9,2.0,Excellent,16,128,Intel i5,76,137800,66226.6
+Sony,tablet,6.0,9.3,Poor,8,512,MediaTek Helio,96,54899,1000.0
+OnePlus,mobile,1.5,7.3,Poor,16,512,Intel i3,65,165664,16235.51
+Lenovo,mobile,3.9,5.3,Excellent,6,256,Apple M1,49,82856,18133.66
+HP,tablet,4.2,4.6,Poor,32,128,Snapdragon 888,97,166219,12559.43
+Dell,mobile,4.8,3.3,Good,4,64,Intel i3,89,48377,4763.64
+Acer,laptop,5.8,4.6,Fair,6,128,AMD Ryzen 5,59,57805,6410.53
+Xiaomi,laptop,1.8,11.1,Fair,4,128,MediaTek Helio,47,113333,13248.5
+Apple,laptop,5.3,10.4,Good,12,64,MediaTek Helio,68,119642,21037.74
+HP,mobile,4.7,7.5,Excellent,4,128,Intel i5,50,69955,7085.17
+Samsung,laptop,4.6,4.9,Fair,12,128,AMD Ryzen 5,45,147883,20605.27
+OnePlus,laptop,1.9,2.2,Poor,4,64,Apple M1,91,125104,18613.83
+Xiaomi,mobile,2.5,11.4,Excellent,12,256,AMD Ryzen 5,84,37138,15224.07
+Xiaomi,laptop,0.6,11.6,Fair,4,128,AMD Ryzen 5,51,163001,26858.76
+Apple,mobile,3.4,2.5,Poor,4,64,AMD Ryzen 5,95,188264,9402.24
+Lenovo,laptop,3.9,10.1,Poor,6,128,Intel i7,87,190287,17924.02
+Dell,laptop,5.3,2.2,Good,4,512,AMD Ryzen 5,59,120815,24058.15
+OnePlus,laptop,3.9,1.3,Excellent,8,64,MediaTek Helio,42,52838,15954.22
+Xiaomi,mobile,3.5,9.4,Good,6,64,Intel i3,62,73379,6844.11
+Samsung,laptop,5.9,2.2,Poor,12,512,MediaTek Helio,48,173143,5907.88
+Apple,laptop,3.1,10.9,Fair,6,256,Snapdragon 888,79,190225,50376.88
+Samsung,laptop,3.2,10.1,Good,6,128,Intel i7,91,52380,30519.81
+HP,tablet,1.0,2.0,Poor,8,1024,Intel i5,55,74303,9281.13
+Lenovo,mobile,4.5,4.3,Poor,32,1024,AMD Ryzen 7,88,49526,8995.3
+OnePlus,laptop,2.6,2.6,Excellent,32,512,Intel i3,90,66877,79824.62
+Dell,mobile,1.3,1.4,Good,6,512,Snapdragon 888,40,164969,32769.21
+Asus,laptop,5.2,3.1,Poor,12,128,MediaTek Helio,79,83892,5718.84
+Acer,laptop,1.1,4.1,Fair,8,128,AMD Ryzen 7,61,142757,40540.57
+Acer,laptop,4.1,8.3,Fair,16,256,Intel i5,90,110793,27245.88
+Xiaomi,tablet,0.6,7.0,Excellent,6,512,Intel i5,47,159301,46241.11
+Lenovo,mobile,5.3,4.4,Poor,16,64,Intel i7,65,148930,6183.5
+HP,mobile,5.1,3.4,Excellent,6,256,Intel i7,76,154083,21111.32
+Acer,mobile,4.9,5.0,Good,32,1024,Intel i7,63,56615,20369.2
+Samsung,tablet,1.4,8.0,Good,32,128,Apple M1,94,68004,53776.14
+Lenovo,mobile,5.8,11.4,Fair,12,1024,Apple M1,97,139923,18491.41
+Asus,laptop,1.2,11.3,Excellent,4,256,AMD Ryzen 7,53,175725,72874.37
+Sony,mobile,0.8,5.5,Good,12,128,AMD Ryzen 5,65,56797,20136.69
+Xiaomi,laptop,3.8,3.7,Fair,4,128,AMD Ryzen 7,48,120235,12885.0
+Samsung,tablet,4.6,11.4,Good,6,512,Intel i7,83,87212,22220.14
+OnePlus,mobile,4.0,6.7,Excellent,32,1024,MediaTek Helio,54,188125,40762.55
+Asus,laptop,5.0,7.0,Poor,6,64,Snapdragon 888,96,86330,5275.69
+Apple,laptop,5.1,3.8,Poor,12,1024,Intel i7,96,196256,35836.75
+Asus,laptop,1.7,2.1,Fair,6,512,Apple M1,66,29851,23567.74
+Samsung,laptop,5.1,9.1,Fair,32,1024,Snapdragon 888,66,189844,54121.21
+Lenovo,laptop,1.0,2.1,Poor,6,1024,MediaTek Helio,54,169949,18493.09
+Xiaomi,tablet,2.0,12.0,Poor,16,1024,Apple M1,78,151044,21705.0
+Xiaomi,mobile,3.8,7.5,Excellent,16,64,Intel i5,88,77551,18440.02
+OnePlus,tablet,4.2,10.9,Poor,12,64,Snapdragon 888,81,130407,5871.91
+Asus,tablet,5.2,1.4,Poor,32,512,Intel i3,53,163617,7305.54
+Dell,mobile,4.0,4.6,Fair,12,64,MediaTek Helio,94,81457,7365.88
+OnePlus,tablet,2.4,11.7,Good,8,512,Intel i3,60,135115,25111.75
+Lenovo,mobile,1.7,9.5,Fair,32,512,Snapdragon 888,89,60103,25224.64
+Asus,mobile,2.3,7.8,Good,8,256,Intel i5,98,38706,13534.42
+Xiaomi,laptop,3.9,8.0,Poor,6,256,MediaTek Helio,62,103342,6581.33
+Asus,laptop,4.7,11.6,Fair,4,64,AMD Ryzen 5,77,96402,8630.3
+Acer,tablet,4.0,4.3,Good,12,1024,Intel i5,52,39474,11791.44
+Samsung,tablet,3.8,10.6,Poor,8,128,Snapdragon 888,74,107746,8147.22
+Xiaomi,mobile,5.6,2.1,Fair,16,1024,Intel i5,60,73936,6860.53
+Asus,mobile,1.9,2.7,Fair,4,512,AMD Ryzen 5,93,197210,27433.66
+HP,mobile,5.3,5.8,Good,6,64,AMD Ryzen 7,55,20445,2319.4
+Sony,laptop,5.1,5.6,Good,12,128,Apple M1,80,165852,49421.27
+Xiaomi,tablet,1.9,9.8,Fair,8,512,Snapdragon 888,63,76526,16441.34
+OnePlus,tablet,2.5,11.5,Good,8,128,Intel i7,46,148025,25108.1
+Asus,tablet,2.2,9.9,Good,32,256,AMD Ryzen 5,69,85551,29897.47
+Sony,mobile,3.0,5.8,Poor,4,128,Intel i3,75,132563,2835.03
+Acer,tablet,0.8,4.8,Good,4,256,Intel i5,86,87375,26200.31
+Sony,laptop,5.7,9.0,Poor,12,128,Apple M1,53,188487,10461.72
+Asus,laptop,3.5,8.4,Fair,6,1024,Apple M1,49,156456,42237.87
+Sony,laptop,5.2,11.7,Excellent,32,256,Intel i5,89,33615,26920.12
+Sony,mobile,3.4,9.0,Good,6,1024,Intel i7,93,62510,25290.96
+Apple,tablet,5.6,9.0,Fair,4,64,Apple M1,76,198744,15194.85
+Xiaomi,laptop,2.6,6.2,Fair,6,64,AMD Ryzen 7,62,61507,16562.57
+Xiaomi,laptop,3.2,3.0,Poor,6,128,Snapdragon 888,81,180939,17707.73
+Samsung,laptop,3.0,2.0,Fair,4,1024,Intel i3,75,30504,15778.34
+OnePlus,mobile,1.4,11.6,Excellent,4,256,Apple M1,59,22249,14896.57
+Sony,tablet,2.6,1.8,Good,6,1024,MediaTek Helio,51,155303,28962.66
+HP,laptop,1.0,8.5,Good,16,256,Intel i7,97,130526,106225.72
+Dell,tablet,1.3,10.0,Excellent,16,64,Intel i5,91,96701,40765.48
+Lenovo,mobile,2.4,3.0,Good,4,512,AMD Ryzen 5,78,55698,14202.57
+Sony,laptop,5.7,11.2,Poor,12,64,Intel i5,61,79545,4593.56
+OnePlus,mobile,1.8,10.0,Good,12,64,Snapdragon 888,43,140940,21014.19
+Sony,mobile,5.2,2.0,Fair,16,1024,Apple M1,88,158230,27051.31
+HP,laptop,2.3,5.9,Good,8,512,Apple M1,67,113845,68777.8
+Samsung,laptop,0.6,2.1,Poor,16,512,AMD Ryzen 7,71,90286,36295.33
+Apple,tablet,5.1,3.1,Excellent,8,1024,Intel i7,81,97222,43972.08
+Apple,tablet,0.7,11.6,Poor,6,256,Intel i3,92,194349,19882.97
+Xiaomi,tablet,3.3,10.3,Fair,32,64,AMD Ryzen 5,46,134861,11256.79
+Dell,mobile,4.4,1.8,Good,12,128,Intel i3,42,115004,10509.21
+HP,tablet,1.1,4.2,Good,32,256,Intel i7,64,74866,44266.05
+OnePlus,laptop,0.7,2.6,Good,16,256,Apple M1,83,164563,142390.03
+Lenovo,mobile,5.7,8.2,Fair,12,64,Apple M1,92,123433,9127.38
+Xiaomi,laptop,5.1,3.1,Poor,8,1024,Intel i3,80,196540,12024.86
+Xiaomi,mobile,4.3,5.9,Good,4,64,Intel i5,50,143066,10384.2
+Samsung,mobile,3.5,2.8,Fair,32,512,AMD Ryzen 7,74,90088,28100.86
+Lenovo,tablet,1.9,9.4,Poor,6,64,MediaTek Helio,52,48322,1009.9
+Acer,mobile,3.1,2.2,Good,4,512,Intel i7,45,196827,27920.79
+Samsung,mobile,2.9,5.1,Good,12,1024,Intel i3,82,147020,40429.03
+HP,mobile,4.5,1.5,Excellent,6,256,AMD Ryzen 7,98,61013,18328.85
+OnePlus,laptop,1.6,8.1,Poor,12,128,AMD Ryzen 7,72,31685,9415.74
+HP,mobile,3.9,4.7,Poor,4,512,Intel i5,93,79428,3419.08
+Sony,tablet,2.1,2.8,Fair,4,64,Intel i5,66,150802,14706.43
+Acer,mobile,3.9,2.9,Fair,8,64,Intel i7,97,42208,8306.67
+HP,mobile,2.6,7.2,Poor,16,64,AMD Ryzen 5,88,179701,12539.96
+Apple,tablet,3.5,1.2,Poor,16,512,AMD Ryzen 7,83,176493,26505.59
+Xiaomi,laptop,5.5,3.6,Poor,16,256,Snapdragon 888,80,134271,9537.09
+Asus,mobile,3.0,10.7,Good,6,256,Intel i7,64,82426,15446.79
+Dell,laptop,4.6,5.7,Fair,6,64,MediaTek Helio,66,156950,12829.33
+HP,laptop,1.2,7.9,Good,12,512,Apple M1,69,133570,96215.95
+Asus,laptop,3.0,4.7,Poor,6,1024,AMD Ryzen 5,55,71874,11467.46
+HP,tablet,1.6,10.6,Fair,12,1024,Apple M1,63,183820,46612.62
+Lenovo,mobile,2.7,6.2,Poor,8,1024,Apple M1,43,67274,6705.24
+HP,laptop,3.5,2.7,Poor,16,512,Intel i7,100,131124,26312.9
+Apple,tablet,1.6,7.2,Good,8,1024,Intel i7,81,120349,75301.44
+Sony,mobile,1.3,4.5,Good,32,128,MediaTek Helio,60,175001,35667.1
+Sony,tablet,4.5,10.6,Excellent,4,64,Intel i3,40,28828,2396.27
+OnePlus,mobile,2.2,10.9,Good,32,128,AMD Ryzen 5,59,32307,9307.22
+OnePlus,tablet,5.5,7.4,Poor,12,256,Intel i7,58,94492,5092.89
+Samsung,tablet,1.4,10.7,Good,12,64,Apple M1,50,162236,43821.02
+Acer,tablet,3.1,11.8,Good,4,128,MediaTek Helio,46,25322,6044.89
+Dell,laptop,3.1,6.2,Excellent,16,256,MediaTek Helio,77,164922,68653.69
+Dell,laptop,5.4,11.7,Fair,8,64,Snapdragon 888,44,61461,5897.23
+Dell,tablet,2.2,5.3,Good,4,128,Snapdragon 888,58,36777,11206.98
+OnePlus,tablet,5.9,6.4,Poor,6,256,AMD Ryzen 7,52,149590,2717.04
+Lenovo,tablet,5.5,1.3,Fair,6,64,AMD Ryzen 5,84,95382,6679.13
+Lenovo,laptop,6.0,4.7,Fair,32,512,Intel i5,61,159513,25810.57
+Apple,mobile,5.3,11.2,Excellent,32,1024,Intel i3,59,114790,32620.59
+HP,laptop,2.6,1.4,Fair,32,512,Snapdragon 888,63,149370,63046.05
+Xiaomi,laptop,4.4,2.5,Fair,32,256,AMD Ryzen 5,71,88830,23792.65
+Lenovo,mobile,5.5,11.1,Excellent,32,256,Intel i5,41,48692,8465.89
+Samsung,mobile,0.9,5.1,Good,16,128,Intel i5,95,34768,19411.48
+Apple,tablet,0.6,9.9,Excellent,6,1024,MediaTek Helio,80,101743,54462.57
+Samsung,tablet,1.2,8.7,Good,32,64,Intel i7,45,39008,22527.63
+Apple,laptop,4.9,3.6,Excellent,32,64,Apple M1,60,178958,92869.11
+Acer,mobile,3.1,3.2,Poor,16,128,MediaTek Helio,58,192251,5194.2
+Sony,mobile,2.9,6.6,Excellent,6,128,AMD Ryzen 7,49,157081,31530.12
+Sony,mobile,4.3,8.7,Excellent,6,128,Snapdragon 888,88,74694,16525.5
+Dell,laptop,4.0,7.5,Poor,16,256,AMD Ryzen 5,67,80784,11440.53
+OnePlus,tablet,1.8,1.1,Fair,8,128,Intel i5,43,31458,5819.84
+Asus,laptop,5.5,1.7,Poor,4,512,Intel i3,87,191816,5125.99
+Samsung,laptop,3.7,11.1,Fair,32,1024,Intel i5,76,83796,46818.62
+OnePlus,laptop,2.5,9.9,Fair,12,256,MediaTek Helio,60,158108,30411.76
+HP,mobile,3.7,1.5,Fair,12,512,MediaTek Helio,60,120707,10878.64
+Asus,laptop,3.0,2.6,Poor,12,64,Intel i7,90,98027,15389.33
+Xiaomi,tablet,1.3,5.0,Poor,32,128,Intel i7,77,63210,12088.68
+HP,mobile,0.6,6.2,Fair,8,128,Intel i3,71,117821,12014.65
+Dell,laptop,5.1,10.4,Fair,6,128,MediaTek Helio,78,145845,11614.37
+Xiaomi,laptop,5.7,2.8,Excellent,8,64,Intel i5,100,99746,21654.1
+Asus,tablet,2.1,3.6,Poor,6,512,MediaTek Helio,40,95742,3127.6
+Dell,laptop,4.0,8.5,Poor,16,64,Intel i7,73,88897,12325.35
+OnePlus,tablet,2.6,8.6,Good,8,1024,MediaTek Helio,44,19642,5284.24
+Asus,laptop,2.8,3.3,Fair,32,128,Snapdragon 888,80,139829,49799.9
+Lenovo,tablet,2.4,9.7,Good,6,256,AMD Ryzen 5,85,170408,33589.84
+Sony,mobile,5.0,3.7,Poor,4,256,Intel i5,64,53890,1000.0
+Sony,laptop,0.9,6.4,Fair,4,512,Apple M1,89,65641,44561.14
+Lenovo,tablet,1.3,10.3,Excellent,12,128,AMD Ryzen 5,80,15800,12082.0
+OnePlus,laptop,5.0,6.3,Good,8,256,MediaTek Helio,60,173537,23245.24
+Acer,mobile,5.0,8.1,Excellent,8,64,AMD Ryzen 5,73,147154,14246.01
+Lenovo,mobile,4.8,5.7,Excellent,8,256,AMD Ryzen 5,49,92621,15450.8
+Apple,mobile,4.1,9.4,Excellent,8,512,Intel i7,68,179073,51408.5
+Xiaomi,tablet,1.4,5.9,Fair,4,256,MediaTek Helio,57,66847,7353.96
+Sony,laptop,2.1,7.5,Fair,4,64,Intel i3,95,100599,20171.72
+Acer,laptop,2.5,4.5,Poor,16,64,Apple M1,81,99904,18419.06
+Xiaomi,mobile,2.3,10.2,Excellent,32,256,Snapdragon 888,76,164036,55398.67
+Apple,tablet,0.8,8.9,Good,12,64,Intel i5,48,54733,19830.21
+Samsung,tablet,1.4,8.9,Excellent,8,256,Snapdragon 888,45,123171,41500.62
+OnePlus,mobile,3.2,7.0,Poor,32,512,Intel i7,75,38454,8314.57
+HP,laptop,1.4,9.4,Fair,6,128,Intel i3,81,194181,31274.0
+Acer,mobile,0.8,10.3,Good,12,64,Intel i3,54,75991,8179.6
+Dell,mobile,3.3,4.6,Poor,4,1024,AMD Ryzen 7,71,21163,3871.13
+Xiaomi,tablet,0.9,3.2,Excellent,6,128,MediaTek Helio,40,106588,18808.89
+Samsung,tablet,5.3,6.6,Good,12,128,Intel i7,74,16926,2813.73
+Sony,laptop,2.0,5.1,Poor,6,128,AMD Ryzen 7,61,66320,10021.8
+OnePlus,laptop,2.7,8.2,Poor,4,512,Apple M1,53,63452,12436.86
+Samsung,mobile,2.6,2.2,Good,6,1024,AMD Ryzen 7,93,195813,63454.01
+HP,tablet,5.0,5.0,Excellent,32,128,AMD Ryzen 7,53,148981,30899.82
+Apple,laptop,0.6,10.1,Fair,6,512,Apple M1,86,100815,73703.4
+Asus,laptop,3.8,2.8,Poor,12,1024,AMD Ryzen 7,90,189856,31059.16
+HP,mobile,3.9,10.7,Excellent,16,64,Intel i3,100,86888,18668.37
+Apple,laptop,2.9,9.0,Good,4,64,Snapdragon 888,53,184285,41727.63
+HP,laptop,4.6,5.1,Fair,12,64,AMD Ryzen 7,89,24173,7157.46
+Samsung,laptop,1.3,6.0,Good,4,64,MediaTek Helio,51,18760,7713.5
+Samsung,mobile,4.5,6.0,Fair,8,64,MediaTek Helio,44,196351,5742.07
+Dell,mobile,0.9,8.5,Excellent,4,512,Apple M1,93,137080,63841.87
+Xiaomi,mobile,5.9,7.3,Excellent,32,64,AMD Ryzen 7,85,88811,16147.7
+Asus,mobile,4.9,1.3,Fair,6,128,MediaTek Helio,91,15510,2341.81
+Apple,tablet,5.1,5.8,Poor,6,64,AMD Ryzen 7,63,38177,2258.49
+Sony,laptop,3.0,6.2,Good,8,256,Intel i7,60,182592,69943.76
+OnePlus,laptop,1.5,5.4,Poor,8,256,Intel i7,92,191333,34583.34
+Asus,tablet,3.5,5.0,Poor,4,1024,AMD Ryzen 7,96,51081,7760.3
+OnePlus,laptop,4.1,6.0,Good,4,256,Intel i7,78,104561,35377.45
+Acer,tablet,5.1,2.8,Good,6,512,Intel i5,92,124832,17432.62
+Samsung,tablet,3.5,6.7,Excellent,8,1024,Intel i7,87,74449,52547.69
+OnePlus,laptop,1.1,9.1,Fair,16,512,Apple M1,54,166262,80250.25
+OnePlus,tablet,2.7,9.3,Excellent,6,512,Intel i7,93,196912,72280.48
+HP,tablet,0.5,9.7,Excellent,12,128,Intel i5,84,95361,41779.19
+HP,laptop,2.2,3.3,Excellent,6,64,Intel i3,41,92538,26374.84
+Samsung,mobile,1.5,9.5,Excellent,4,256,MediaTek Helio,100,46182,16861.25
+Xiaomi,laptop,4.1,1.1,Fair,8,512,Snapdragon 888,53,94635,17226.94
+Xiaomi,tablet,3.7,6.3,Excellent,32,512,Intel i3,71,98789,33851.1
+OnePlus,mobile,1.9,6.2,Poor,16,64,Apple M1,84,168911,14207.98
+Sony,laptop,5.7,8.5,Excellent,12,64,MediaTek Helio,88,37761,13729.17
+Asus,laptop,3.5,1.9,Excellent,12,512,Snapdragon 888,55,173232,82286.43
+Asus,mobile,2.3,7.1,Poor,6,1024,Apple M1,46,17698,2514.01
+Dell,tablet,5.2,9.6,Poor,4,1024,Intel i7,69,87021,7382.37
+Sony,laptop,4.9,6.9,Excellent,8,1024,Intel i5,84,150459,66780.78
+Asus,mobile,5.5,4.2,Good,4,256,Snapdragon 888,67,43750,6519.93
+Dell,mobile,1.6,6.3,Excellent,12,128,Apple M1,42,94240,34122.09
+Dell,mobile,2.4,8.5,Poor,6,512,Intel i5,46,58105,3251.91
+Dell,mobile,4.6,11.4,Excellent,12,512,Snapdragon 888,90,198217,41960.38
+Xiaomi,mobile,4.4,10.9,Fair,32,1024,Intel i5,66,139166,19883.53
+Apple,laptop,2.9,8.7,Excellent,4,64,AMD Ryzen 7,96,189247,83611.58
+OnePlus,laptop,2.7,11.1,Good,4,64,Intel i7,45,164532,33145.76
+Dell,tablet,1.6,8.3,Fair,16,256,MediaTek Helio,44,187035,19304.62
+Dell,tablet,2.8,7.2,Good,6,128,AMD Ryzen 7,48,198887,28921.44
+Xiaomi,mobile,2.5,6.6,Excellent,4,1024,AMD Ryzen 7,77,154072,44022.54
+Apple,laptop,5.3,2.5,Good,12,128,AMD Ryzen 5,82,139455,38019.73
+Asus,laptop,1.7,2.9,Excellent,6,128,Intel i7,95,32824,37739.09
+Asus,tablet,5.9,1.8,Good,6,512,Snapdragon 888,100,74072,13818.53
+Lenovo,laptop,0.8,5.8,Fair,12,64,AMD Ryzen 5,82,112958,36346.94
+Xiaomi,laptop,3.8,10.5,Good,12,1024,Apple M1,81,181551,82900.41
+Dell,mobile,3.8,4.2,Excellent,12,1024,Intel i3,66,32389,12789.01
+Acer,mobile,4.4,9.5,Excellent,8,256,Apple M1,57,136767,24752.11
+OnePlus,laptop,5.1,7.7,Fair,12,1024,MediaTek Helio,64,195473,25475.41
+Sony,tablet,3.6,8.5,Good,12,256,Intel i5,84,143365,34342.56
+OnePlus,tablet,3.3,7.9,Fair,32,256,AMD Ryzen 7,95,90745,30169.29
+Sony,tablet,1.8,11.2,Fair,6,1024,AMD Ryzen 5,62,95307,25036.59
+HP,laptop,3.3,5.5,Fair,16,512,AMD Ryzen 5,89,175708,53104.91
+Dell,tablet,2.1,8.6,Fair,32,1024,Snapdragon 888,53,136291,41243.55
+Sony,tablet,1.5,9.0,Fair,32,128,AMD Ryzen 5,78,181053,41031.89
+OnePlus,mobile,5.4,9.9,Fair,6,512,MediaTek Helio,85,85972,5147.67
+Sony,laptop,3.5,2.6,Excellent,8,64,Apple M1,92,159358,81972.81
+Xiaomi,mobile,0.9,9.9,Fair,12,512,AMD Ryzen 7,72,163754,30097.35
+Xiaomi,mobile,2.0,11.8,Poor,16,64,MediaTek Helio,67,116419,4881.68
+OnePlus,mobile,1.3,2.4,Excellent,4,64,AMD Ryzen 7,46,158783,30465.83
+Acer,laptop,1.2,2.1,Poor,6,64,Intel i3,40,44211,2861.73
+OnePlus,tablet,4.5,4.1,Good,6,128,AMD Ryzen 7,99,159864,27220.15
+OnePlus,mobile,1.3,7.1,Fair,6,128,Apple M1,53,157006,23408.1
+Sony,mobile,5.7,2.0,Fair,12,64,Intel i5,55,121535,6037.46
+HP,mobile,3.0,2.8,Good,6,256,Intel i5,40,77592,8187.15
+Lenovo,laptop,3.7,7.6,Poor,12,128,AMD Ryzen 5,46,36495,3892.88
+Xiaomi,tablet,2.9,2.7,Poor,16,512,Intel i3,74,86230,9500.69
+HP,tablet,3.2,9.7,Fair,8,64,MediaTek Helio,72,176385,10725.13
+Xiaomi,laptop,3.8,5.1,Excellent,16,512,Intel i7,90,120907,83922.41
+HP,mobile,2.2,5.5,Good,32,256,AMD Ryzen 5,64,172400,42138.46
+Asus,mobile,4.3,7.2,Excellent,12,64,Apple M1,76,105487,23828.53
+OnePlus,laptop,0.6,5.8,Poor,12,64,Apple M1,56,106286,21650.95
+HP,laptop,2.5,12.0,Poor,6,128,AMD Ryzen 5,94,168483,15592.03
+Acer,tablet,3.4,3.2,Excellent,12,256,Intel i3,88,74920,22513.27
+Samsung,tablet,5.5,2.0,Excellent,8,64,AMD Ryzen 7,68,54067,10914.89
+Lenovo,mobile,5.2,4.1,Good,6,512,AMD Ryzen 7,50,151448,14103.95
+Samsung,mobile,5.3,7.8,Good,8,1024,MediaTek Helio,100,125956,19214.63
+Dell,mobile,0.6,11.6,Excellent,4,64,AMD Ryzen 7,92,61853,22306.34
+Acer,mobile,4.8,7.1,Fair,32,128,Intel i7,74,63970,11757.14
+HP,mobile,2.3,2.9,Fair,16,64,Intel i3,65,50376,9424.41
+Dell,mobile,3.1,10.3,Good,16,256,AMD Ryzen 7,69,79432,25118.31
+Asus,mobile,4.4,8.8,Good,32,1024,Intel i3,44,113939,18231.98
+Dell,mobile,2.1,6.8,Poor,32,512,Apple M1,96,152638,28094.53
+Asus,tablet,5.7,4.9,Poor,8,1024,Apple M1,50,146898,6681.26
+Asus,mobile,4.9,3.3,Fair,8,64,Apple M1,64,113551,7144.8
+Lenovo,laptop,0.6,6.4,Excellent,6,512,Intel i7,68,169777,133615.04
+Dell,tablet,4.9,5.4,Good,4,128,MediaTek Helio,56,142605,7241.38
+Xiaomi,laptop,4.4,5.1,Good,12,128,Apple M1,43,79321,23906.4
+Dell,tablet,5.6,4.2,Excellent,8,512,Apple M1,96,186293,42295.19
+Xiaomi,mobile,3.8,4.9,Poor,4,512,Intel i5,62,101888,4531.74
+HP,laptop,5.6,2.8,Excellent,6,1024,AMD Ryzen 7,43,21470,11898.34
+Acer,mobile,4.0,5.1,Poor,12,256,MediaTek Helio,62,177993,5015.09
+OnePlus,laptop,2.5,9.8,Excellent,12,512,Apple M1,88,149734,141337.47
+Apple,tablet,4.8,9.0,Excellent,6,512,Snapdragon 888,82,130307,36635.69
+Lenovo,mobile,1.3,11.1,Excellent,16,512,AMD Ryzen 7,65,72733,43651.99
+Apple,mobile,2.2,11.5,Good,12,1024,AMD Ryzen 5,66,54753,26195.91
+Xiaomi,tablet,3.6,11.9,Good,4,64,Intel i7,94,24820,6421.47
+Lenovo,tablet,3.2,1.7,Poor,6,512,Intel i5,45,190483,12346.1
+Asus,laptop,3.9,11.8,Poor,8,1024,Snapdragon 888,80,189310,20016.68
+OnePlus,tablet,1.4,8.5,Fair,16,128,AMD Ryzen 5,92,20826,8564.72
+Xiaomi,laptop,2.0,11.3,Fair,12,512,Intel i3,100,170108,44895.22
+Lenovo,laptop,1.1,2.6,Good,6,128,MediaTek Helio,97,55175,27158.45
+Samsung,tablet,3.5,5.0,Poor,12,1024,Snapdragon 888,59,36267,6890.47
+HP,mobile,3.9,11.4,Excellent,8,64,Apple M1,65,128290,22543.81
+Dell,laptop,3.1,1.3,Fair,4,256,AMD Ryzen 5,71,143938,29351.32
+Xiaomi,tablet,1.7,5.7,Good,8,128,Intel i7,61,56731,19152.88
+Sony,laptop,3.8,10.4,Excellent,4,64,Intel i3,49,156654,26390.23
+Xiaomi,laptop,5.4,11.3,Good,4,64,MediaTek Helio,51,23568,2493.93
+Dell,laptop,5.9,5.0,Fair,32,1024,Intel i5,42,58311,15005.24
+Lenovo,laptop,1.0,12.0,Excellent,4,1024,Intel i3,92,65396,55663.06
+Dell,laptop,5.0,6.4,Fair,16,256,Intel i5,93,175625,33331.74
+Lenovo,mobile,0.9,7.7,Fair,6,1024,Intel i5,71,173986,28599.37
+HP,tablet,2.1,5.3,Fair,32,128,MediaTek Helio,91,133622,24364.54
+OnePlus,tablet,2.2,8.2,Poor,12,128,AMD Ryzen 7,82,100618,10872.74
+HP,mobile,3.0,8.7,Excellent,4,64,Intel i5,49,43226,4186.37
+Asus,mobile,1.3,1.8,Fair,32,256,AMD Ryzen 5,85,141247,36116.95
+Xiaomi,laptop,1.2,8.1,Fair,32,128,MediaTek Helio,81,23869,12254.5
+OnePlus,mobile,2.6,4.8,Excellent,4,256,Apple M1,51,145447,33988.8
+Asus,tablet,5.8,9.6,Fair,12,128,Snapdragon 888,87,125716,9434.07
+OnePlus,tablet,5.3,3.0,Good,8,512,Intel i5,71,102701,16633.79
+Dell,mobile,5.4,3.6,Poor,8,128,Intel i7,66,25079,2823.83
+Apple,tablet,2.5,4.8,Fair,8,64,Intel i5,70,146354,20558.27
+HP,mobile,1.3,8.5,Fair,16,512,AMD Ryzen 5,67,25335,10362.12
+Asus,tablet,3.8,4.2,Poor,4,256,Snapdragon 888,41,121780,4325.37
+Sony,tablet,5.8,1.7,Poor,12,1024,AMD Ryzen 5,99,97622,8273.1
+Sony,mobile,3.0,4.3,Excellent,6,1024,AMD Ryzen 7,65,84564,36391.86
+Apple,tablet,1.8,3.4,Poor,6,512,Intel i3,67,27520,3609.75
+Samsung,laptop,3.4,10.9,Poor,4,1024,AMD Ryzen 7,89,172350,26942.58
+Apple,laptop,5.9,3.3,Fair,4,128,Apple M1,75,101137,15090.65
+Dell,tablet,4.1,1.2,Poor,4,256,AMD Ryzen 5,100,140793,9067.18
+Apple,mobile,1.2,9.2,Fair,6,256,AMD Ryzen 7,66,57431,17138.94
+Xiaomi,mobile,4.5,5.0,Fair,8,1024,Intel i5,44,55781,8688.38
+Samsung,mobile,5.7,1.7,Fair,6,64,MediaTek Helio,61,46834,2019.7
+Acer,tablet,3.1,2.3,Fair,4,256,Intel i5,62,61241,7401.38
+Xiaomi,mobile,3.5,3.8,Excellent,16,64,Intel i5,50,53223,11070.26
+OnePlus,mobile,3.4,8.6,Good,12,256,Intel i3,61,117046,17183.61
+Xiaomi,mobile,4.9,9.5,Poor,6,128,AMD Ryzen 5,79,182113,5373.13
+Asus,tablet,4.6,1.7,Good,32,512,MediaTek Helio,64,99466,17201.52
+OnePlus,mobile,5.4,1.4,Good,4,1024,Snapdragon 888,41,189215,13685.14
+OnePlus,tablet,2.4,9.2,Excellent,8,512,Intel i5,48,40159,17079.87
+Sony,tablet,3.6,2.3,Good,12,512,Snapdragon 888,47,178825,38721.43
+Apple,tablet,2.2,4.4,Poor,8,64,Intel i5,43,93696,9282.02
+Dell,tablet,1.9,5.2,Good,8,256,Apple M1,44,154188,39355.74
+OnePlus,mobile,3.2,9.1,Poor,4,64,AMD Ryzen 7,60,63437,2935.34
+Samsung,mobile,5.6,7.6,Excellent,8,64,Intel i5,56,102499,10343.96
+OnePlus,mobile,1.5,3.3,Excellent,6,64,AMD Ryzen 7,59,159233,36878.13
+Acer,mobile,5.0,7.0,Fair,16,256,Intel i5,97,120814,10347.5
+Apple,laptop,5.6,5.6,Fair,8,64,Intel i7,44,39724,8014.26
+Sony,mobile,1.1,6.2,Poor,8,512,Intel i5,56,56630,8459.61
+Sony,tablet,5.4,3.7,Fair,6,128,Intel i5,80,19415,3722.86
+Asus,mobile,4.5,2.4,Good,12,64,AMD Ryzen 7,76,64165,11270.09
+Asus,tablet,1.8,5.7,Poor,6,1024,AMD Ryzen 7,62,50706,9304.09
+Xiaomi,tablet,2.8,7.4,Fair,6,1024,Intel i5,85,125159,16104.07
+Lenovo,tablet,3.8,1.0,Excellent,12,1024,AMD Ryzen 5,87,81305,40631.05
+Dell,tablet,1.5,8.0,Excellent,32,128,Intel i7,85,25539,30766.18
+HP,mobile,4.6,9.0,Poor,6,128,AMD Ryzen 7,47,165621,1563.77
+Apple,tablet,1.7,2.2,Excellent,12,64,Snapdragon 888,53,132197,50401.67
+Dell,mobile,4.5,9.6,Fair,8,512,Apple M1,82,151017,21929.12
+Lenovo,laptop,4.1,10.4,Good,6,512,Snapdragon 888,52,189550,42156.8
+HP,laptop,3.2,4.0,Excellent,8,64,Apple M1,69,56577,35930.09
+Apple,mobile,4.6,6.8,Good,12,64,AMD Ryzen 7,49,89303,16423.15
+Lenovo,mobile,2.8,1.2,Excellent,16,512,Snapdragon 888,59,183886,59114.76
+HP,laptop,1.6,10.5,Poor,12,256,Intel i7,70,72819,19728.24
+Asus,mobile,0.6,3.6,Poor,12,128,Intel i7,47,85169,9483.2
+OnePlus,tablet,1.9,2.1,Fair,32,512,Intel i3,44,163676,30794.98
+Samsung,mobile,5.4,3.8,Good,32,1024,Intel i7,80,145295,39303.9
+Acer,mobile,1.3,1.2,Poor,16,256,Intel i3,70,65703,6093.44
+Dell,mobile,4.5,8.9,Poor,8,256,AMD Ryzen 5,80,120369,4369.88
+Sony,tablet,3.6,2.1,Poor,16,128,AMD Ryzen 5,60,27007,6709.38
+OnePlus,laptop,3.1,3.7,Fair,12,128,Apple M1,75,19307,13505.41
+Samsung,mobile,3.6,2.5,Poor,4,128,MediaTek Helio,66,155241,4743.16
+Samsung,mobile,4.2,11.7,Poor,32,128,AMD Ryzen 5,87,71238,7280.41
+HP,laptop,1.0,3.8,Poor,4,256,MediaTek Helio,97,69810,10077.57
+Samsung,laptop,5.6,7.7,Excellent,8,1024,AMD Ryzen 5,42,139783,39696.77
+Lenovo,tablet,1.4,9.3,Excellent,12,128,Apple M1,96,101702,57730.05
+Samsung,mobile,3.3,3.5,Fair,4,512,Snapdragon 888,99,108559,18363.8
+Asus,tablet,4.3,1.3,Excellent,32,1024,Intel i3,82,87157,36770.49
+HP,mobile,5.0,3.6,Excellent,32,128,AMD Ryzen 5,92,69806,17259.31
+HP,mobile,2.1,1.7,Poor,6,1024,Intel i7,42,45900,4607.69
+HP,laptop,3.9,10.7,Fair,32,512,Intel i7,84,31585,23157.75
+Dell,laptop,2.6,2.9,Excellent,16,128,Apple M1,46,37236,37871.99
+Dell,mobile,0.9,5.6,Poor,6,128,AMD Ryzen 7,85,151383,11437.97
+Acer,tablet,3.4,10.9,Fair,12,128,AMD Ryzen 5,68,126381,11229.93
+Dell,tablet,5.1,5.9,Fair,8,1024,AMD Ryzen 5,99,20250,5646.02
+HP,laptop,2.1,9.5,Poor,4,1024,Intel i5,90,197063,23031.2
+Dell,mobile,1.8,8.7,Excellent,16,512,Apple M1,98,185303,105224.93
+Sony,tablet,4.6,2.5,Good,16,128,Intel i7,55,28305,10140.08
+Acer,tablet,3.5,1.8,Excellent,8,1024,Intel i5,56,83456,25166.5
+OnePlus,tablet,1.2,3.0,Poor,12,128,Intel i7,91,72804,12162.66
+Samsung,tablet,1.3,5.9,Poor,32,1024,Intel i5,87,99369,24138.67
+Asus,mobile,4.2,11.9,Fair,4,64,Intel i3,89,22162,2572.86
+Apple,tablet,0.7,4.5,Excellent,4,128,MediaTek Helio,100,40758,23640.82
+Asus,tablet,4.1,1.6,Excellent,32,128,Snapdragon 888,60,114364,31419.9
+Samsung,tablet,4.1,9.3,Fair,6,64,Intel i7,78,190149,17975.86
+Sony,tablet,3.1,6.4,Excellent,6,128,AMD Ryzen 7,72,177963,42853.63
+Apple,laptop,2.6,1.4,Poor,12,64,Intel i3,78,27806,7794.98
+Apple,tablet,1.9,3.7,Fair,32,256,Intel i5,63,150237,45929.22
+Lenovo,tablet,1.3,5.2,Excellent,6,512,Intel i7,91,85624,53751.66
+Acer,mobile,5.9,5.1,Excellent,8,256,Intel i7,90,166211,20232.92
+Xiaomi,tablet,0.7,8.9,Poor,4,512,AMD Ryzen 5,55,122527,7180.72
+Sony,tablet,3.6,7.8,Excellent,16,1024,Intel i7,48,31912,25978.63
+Apple,laptop,4.9,11.2,Poor,8,1024,Intel i5,96,160697,21558.41
+Acer,tablet,0.5,7.9,Fair,32,128,MediaTek Helio,71,80277,20003.07
+Acer,mobile,2.6,9.4,Excellent,12,256,AMD Ryzen 5,49,191422,33713.35
+Samsung,mobile,4.3,7.8,Fair,32,128,AMD Ryzen 7,66,93010,14618.9
+Dell,mobile,1.8,5.6,Good,8,1024,Apple M1,53,42287,20552.1
+Lenovo,laptop,1.0,10.6,Poor,8,512,Intel i7,62,112954,21867.49
+Lenovo,mobile,1.5,9.7,Fair,8,1024,Intel i7,58,65245,16109.54
+Apple,tablet,1.0,5.1,Poor,8,256,Intel i3,89,74209,11364.54
+Samsung,laptop,1.8,8.7,Good,8,256,Intel i7,69,174932,92285.45
+Apple,tablet,4.3,1.4,Excellent,8,128,AMD Ryzen 5,98,71658,24529.6
+HP,laptop,1.6,6.8,Fair,32,64,Apple M1,86,73164,44714.76
+Dell,mobile,1.0,8.8,Poor,16,512,Intel i5,74,27669,5350.44
+Sony,mobile,1.8,2.0,Good,12,128,Intel i7,65,183828,46495.36
+OnePlus,mobile,0.7,5.5,Excellent,32,64,Intel i5,98,175399,76612.03
+Acer,laptop,4.7,4.6,Poor,4,512,Apple M1,89,159847,16373.0
+Acer,mobile,0.6,3.0,Excellent,4,1024,Intel i5,61,123795,39393.7
+Samsung,tablet,1.2,7.6,Excellent,6,512,Snapdragon 888,70,181942,72739.77
+Asus,laptop,4.5,10.1,Excellent,32,512,Intel i3,96,177806,78000.23
+HP,laptop,2.5,9.7,Good,4,64,AMD Ryzen 7,78,33589,14206.79
+Samsung,tablet,4.0,7.3,Excellent,16,256,AMD Ryzen 5,54,119071,32843.14
+Acer,laptop,2.4,1.3,Good,12,128,Intel i7,92,56334,39436.95
+HP,tablet,3.8,2.6,Good,12,256,Snapdragon 888,61,124646,24533.97
+Samsung,mobile,1.9,1.4,Fair,6,1024,Apple M1,100,26233,16267.61
+OnePlus,tablet,0.6,9.7,Good,12,512,Apple M1,67,27152,25209.65
+Acer,tablet,1.0,9.2,Poor,4,64,AMD Ryzen 5,95,29519,2149.58
+Acer,mobile,2.5,5.4,Excellent,4,512,Intel i7,83,134440,39299.98
+Samsung,laptop,5.7,3.3,Good,6,256,Snapdragon 888,62,28645,10605.59
+Xiaomi,tablet,3.5,5.8,Excellent,12,512,Apple M1,88,162160,59214.27
+Dell,tablet,1.7,6.8,Fair,8,64,Intel i5,55,94693,14781.55
+Acer,mobile,4.9,11.8,Good,8,256,AMD Ryzen 5,70,189878,15418.81
+Acer,tablet,5.4,2.5,Excellent,6,128,Snapdragon 888,79,47541,9185.38
+Apple,mobile,4.2,6.0,Excellent,16,64,Snapdragon 888,76,167264,39367.43
+Samsung,laptop,2.1,3.0,Excellent,32,512,AMD Ryzen 7,77,58411,110303.37
+Xiaomi,tablet,4.4,7.9,Poor,16,1024,Apple M1,95,187168,18593.1
+Lenovo,tablet,4.0,9.4,Poor,4,1024,AMD Ryzen 7,49,155316,8475.15
+OnePlus,tablet,2.6,11.5,Good,6,256,Intel i5,58,20576,6836.55
+Acer,laptop,3.6,9.7,Good,6,128,Intel i5,51,73465,17485.96
+Lenovo,mobile,4.8,5.7,Excellent,12,1024,Intel i3,75,138988,25190.7
+Dell,laptop,4.0,6.0,Poor,4,512,Intel i7,87,71598,11868.96
+Lenovo,tablet,5.7,9.0,Good,8,1024,Snapdragon 888,81,78953,14377.13
+Acer,mobile,4.1,7.2,Excellent,8,64,Snapdragon 888,66,188954,21091.23
+Samsung,mobile,5.5,7.2,Poor,8,64,Intel i7,65,169799,4665.4
+OnePlus,tablet,4.2,5.8,Fair,4,1024,Apple M1,76,114168,16957.35
+OnePlus,laptop,4.0,11.2,Good,4,1024,MediaTek Helio,91,126661,32106.23
+Samsung,tablet,5.1,10.7,Good,16,256,Snapdragon 888,99,46506,15056.16
+Lenovo,mobile,4.8,5.4,Good,6,1024,AMD Ryzen 7,94,148439,27049.32
+Lenovo,tablet,5.4,10.4,Good,12,128,Intel i3,40,190037,9253.74
+Acer,laptop,3.8,11.0,Poor,4,64,Intel i5,93,116498,9216.79
+Acer,mobile,0.9,8.4,Fair,4,64,Intel i5,64,153362,10783.48
+Apple,tablet,4.1,1.9,Excellent,32,256,Intel i3,69,121899,48495.63
+Dell,tablet,3.4,10.6,Poor,32,512,Intel i7,43,111563,13297.79
+HP,tablet,2.0,1.2,Poor,12,512,AMD Ryzen 7,65,57549,8413.38
+Apple,tablet,5.7,10.7,Poor,12,128,Intel i7,62,20101,4745.65
+Acer,mobile,4.6,6.4,Poor,12,64,Intel i7,76,198312,5060.81
+Sony,mobile,4.7,3.9,Poor,16,1024,AMD Ryzen 7,44,66188,7161.3
+HP,mobile,3.0,2.0,Good,8,256,Intel i7,52,105371,22901.35
+Xiaomi,mobile,3.1,11.2,Poor,4,128,Intel i7,83,41648,1915.92
+Samsung,tablet,1.4,5.2,Good,12,128,Snapdragon 888,48,137612,38290.53
+Asus,tablet,3.7,4.8,Excellent,6,128,MediaTek Helio,44,190079,17266.24
+Acer,laptop,2.2,7.5,Good,16,256,Intel i3,49,118701,38202.83
+Lenovo,tablet,0.7,10.0,Poor,8,256,Intel i3,55,133420,9463.64
+HP,tablet,1.9,2.1,Poor,16,64,Intel i7,97,136426,14720.63
+Asus,tablet,3.3,11.1,Excellent,4,128,Intel i5,96,143863,27621.28
+Sony,tablet,5.1,2.1,Good,8,1024,Apple M1,50,165082,32608.89
+Acer,laptop,4.5,6.4,Poor,6,512,AMD Ryzen 5,95,156389,10812.55
+HP,mobile,5.2,2.9,Fair,12,64,Snapdragon 888,54,165057,10174.08
+Asus,tablet,0.6,9.6,Poor,12,64,MediaTek Helio,70,198530,7205.47
+Apple,laptop,5.2,6.5,Poor,16,128,Intel i3,63,15590,4346.57
+Xiaomi,tablet,1.3,8.2,Good,6,128,Snapdragon 888,60,191654,31236.71
+Dell,mobile,6.0,8.5,Fair,4,256,MediaTek Helio,99,42499,1000.0
+Lenovo,laptop,3.6,9.1,Good,4,1024,Intel i7,60,163862,54894.91
+Xiaomi,laptop,4.7,11.5,Fair,6,512,AMD Ryzen 7,90,158320,24438.88
+Apple,mobile,1.2,11.1,Fair,4,1024,AMD Ryzen 5,82,157156,32843.67
+Xiaomi,tablet,3.8,8.6,Fair,32,128,AMD Ryzen 7,96,173753,26364.81
+OnePlus,tablet,3.9,7.1,Excellent,32,64,AMD Ryzen 7,62,133453,40094.1
+Acer,tablet,3.0,9.9,Excellent,32,512,Intel i5,62,61934,34114.22
+HP,tablet,2.7,5.3,Good,16,128,Intel i3,99,176371,36316.06
+Asus,laptop,2.6,1.9,Excellent,32,512,MediaTek Helio,79,154512,98645.81
+Asus,laptop,3.5,10.4,Poor,16,512,Intel i7,93,48944,13798.67
+OnePlus,tablet,3.7,6.4,Excellent,32,1024,Snapdragon 888,83,152464,80523.65
+Apple,laptop,4.0,8.5,Good,8,64,AMD Ryzen 7,96,22837,16245.77
+OnePlus,laptop,2.6,7.8,Poor,16,64,Intel i3,83,47722,9202.24
+Dell,laptop,5.4,2.9,Fair,8,256,AMD Ryzen 7,51,152254,22140.31
+Xiaomi,laptop,3.8,3.2,Fair,16,256,Intel i7,80,79651,25984.5
+Dell,tablet,3.4,7.3,Fair,12,128,AMD Ryzen 5,74,165102,18790.68
+Samsung,laptop,2.7,3.9,Fair,6,1024,Snapdragon 888,86,141694,57110.32
+Dell,laptop,2.6,11.7,Good,12,1024,AMD Ryzen 5,95,197084,107408.68
+HP,laptop,3.4,9.6,Fair,4,128,Intel i5,75,117555,16448.5
+OnePlus,laptop,0.6,8.1,Fair,12,1024,Snapdragon 888,41,174877,66964.71
+OnePlus,laptop,4.8,4.2,Fair,6,64,AMD Ryzen 5,59,179659,15875.08
+Sony,mobile,5.3,10.8,Excellent,4,512,MediaTek Helio,50,27291,4124.34
+HP,tablet,5.1,4.7,Good,8,64,Intel i5,93,110479,13097.83
+HP,laptop,2.2,4.6,Poor,4,256,Snapdragon 888,52,43107,6586.08
+HP,tablet,1.5,7.8,Good,12,512,Intel i5,55,126738,35231.29
+Asus,laptop,0.8,11.6,Fair,6,64,AMD Ryzen 7,100,37842,17531.38
+Apple,laptop,1.5,5.2,Excellent,32,1024,MediaTek Helio,75,30765,68046.05
+Sony,tablet,5.1,9.3,Excellent,8,256,Intel i7,55,149809,26729.07
+Acer,tablet,5.2,4.8,Good,6,256,Apple M1,66,30301,6676.14
+OnePlus,tablet,3.3,9.7,Poor,16,512,AMD Ryzen 7,59,58932,10295.92
+Dell,laptop,4.4,6.6,Fair,16,256,Apple M1,63,98185,31407.36
+Sony,laptop,1.5,2.4,Excellent,4,512,Snapdragon 888,41,50684,38316.16
+Apple,mobile,0.7,9.8,Fair,32,128,AMD Ryzen 5,44,76976,22207.75
+Dell,tablet,5.3,10.7,Excellent,8,256,Intel i5,53,16460,4530.8
+OnePlus,laptop,3.1,6.7,Poor,16,128,Intel i5,58,94498,14195.85
+Lenovo,tablet,3.4,5.2,Poor,6,512,AMD Ryzen 5,67,132703,9146.74
+Asus,tablet,5.7,8.1,Good,32,64,Intel i7,63,150086,17911.32
+Dell,laptop,2.1,11.4,Excellent,16,128,Intel i7,85,157439,116325.3
+Samsung,tablet,1.2,10.2,Good,6,1024,Intel i7,96,184121,82052.76
+Apple,tablet,2.2,2.0,Poor,32,64,Intel i5,73,79159,10598.33
+Xiaomi,laptop,3.2,3.2,Poor,8,64,Intel i7,89,138643,12478.72
+Xiaomi,tablet,4.4,8.3,Good,6,256,MediaTek Helio,69,99108,9690.81
+Lenovo,tablet,5.9,7.2,Fair,12,128,Apple M1,49,164741,12649.28
+Apple,laptop,1.3,2.0,Poor,12,1024,AMD Ryzen 5,86,41804,26536.78
+Xiaomi,mobile,3.5,3.0,Poor,4,512,Intel i7,44,134843,6688.0
+HP,mobile,2.9,8.9,Good,16,1024,Intel i7,93,22672,18266.07
+OnePlus,mobile,1.4,7.3,Good,32,512,Intel i7,46,126961,50311.6
+OnePlus,tablet,5.2,1.8,Fair,6,1024,Intel i7,55,58663,8627.92
+OnePlus,tablet,2.5,11.6,Good,8,1024,AMD Ryzen 7,57,124543,37441.73
+Samsung,laptop,4.5,6.1,Poor,6,128,Apple M1,58,79785,8045.17
+Apple,tablet,2.3,10.5,Poor,16,64,Intel i7,97,132132,17318.36
+Sony,tablet,2.9,3.1,Good,12,64,Intel i7,43,101798,21341.03
+HP,tablet,5.5,6.2,Poor,32,64,AMD Ryzen 5,71,100688,1452.88
+Dell,tablet,5.7,11.4,Good,6,128,Intel i3,91,192005,13497.65
+Samsung,mobile,4.9,5.4,Excellent,16,128,Intel i7,42,26656,7375.43
+Lenovo,tablet,3.2,9.9,Poor,16,1024,MediaTek Helio,62,194200,12236.26
+HP,tablet,4.6,8.8,Fair,32,1024,Snapdragon 888,51,77074,18539.61
+Acer,laptop,5.6,9.8,Excellent,6,64,AMD Ryzen 7,59,76941,13256.83
+Xiaomi,tablet,1.0,7.3,Fair,4,512,Intel i5,62,57730,7272.52
+HP,tablet,3.6,11.2,Excellent,4,128,Intel i7,89,168846,32433.78
+OnePlus,tablet,0.6,4.3,Poor,8,1024,AMD Ryzen 5,43,175453,18547.83
+HP,mobile,3.7,11.9,Excellent,6,1024,MediaTek Helio,45,174566,23319.02
+Samsung,mobile,2.7,8.0,Good,4,128,Intel i7,47,195036,22924.28
+Asus,laptop,3.1,8.3,Excellent,4,1024,Intel i5,47,44546,26225.55
+Xiaomi,laptop,1.1,11.0,Excellent,4,1024,Intel i3,68,50648,32606.89
+OnePlus,tablet,4.6,6.8,Poor,6,128,AMD Ryzen 5,42,91968,3065.89
+Sony,mobile,2.9,4.7,Excellent,32,128,MediaTek Helio,81,189363,49627.25
+Lenovo,tablet,1.1,9.4,Fair,6,64,Intel i5,58,20953,2629.07
+Acer,tablet,2.7,6.8,Fair,4,1024,Snapdragon 888,48,54355,9909.54
+Sony,laptop,2.6,1.2,Good,32,256,Snapdragon 888,86,114744,95546.35
+Samsung,tablet,4.5,1.0,Good,32,1024,Snapdragon 888,48,197074,54374.06
+Sony,laptop,5.0,9.5,Good,12,64,Intel i7,57,65005,19198.96
+Xiaomi,laptop,3.5,6.9,Poor,8,128,AMD Ryzen 5,94,22088,4515.8
+Lenovo,mobile,5.4,9.6,Excellent,6,512,Intel i3,67,47273,6905.61
+OnePlus,tablet,1.4,3.5,Poor,8,64,Intel i7,78,177378,15270.82
+Apple,laptop,4.5,11.6,Poor,12,1024,Intel i3,66,74821,11287.44
+Dell,mobile,5.2,6.8,Excellent,8,256,AMD Ryzen 7,100,56575,16561.3
+Apple,mobile,4.4,10.5,Excellent,6,64,Intel i5,41,176516,17553.71
+OnePlus,laptop,5.8,7.2,Poor,8,512,AMD Ryzen 7,79,32008,5129.35
+OnePlus,laptop,3.7,9.6,Fair,8,256,Apple M1,93,60215,25603.94
+HP,laptop,3.1,2.2,Fair,12,512,Intel i3,47,26566,11740.02
+Acer,mobile,4.7,9.8,Excellent,4,128,Intel i3,91,123153,11562.02
+Acer,mobile,1.1,5.4,Excellent,12,128,Apple M1,73,26173,16460.1
+Acer,mobile,3.3,9.9,Fair,12,64,Intel i7,77,22990,6806.05
+Samsung,laptop,4.4,6.1,Good,16,64,Apple M1,68,41651,22309.17
+HP,mobile,3.0,3.5,Excellent,4,256,Snapdragon 888,73,87233,19943.22
+Asus,laptop,1.6,5.4,Excellent,32,128,Intel i3,41,163145,69723.82
+Xiaomi,mobile,2.4,10.5,Fair,12,512,Apple M1,78,81521,21015.99
+Asus,mobile,1.6,7.2,Fair,6,128,Apple M1,50,130206,12971.92
+Lenovo,laptop,5.4,5.8,Good,4,256,Intel i5,73,78058,19985.41
+Dell,tablet,5.2,1.2,Excellent,8,512,Apple M1,67,41258,18770.41
+Lenovo,laptop,3.9,1.3,Excellent,4,64,MediaTek Helio,77,142311,27336.4
+Asus,mobile,5.5,1.4,Fair,16,128,Intel i5,92,162566,11198.78
+Lenovo,tablet,0.5,3.7,Excellent,8,128,Intel i3,56,175054,41629.73
+Sony,tablet,0.7,7.5,Poor,12,1024,MediaTek Helio,80,73636,12346.36
+Samsung,mobile,3.0,5.8,Excellent,12,512,AMD Ryzen 7,46,122711,42036.72
+Xiaomi,mobile,1.3,6.3,Excellent,12,512,AMD Ryzen 7,55,76157,34017.02
+Dell,laptop,2.9,3.3,Fair,16,1024,Intel i5,79,131934,57974.21
+Apple,mobile,4.4,11.0,Good,12,128,Intel i3,53,137491,15280.7
+Apple,tablet,3.0,10.9,Good,4,64,Apple M1,43,56512,12830.04
+Apple,tablet,4.9,7.9,Excellent,16,64,AMD Ryzen 5,63,194397,33159.82
+Sony,tablet,3.3,6.5,Poor,6,64,Intel i5,68,20875,3775.48
+Acer,tablet,3.9,11.6,Excellent,4,1024,Apple M1,97,83166,33015.19
+Lenovo,tablet,1.3,9.3,Poor,8,1024,AMD Ryzen 5,76,130436,11059.58
+Acer,laptop,2.9,1.1,Good,4,64,AMD Ryzen 7,74,27274,13717.75
+Xiaomi,laptop,2.3,8.3,Good,6,512,Intel i5,59,171154,49274.05
+Xiaomi,mobile,4.7,8.3,Good,16,512,AMD Ryzen 7,90,58345,14925.91
+Sony,tablet,2.8,10.9,Good,12,512,MediaTek Helio,82,181563,36110.07
+Apple,laptop,0.7,4.9,Excellent,8,64,Apple M1,47,107958,88217.69
+Xiaomi,mobile,3.2,7.1,Good,6,512,AMD Ryzen 7,83,196123,33119.83
+Acer,tablet,1.7,9.0,Fair,4,512,Apple M1,51,91768,15407.62
+Apple,tablet,5.6,8.7,Fair,16,512,Apple M1,74,80183,17605.54
+Lenovo,tablet,2.9,3.9,Fair,6,64,MediaTek Helio,40,55094,2871.13
+Acer,laptop,1.1,2.6,Fair,16,128,Apple M1,57,157244,53538.62
+Acer,mobile,0.5,11.6,Good,8,1024,Apple M1,74,197632,65016.44
+Acer,mobile,3.9,10.7,Good,8,512,MediaTek Helio,49,153204,14190.54
+Asus,tablet,3.7,5.7,Excellent,4,256,Intel i5,53,44608,12329.56
+Sony,tablet,1.9,8.3,Good,6,512,Intel i5,54,70926,22723.38
+Asus,tablet,2.7,1.0,Good,6,64,AMD Ryzen 7,60,160829,25018.0
+Acer,mobile,2.7,9.6,Excellent,6,256,AMD Ryzen 7,88,94190,28275.99
+Asus,mobile,1.9,7.8,Poor,8,64,AMD Ryzen 5,84,90799,4743.05
+Lenovo,mobile,4.8,5.6,Excellent,12,512,Intel i5,89,150210,32761.31
+Dell,tablet,1.9,6.9,Excellent,16,1024,Intel i3,95,120042,67623.8
+Asus,tablet,1.3,4.0,Poor,8,512,Intel i5,90,74368,11677.03
+OnePlus,tablet,1.5,5.3,Poor,8,1024,Apple M1,79,188845,29688.41
+Acer,tablet,4.9,3.7,Poor,32,1024,MediaTek Helio,59,147834,8895.44
+Xiaomi,tablet,2.2,10.8,Excellent,8,256,AMD Ryzen 7,60,187990,45025.84
+Apple,mobile,1.2,2.5,Good,4,512,Snapdragon 888,55,197711,49971.03
+Xiaomi,tablet,0.7,2.2,Poor,4,512,Intel i3,54,171239,9035.28
+Acer,tablet,4.9,3.3,Fair,6,512,Intel i7,46,149917,10977.03
+Sony,laptop,2.3,7.6,Poor,12,64,Intel i3,41,170744,11600.08
+Sony,laptop,4.9,4.3,Fair,6,64,AMD Ryzen 7,98,113654,18110.72

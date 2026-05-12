@@ -1,0 +1,1 @@
+{"results": {"Linear Regression": {"r2": 0.5352, "mae": 12052.53, "rmse": 17419.83}, "Decision Tree": {"r2": 0.5461, "mae": 10569.2, "rmse": 17213.63}, "Random Forest": {"r2": 0.7754, "mae": 7276.39, "rmse": 12108.06}, "XGBoost": {"r2": 0.8389, "mae": 5782.3, "rmse": 10255.09}}, "best": "XGBoost"}
